@@ -3356,5 +3356,69 @@
       "status": "ready"
     },
     "generated_at": "2026-11-27T04:06:47+00:00"
+  },
+  "76d15b2848f0084e": {
+    "summary": "Суд установил, что истец приобрел автомобиль по договору купли-продажи и перечислил полную стоимость залогодержателю до наложения судебным приставом запрета на регистрационные действия, вследствие чего на момент ареста транспортное средство уже не принадлежало должнику. Поскольку ограничительные меры по исполнительному производству допустимы лишь в отношении имущества должника, сохранение запрета на чужое имущество не имеет законных оснований.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 27810,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "3b7bdc659f199822003b3320f9b5aa4aad85131a971fa884efa1e64dc18de641",
+      "raw_chars": 12404,
+      "prepared_chars": 12404,
+      "source_url": "https://surggor--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=286069988&case_uid=a0e8ee35-d906-4fea-a85a-9bfeb0935f1a&delo_id=1540005&new=0",
+      "court_domain": "surggor--hmao.sudrf.ru",
+      "received_at": "2026-11-30T01:36:16+00:00",
+      "case_number": "2-10891/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0004-01-2026-019719-44",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-11-30T03:47:04+00:00"
+  },
+  "454645d636eb272c": {
+    "summary": "Суд отказал в исключении истца из созаемщиков и замене стороны в обязательстве, так как одностороннее изменение условий кредитного договора без согласия банка недопустимо. Расторжение брака и погашение долга третьим лицом за счет материнского капитала не являются существенным изменением обстоятельств, позволяющим изменить договор в одностороннем порядке.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 37355,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "1e847028ff55502158fd2c358ce7dad0c61b27bc1a63699c1ebedf7c0f680d6e",
+      "raw_chars": 17659,
+      "prepared_chars": 17659,
+      "source_url": "https://vartovgor--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=279382575&case_uid=5bb60e35-370f-4b98-803a-121ae6ae0874&delo_id=1540005&new=0",
+      "court_domain": "vartovgor--hmao.sudrf.ru",
+      "received_at": "2026-11-30T01:41:14+00:00",
+      "case_number": "2-7726/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0002-01-2026-007292-86",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-11-30T03:47:09+00:00"
   }
 }
