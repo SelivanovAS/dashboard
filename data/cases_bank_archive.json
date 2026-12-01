@@ -1,7 +1,6 @@
 {
   "version": 1,
   "track": "plaintiff_light",
-  "updated_at": "2026-11-30T08:29:35+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -12734,6 +12733,136 @@
         "announced": true
       },
       "archived_at": "2026-11-30"
+    },
+    {
+      "id": "2-4426/2026",
+      "current_stage": "first_instance",
+      "plaintiff": "ПАО Сбербанк в лице филиала Югорское отделение №5940",
+      "defendant": "Казанцев Александр Александрович ИП, Казанцева Лилия Сергеевна",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "bank_role": "Истец",
+      "notes": "",
+      "first_instance": {
+        "case_number": "2-4426/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Смирнова Юлия Николаевна",
+        "filing_date": "03.03.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 15:24. 05.10.2026",
+        "event_date": "05.10.2026",
+        "hearing_date": "24.07.2026",
+        "hearing_time": "10:30",
+        "link": "267373828|f5eebe17-3ccd-46ea-9379-1f7edb316cff",
+        "act_published": false,
+        "act_date": "",
+        "resolved_emitted": true,
+        "decision_date": "24.07.2026",
+        "last_checked_at": "2026-11-27",
+        "legal_force_est": "2026-09-08",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "writ_awaited_since": "2026-09-08",
+        "judicial_uid": "86RS0004-01-2026-003874-49",
+        "legal_force_emitted": "2026-09-08",
+        "motivirovka_date": "07.08.2026",
+        "writ_watch_status": "complete",
+        "writ_watch_reason": "issued_observation_finished",
+        "writ_overdue_emitted": "2026-09-08|60",
+        "writ_checked_at": "2026-11-27",
+        "act_absent_checked_at": "2026-11-27",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-11-27",
+        "writs": [
+          {
+            "issue_date": "16.11.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0004#2-4426/2026#1",
+            "recipient": "Отделение судебных приставов по г. Сургуту",
+            "status": "Выдан"
+          },
+          {
+            "issue_date": "16.11.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0004#2-4426/2026#2",
+            "recipient": "Северское районное отделение судебных приставов",
+            "status": "Выдан"
+          }
+        ]
+      },
+      "appeal": null,
+      "track": "plaintiff_light",
+      "initial_bank_role": "Истец",
+      "import": {
+        "operator": "SelivanovAS",
+        "at": "2026-07-26T08:06:54",
+        "source": "search_sweep",
+        "announced": true
+      },
+      "archived_at": "2026-12-01"
+    },
+    {
+      "id": "2-3835/2026",
+      "current_stage": "first_instance",
+      "plaintiff": "Сбербанк России ПАО",
+      "defendant": "Моисеенко Сергей Васильевич, наследственное имущество Кузьмичева Любовь Васильевна",
+      "category": "Споры, связанные с наследственными отношениями → Споры, связанные с наследованием имущества → об ответственности наследников по долгам наследодателя",
+      "bank_role": "Истец",
+      "notes": "",
+      "first_instance": {
+        "case_number": "2-3835/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Зимина Анна Юрьевна",
+        "filing_date": "09.02.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 08:50. 15.10.2026",
+        "event_date": "15.10.2026",
+        "hearing_date": "07.10.2026",
+        "hearing_time": "12:00",
+        "link": "264787045|1898c2d6-94c6-47d8-bf28-7a92087c0b9e",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-11-30",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-002294-36",
+        "writ_checked_at": "2026-11-30",
+        "act_absent_checked_at": "2026-11-30",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-11-30",
+        "decision_date": "07.10.2026",
+        "resolved_emitted": true,
+        "motivirovka_emitted": true,
+        "writ_watch_status": "complete",
+        "writ_watch_reason": "issued_observation_finished",
+        "legal_force_est": "2026-11-10",
+        "writ_awaited_since": "2026-11-10",
+        "motivirovka_date": "09.10.2026",
+        "legal_force_emitted": "2026-11-10",
+        "writs": [
+          {
+            "issue_date": "16.11.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0004#2-3835/2026#1",
+            "recipient": "Отделение судебных приставов по г. Сургуту",
+            "status": "Выдан"
+          }
+        ]
+      },
+      "appeal": null,
+      "track": "plaintiff_light",
+      "initial_bank_role": "Истец",
+      "import": {
+        "operator": "SelivanovAS",
+        "at": "2026-07-26T08:06:54",
+        "source": "search_sweep",
+        "announced": true
+      },
+      "archived_at": "2026-12-01"
     }
-  ]
+  ],
+  "updated_at": "2026-12-01T07:00:41+05:00"
 }
