@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-01T07:00:42",
+  "saved_at": "2026-12-01T08:06:02",
   "new_cases": [],
   "changes": [
     {
@@ -686,7 +686,8 @@
       "Апеллянт": "",
       "Дата публикации акта": "",
       "Дата заседания": "08.12.2026",
-      "Судья-докладчик": "Воронин Сергей Николаевич"
+      "Судья-докладчик": "Воронин Сергей Николаевич",
+      "act_absent_checked_at": "2026-12-01"
     },
     {
       "Номер дела": "33-7044/2026",
@@ -1634,6 +1635,453 @@
         "court_domain": "surggor--hmao.sudrf.ru",
         "legal_force_date": "01.12.2026"
       }
+    },
+    {
+      "case": "9-1985/2026",
+      "court": "Сургутский городской суд",
+      "plaintiff": "ПАО Сбербанк в лице филиала Югорское отделение №5940",
+      "defendant": "Мукумова Зарнигор Аноркуловна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_returned"
+      ],
+      "details": {
+        "link": "289191971|78e26a77-3463-46e4-b8c9-c0d5de768d7e",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "termination_kind": "returned",
+        "return_reason": "поступило заявление о возвращении искового заявления",
+        "event_text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 17:13. Возвращение иска (заявления, жалобы) заявления. ПОСТУПИЛО ЗАЯВЛЕНИЕ О ВОЗВРАЩЕНИИ ИСКОВОГО ЗАЯВЛЕНИЯ. 24.11.2026",
+        "bank_outcome": "против банка",
+        "termination_date": "18.11.2026"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-1018/2026",
+      "court": "Пыть-Яхский городской суд",
+      "plaintiff": "ПАО \"Сбербанк\"",
+      "defendant": "Чернова Оксана Григорьевна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_accepted_no_hearing"
+      ],
+      "details": {
+        "link": "290452866|4d43a634-556a-4d74-aeb5-ecfdbf9d088a",
+        "court_domain": "pth--hmao.sudrf.ru",
+        "material_number": "М-947/2026",
+        "filing_date": "27.11.2026"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-1017/2026",
+      "court": "Пыть-Яхский городской суд",
+      "plaintiff": "ПАО \"Сбербанк\"",
+      "defendant": "Акперов Бахыш Аскер оглы",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_new"
+      ],
+      "details": {
+        "link": "290412732|6d99b7a3-e521-43ed-9f2d-4ecd094b3a9c",
+        "court_domain": "pth--hmao.sudrf.ru",
+        "hearing_date": "15.12.2026",
+        "hearing_time": "09:30",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-10102/2026",
+      "court": "Нижневартовский городской суд",
+      "plaintiff": "ПАО \"Сбербанк\"",
+      "defendant": "Соколова Алина Александровна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_new"
+      ],
+      "details": {
+        "link": "290318296|dd6afb53-31f8-4529-ac36-619a976ac03a",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "hearing_date": "09.12.2026",
+        "hearing_time": "14:30",
+        "hearing_type": "подготовка дела"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-12156/2026",
+      "court": "Сургутский городской суд",
+      "plaintiff": "Сбербанк России ПАО",
+      "defendant": "Костюкова Дарья Владимировна, ООО Софи Югра",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_new"
+      ],
+      "details": {
+        "link": "290148305|f6870edf-8532-4233-b469-4fa41f3755b4",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "hearing_date": "13.01.2027",
+        "hearing_time": "11:30",
+        "hearing_type": "предварительное заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-3800/2026",
+      "court": "Нефтеюганский районный суд",
+      "plaintiff": "ПАО Сбербанк в лице филиала - Уральский Банк ПАО Сбербанк",
+      "defendant": "Качалов Артём Платонович",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_accepted_no_hearing"
+      ],
+      "details": {
+        "link": "290136540|3d960a02-7eb7-47a2-a471-acbf383f0686",
+        "court_domain": "uganskray--hmao.sudrf.ru",
+        "material_number": "М-3215/2026",
+        "filing_date": "24.11.2026"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-3642/2026",
+      "court": "Нефтеюганский районный суд",
+      "plaintiff": "ПАО Сбербанк в лице филиала - Югорское отделение № 5940",
+      "defendant": "Прыткова Татьяна Эдуардовна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_next"
+      ],
+      "details": {
+        "link": "288955239|6e7675d1-dc1c-48b1-9992-e7846227ba2a",
+        "court_domain": "uganskray--hmao.sudrf.ru",
+        "hearing_date": "10.12.2026",
+        "hearing_time": "17:00",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-1234/2026",
+      "court": "Мегионский городской суд",
+      "plaintiff": "ПАО Сбербанк",
+      "defendant": "Айдаков Роман Валерьевич",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_resolved",
+        "fi_status_change"
+      ],
+      "details": {
+        "link": "288372861|cf3374cd-91b3-44d6-b6cd-aa701fedd709",
+        "court_domain": "megion--hmao.sudrf.ru",
+        "raw_result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "verdict_label": "удовлетворено",
+        "bank_outcome": "в пользу банка",
+        "decision_date": "26.11.2026",
+        "last_event": "Судебное заседание. 17:00. Зал судебного заседания №1. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 29.11.2026",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "old_status": "В производстве",
+        "new_status": "Решено"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-9783/2026",
+      "court": "Нижневартовский городской суд",
+      "plaintiff": "ПАО Сбербанк",
+      "defendant": "Карнович Павел Владимирович",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_next"
+      ],
+      "details": {
+        "link": "287598890|839ff275-3bd4-4c65-9260-85ce0a08a3ff",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "hearing_date": "17.12.2026",
+        "hearing_time": "11:00",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-9782/2026",
+      "court": "Нижневартовский городской суд",
+      "plaintiff": "ПАО Сбербанк",
+      "defendant": "Тен Асель Августовна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_next"
+      ],
+      "details": {
+        "link": "287535376|425206db-f5ab-449e-a69b-1e1c2eacc832",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "hearing_date": "21.12.2026",
+        "hearing_time": "10:00",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-683/2026",
+      "court": "Лангепасский городской суд",
+      "plaintiff": "ПАО \"Сбербанк\"",
+      "defendant": "Хасанов Шавкатжон Комилжонович",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_resolved",
+        "fi_status_change"
+      ],
+      "details": {
+        "link": "287213434|20d3e7c4-a1f4-4354-b227-46545ded77e5",
+        "court_domain": "langepas--hmao.sudrf.ru",
+        "raw_result": "Производство по делу ПРЕКРАЩЕНОСТОРОНЫ ЗАКЛЮЧИЛИ МИРОВОЕ СОГЛАШЕНИЕ и оно утверждено судом",
+        "verdict_label": "прекращено",
+        "bank_outcome": "против банка",
+        "decision_date": "30.11.2026",
+        "last_event": "Судебное заседание. 10:00. Производство по делу прекращено. СТОРОНЫ ЗАКЛЮЧИЛИ МИРОВОЕ СОГЛАШЕНИЕ и оно утверждено судом. 17.11.2026",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "old_status": "В производстве",
+        "new_status": "Решено"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-11744/2026",
+      "court": "Сургутский городской суд",
+      "plaintiff": "ПАО Сбербанк в лице филиала Уральский Банк ПАО Сбербанк",
+      "defendant": "Будишевская Алла Валерьевна, Будишевский Илья Борисович, ООО \"СЛП\"",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_writ_issued",
+        "fi_hearing_postponed"
+      ],
+      "details": {
+        "link": "286900978|efe6f5be-90a8-43bc-b4a0-d27f89fc3601",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "writs": [
+          {
+            "issue_date": "20.10.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0004#2-11744/2026#1",
+            "recipient": "Отделение судебных приставов по г. Белоярскому",
+            "status": "Выдан",
+            "kind": "interim"
+          },
+          {
+            "issue_date": "20.10.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0004#2-11744/2026#2",
+            "recipient": "Отделение судебных приставов по г. Сургуту",
+            "status": "Выдан",
+            "kind": "interim"
+          },
+          {
+            "issue_date": "20.10.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0004#2-11744/2026#3",
+            "recipient": "Отделение судебных приставов по г. Сургуту",
+            "status": "Выдан",
+            "kind": "interim"
+          }
+        ],
+        "old_hearing_date": "30.11.2026",
+        "old_hearing_time": "14:40",
+        "hearing_date": "26.01.2027",
+        "hearing_time": "15:00",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-618/2026",
+      "court": "Берёзовский районный суд",
+      "plaintiff": "ПАО Сбербанк в лице филиала Югорское отделение № 5940",
+      "defendant": "Сидоренко Евгений Николаевич, Сидоренко Екатерина Сергеевна",
+      "bank_role": "Истец",
+      "category": "Прочие исковые дела → прочие (прочие исковые дела)",
+      "type": [
+        "fi_hearing_postponed"
+      ],
+      "details": {
+        "link": "285730656|3b76694f-6907-4ffc-b17d-46aa9bde6e30",
+        "court_domain": "berezovo--hmao.sudrf.ru",
+        "old_hearing_date": "27.11.2026",
+        "old_hearing_time": "12:30",
+        "hearing_date": "04.12.2026",
+        "hearing_time": "09:00",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-2-391/2026",
+      "court": "Нижневартовский районный суд (г. Покачи)",
+      "plaintiff": "ПАО Сбербанк",
+      "defendant": "Окуева Лариса Асламбековна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_new"
+      ],
+      "details": {
+        "link": "282757743|1ad02e18-c4bf-4b0d-9439-ea2100655b89",
+        "court_domain": "vartovray--hmao.sudrf.ru",
+        "hearing_date": "22.12.2026",
+        "hearing_time": "16:30",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-9899/2026",
+      "court": "Сургутский городской суд",
+      "plaintiff": "Сбербанк России ПАО",
+      "defendant": "Лещинская Ксения Игоревна, Лещинская Людмила Ивановна, Лещинский Дмитрий Николаевич",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с наследственными отношениями → Споры, связанные с наследованием имущества → об ответственности наследников по долгам наследодателя",
+      "type": [
+        "fi_hearing_new"
+      ],
+      "details": {
+        "link": "282475914|bd915c6f-2903-4fcf-a37a-1c8959d14f3b",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "hearing_date": "14.01.2027",
+        "hearing_time": "11:50",
+        "hearing_type": "предварительное заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-10105/2026",
+      "court": "Сургутский городской суд",
+      "plaintiff": "Сбербанк России ПАО",
+      "defendant": "Уразов Сергей Юсупович, Уразова Светлана Николаевна",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_resolved",
+        "fi_status_change"
+      ],
+      "details": {
+        "link": "281765839|84411991-a14c-454f-bd7d-886d1b122d3b",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "raw_result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "verdict_label": "удовлетворено",
+        "bank_outcome": "в пользу банка",
+        "decision_date": "30.11.2026",
+        "last_event": "Судебное заседание. 14:30. Зал судебного заседания 515. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 09.11.2026",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "old_status": "В производстве",
+        "new_status": "Решено"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-8248/2026",
+      "court": "Нижневартовский городской суд",
+      "plaintiff": "ПАО Сбербанк",
+      "defendant": "Агаджанов Бахрам Балоглан оглы",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_postponed"
+      ],
+      "details": {
+        "link": "281777661|a03fc08f-df36-4e1e-b8d7-bb67c404be1c",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "old_hearing_date": "30.11.2026",
+        "old_hearing_time": "12:30",
+        "hearing_date": "22.12.2026",
+        "hearing_time": "09:45",
+        "hearing_type": "предварительное заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "2-687/2026",
+      "court": "Югорский районный суд",
+      "plaintiff": "ПАО Сбербанк России",
+      "defendant": "Жуков Алексей Николаевич, ООО ОРС",
+      "bank_role": "Истец",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "type": [
+        "fi_hearing_next"
+      ],
+      "details": {
+        "link": "279545655|b51c7fd5-63e3-4ff8-820c-c7683ded3a96",
+        "court_domain": "ugorsk--hmao.sudrf.ru",
+        "hearing_date": "11.01.2027",
+        "hearing_time": "15:40",
+        "hearing_type": "заседание"
+      },
+      "track": "plaintiff_light"
+    },
+    {
+      "case": "М-7913/2026",
+      "court": "Нижневартовский городской суд",
+      "plaintiff": "ПАО Сбербанк",
+      "defendant": "Нургалиев Кайрат Айтуганович, ООО \"Геотехнолидер\"",
+      "track": "plaintiff_light",
+      "type": [
+        "fi_bank_claim_registered"
+      ],
+      "details": {
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "link": "290597130|0b23e3c0-6b92-4a31-a87d-bbeafe16226b",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "filing_date": "30.11.2026",
+        "left_track": false
+      }
+    },
+    {
+      "case": "М-3264/2026",
+      "court": "Нефтеюганский районный суд",
+      "plaintiff": "ПАО Сбербанк в лице филиала - Югорское отделение № 5940",
+      "defendant": "Курбанова Ясемен Ясар кызы",
+      "track": "plaintiff_light",
+      "type": [
+        "fi_bank_claim_registered"
+      ],
+      "details": {
+        "court_domain": "uganskray--hmao.sudrf.ru",
+        "link": "290550019|df3cefa8-38f6-4a8b-a14a-54ab11282f85",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "filing_date": "30.11.2026",
+        "left_track": false
+      }
+    },
+    {
+      "case": "2-1589/2026",
+      "court": "Когалымский городской суд",
+      "plaintiff": "ПАО \"Сбербанк\"",
+      "defendant": "Гуламжанов Хикматиллабек Даниярбекович",
+      "track": "plaintiff_light",
+      "type": [
+        "fi_bank_claim_registered"
+      ],
+      "details": {
+        "court_domain": "kogalym--hmao.sudrf.ru",
+        "link": "290531764|533162a4-4ac8-40d3-a632-077e881c71cd",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "filing_date": "30.11.2026",
+        "left_track": false
+      }
     }
   ],
   "total_active_appeal": 23,
@@ -1678,5 +2126,5 @@
   ],
   "cass_discovered": [],
   "issue_key": "2026-12-01T07:00:42",
-  "updated_at": "2026-12-01T07:00:42+05:00"
+  "updated_at": "2026-12-01T08:06:02+05:00"
 }
