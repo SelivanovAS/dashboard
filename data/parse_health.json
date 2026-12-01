@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T08:06:00+05:00",
+ "updated_at": "2026-12-01T08:38:49+05:00",
  "sources": {
   "fi:surggor--hmao.sudrf.ru": {
    "counts": [
@@ -404,10 +404,10 @@
     14
    ],
    "zero_streak": 0,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "alerted_zero": false,
    "last_count": 14,
-   "last_run_at": "2026-12-01T08:06:00+05:00",
+   "last_run_at": "2026-12-01T08:38:49+05:00",
    "label": "Берёзовский районный суд"
   },
   "fi:rdj--hmao.sudrf.ru": {
@@ -556,70 +556,63 @@
   }
  },
  "last_run": {
-  "at": "2026-12-01T08:06:00",
+  "at": "2026-12-01T08:38:49",
   "alerts": [],
-  "requests_ok": 138,
-  "requests_failed": 12,
+  "requests_ok": 57,
+  "requests_failed": 2,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 128,
-  "cards_planned": 265,
-  "cards_read_today": 244,
+  "cards_read": 55,
+  "cards_planned": 137,
+  "cards_read_today": 297,
   "cards_planned_today": 379,
-  "daily_attempts": 2,
+  "daily_attempts": 3,
   "instances": {
    "first_instance": {
-    "read": 124,
-    "planned": 249,
-    "read_today": 209,
+    "read": 47,
+    "planned": 123,
+    "read_today": 256,
     "planned_today": 332
    },
    "appeal": {
-    "read": 3,
-    "planned": 5,
-    "read_today": 32,
+    "read": 4,
+    "planned": 4,
+    "read_today": 34,
     "planned_today": 34
    },
    "cassation": {
-    "read": 1,
-    "planned": 11,
-    "read_today": 3,
+    "read": 4,
+    "planned": 10,
+    "read_today": 7,
     "planned_today": 13
    }
   },
   "latency": {
-   "n": 138,
-   "p50": 17.6,
-   "p90": 24.5,
-   "max": 36.3
+   "n": 57,
+   "p50": 18.0,
+   "p90": 23.4,
+   "max": 29.4
   },
   "failure_latency": {
    "http_504": {
-    "n": 11,
-    "p50": 30.1,
-    "p90": 31.2,
-    "max": 33.2
+    "n": 2,
+    "p50": 30.0,
+    "p90": 30.1,
+    "max": 30.1
    },
    "identity_mismatch": {
     "n": 1,
-    "p50": 9.4,
-    "p90": 9.4,
-    "max": 9.4
-   },
-   "read_timeout": {
-    "n": 1,
-    "p50": 65.2,
-    "p90": 65.2,
-    "max": 65.2
+    "p50": 17.5,
+    "p90": 17.5,
+    "max": 17.5
    }
   },
   "fail_kinds": {
-   "http_504": 11,
    "identity_mismatch": 1,
-   "read_timeout": 1
+   "http_504": 2
   },
   "breaker": {
    "mode": "time",
@@ -639,7 +632,7 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 137,
+  "cards_unread_other": 82,
   "run_deadline_seconds": 3300.0,
   "run_deadline_reached": false,
   "appeal_captcha": {
@@ -654,7 +647,7 @@
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
    "fallback_used": false,
    "model_requests": [],
-   "at": "2026-12-01T07:11:14+05:00",
+   "at": "2026-12-01T08:16:25+05:00",
    "status": "skipped_today",
    "max_attempts": 3,
    "attempts": [],
@@ -750,8 +743,8 @@
   "waiting": 18,
   "due": 9,
   "planned": 9,
-  "read": 0,
-  "unread": 9,
+  "read": 3,
+  "unread": 6,
   "published": 0,
   "backfilled": 0,
   "unplanned": 1,
@@ -769,13 +762,13 @@
     "key": "7kas.sudrf.ru|2800001|8Г-12564/2026",
     "number": "8Г-12564/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-12921/2026",
     "number": "8Г-12921/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--hmao.sudrf.ru|2800001|4Г-66/2026",
@@ -847,7 +840,7 @@
     "key": "7kas.sudrf.ru|2800001|8Г-15047/2026",
     "number": "8Г-15047/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-15828/2026",
@@ -899,8 +892,8 @@
   "waiting": 38,
   "due": 2,
   "planned": 2,
-  "read": 0,
-  "unread": 2,
+  "read": 2,
+  "unread": 0,
   "published": 0,
   "backfilled": 0,
   "unplanned": 0,
@@ -942,7 +935,7 @@
     "key": "oblsud--hmao.sudrf.ru|5|1|33-5994/2026",
     "number": "33-5994/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--hmao.sudrf.ru|5|1|33-5492/2026",
@@ -1074,7 +1067,7 @@
     "key": "oblsud--hmao.sudrf.ru|5|1|33-7128/2026",
     "number": "33-7128/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--hmao.sudrf.ru|5|1|33-6838/2026",
@@ -1183,11 +1176,11 @@
  "fi_act_publication_watch": {
   "date": "2026-12-01",
   "region": "hmao",
-  "waiting": 269,
-  "due": 78,
-  "planned": 78,
-  "read": 0,
-  "unread": 78,
+  "waiting": 274,
+  "due": 76,
+  "planned": 76,
+  "read": 2,
+  "unread": 74,
   "published": 0,
   "backfilled": 0,
   "unplanned": 20,
@@ -1234,8 +1227,8 @@
    {
     "key": "vartovgor--hmao.sudrf.ru|1540005|1|2-6693/2026|2026-09-22",
     "number": "2-6693/2026",
-    "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
    },
    {
     "key": "hmray--hmao.sudrf.ru|1540005|1|2-76/2026|2026-05-08",
@@ -1534,7 +1527,7 @@
    {
     "key": "surgray--hmao.sudrf.ru|1540005|1|2-1603/2026|2026-08-12",
     "number": "2-1603/2026",
-    "next_check_at": "2026-12-21",
+    "next_check_at": "2027-01-20",
     "reason": "scheduled"
    },
    {
@@ -2260,8 +2253,8 @@
    {
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-3594/2026|2026-10-13",
     "number": "2-3594/2026",
-    "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
    },
    {
     "key": "uganskray--hmao.sudrf.ru|1540005|1|2-3138/2026|2026-10-16",
@@ -3029,7 +3022,7 @@
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-11313/2026|2026-11-23",
     "number": "2-11313/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    {
     "key": "pth--hmao.sudrf.ru|1540005|1|2-795/2026|2026-11-17",
@@ -3083,7 +3076,7 @@
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-11001/2026|2026-11-26",
     "number": "2-11001/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-10519/2026|2026-11-25",
@@ -3161,7 +3154,7 @@
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-11330/2026|2026-11-25",
     "number": "2-11330/2026",
     "next_check_at": "2026-12-01",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "hmray--hmao.sudrf.ru|1540005|1|2-3629/2026|2026-11-24",
@@ -3210,17 +3203,47 @@
     "number": "2-10105/2026",
     "next_check_at": "2026-12-02",
     "reason": "scheduled"
+   },
+   {
+    "key": "vartovgor--hmao.sudrf.ru|1540005|1|2-7486/2026|2026-11-11",
+    "number": "2-7486/2026",
+    "next_check_at": "2026-12-02",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1540005|1|2-8410/2026|2026-11-24",
+    "number": "2-8410/2026",
+    "next_check_at": "2026-12-02",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1540005|1|2-8420/2026|2026-11-24",
+    "number": "2-8420/2026",
+    "next_check_at": "2026-12-02",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1540005|1|2-7961/2026|2026-11-16",
+    "number": "2-7961/2026",
+    "next_check_at": "2026-12-02",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1540005|1|2-4411/2026|2026-11-03",
+    "number": "2-4411/2026",
+    "next_check_at": "2026-12-02",
+    "reason": "scheduled"
    }
   ]
  },
  "writ_watch": {
   "date": "2026-12-01",
   "region": "hmao",
-  "waiting": 316,
+  "waiting": 320,
   "due": 5,
   "planned": 1,
-  "read": 0,
-  "unread": 1,
+  "read": 1,
+  "unread": 0,
   "published": 0,
   "backfilled": 0,
   "unplanned": 34,
@@ -3387,7 +3410,7 @@
    {
     "key": "pth--hmao.sudrf.ru|1|2-616/2026|09.07.2026",
     "number": "2-616/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
@@ -3471,7 +3494,7 @@
    {
     "key": "ugorsk--hmao.sudrf.ru|1|2-243/2026|06.05.2026",
     "number": "2-243/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
@@ -3609,20 +3632,20 @@
    {
     "key": "uganskray--hmao.sudrf.ru|1|2-1542/2026|20.07.2026",
     "number": "2-1542/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
     "key": "uganskray--hmao.sudrf.ru|1|2-1490/2026|04.05.2026",
     "number": "2-1490/2026",
-    "next_check_at": "2026-12-24",
+    "next_check_at": "2026-12-31",
     "reason": "scheduled"
    },
    {
     "key": "hmray--hmao.sudrf.ru|1|2-3097/2026|29.09.2026",
     "number": "2-3097/2026",
     "next_check_at": "2026-12-01",
-    "reason": "read_timeout"
+    "reason": "checked"
    },
    {
     "key": "hmray--hmao.sudrf.ru|1|2-3025/2026|18.09.2026",
@@ -3801,7 +3824,7 @@
    {
     "key": "surgray--hmao.sudrf.ru|1|2-1656/2026|04.08.2026",
     "number": "2-1656/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
@@ -3813,7 +3836,7 @@
    {
     "key": "surgray--hmao.sudrf.ru|1|2-1723/2026|17.07.2026",
     "number": "2-1723/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
@@ -3825,7 +3848,7 @@
    {
     "key": "surgray--hmao.sudrf.ru|1|2-1603/2026|12.08.2026",
     "number": "2-1603/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
@@ -3837,7 +3860,7 @@
    {
     "key": "surgray--hmao.sudrf.ru|1|2-1628/2026|29.07.2026",
     "number": "2-1628/2026",
-    "next_check_at": "2026-12-07",
+    "next_check_at": "2026-12-08",
     "reason": "decision_cancelled"
    },
    {
@@ -3873,13 +3896,13 @@
    {
     "key": "surgray--hmao.sudrf.ru|1|2-1175/2026|29.05.2026",
     "number": "2-1175/2026",
-    "next_check_at": "2026-12-24",
+    "next_check_at": "2026-12-31",
     "reason": "scheduled"
    },
    {
     "key": "surgray--hmao.sudrf.ru|1|2-1066/2026|22.05.2026",
     "number": "2-1066/2026",
-    "next_check_at": "2026-12-24",
+    "next_check_at": "2026-12-31",
     "reason": "scheduled"
    },
    {
@@ -5319,6 +5342,30 @@
    {
     "key": "surggor--hmao.sudrf.ru|1|2-10105/2026|30.11.2026",
     "number": "2-10105/2026",
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
+   },
+   {
+    "key": "vartovgor--hmao.sudrf.ru|1|2-7486/2026|11.11.2026",
+    "number": "2-7486/2026",
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1|2-8410/2026|24.11.2026",
+    "number": "2-8410/2026",
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1|2-8420/2026|24.11.2026",
+    "number": "2-8420/2026",
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
+   },
+   {
+    "key": "surggor--hmao.sudrf.ru|1|2-7961/2026|16.11.2026",
+    "number": "2-7961/2026",
     "next_check_at": "2026-12-08",
     "reason": "scheduled"
    }
@@ -6974,11 +7021,11 @@
  "parsing_backlog": {
   "date": "2026-12-01",
   "region": "hmao",
-  "cards_unread": 137,
+  "cards_unread": 82,
   "fi_without_card": 0,
   "candidates_pending": 1,
-  "acts_unread": 89,
-  "writs_unread": 1,
+  "acts_unread": 80,
+  "writs_unread": 0,
   "writs_need_review": 33
  },
  "appeal_captcha_last_search": {
@@ -7056,8 +7103,8 @@
  "card_refresh": {
   "date": "2026-12-01",
   "region": "hmao",
-  "planned": 90,
-  "read": 0,
+  "planned": 88,
+  "read": 8,
   "items": [
    {
     "key": "first_instance|https://hmray--hmao.sudrf.ru/modules.php?case_id=279511504&case_uid=4c69d4ea-0f5a-46a6-8af7-dda73930a927&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -7065,7 +7112,7 @@
     "reasons": [
      "writ"
     ],
-    "reason": "read_timeout"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=12157613&case_uid=21a9ebcd-1321-4559-9be6-1af225d3e277&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -7073,7 +7120,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=26887345&case_uid=7d48886c-ad4b-41bf-a71a-9c66f6628d6d&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
@@ -7081,7 +7128,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286154230&case_uid=18e3023f-0f0b-4587-a8f1-a1dd60191540&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -7089,7 +7136,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=12194244&case_uid=3d426514-1156-48ab-946a-d7f49596a256&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -7097,7 +7144,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27122078&case_uid=1a06bdcc-f2b9-43b2-a634-53881378c0c8&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
@@ -7105,7 +7152,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286472812&case_uid=5d1f9aa7-5df5-471e-99f0-363a0ed0352f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -7113,7 +7160,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=13918479&case_uid=3238afb0-926e-4993-8251-8dcdff2985df&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -7121,7 +7168,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286554031&case_uid=bb52fa87-a1bf-4963-ab85-a7eb4fa96d4e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -7129,7 +7176,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16570121&case_uid=abb5624f-9e98-43ad-b270-6bb9725ee78c&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -7293,14 +7340,6 @@
    },
    {
     "key": "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=267218477&case_uid=89ca8dc9-0778-438f-96ac-ffbb8dc5d6c7&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "run_deadline"
-   },
-   {
-    "key": "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=271728837&case_uid=27465a5d-92ab-413b-bda3-c8d822eb5c9e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
     "reasons": [
      "text_waiting"
@@ -7564,14 +7603,6 @@
     "reason": "run_deadline"
    },
    {
-    "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=264225764&case_uid=b9ca05c3-3536-4928-b362-df001a1be963&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "run_deadline"
-   },
-   {
     "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=265880453&case_uid=2908c6c8-b307-4fd6-acf8-de074c6b1afe&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
     "reasons": [
@@ -7783,18 +7814,18 @@
   "instances": {
    "cassation": {
     "planned": 9,
-    "read": 0
+    "read": 3
    },
    "appeal": {
     "planned": 2,
-    "read": 0
+    "read": 2
    },
    "first_instance": {
-    "planned": 79,
-    "read": 0
+    "planned": 77,
+    "read": 3
    }
   },
-  "unread": 90
+  "unread": 80
  },
  "appeal_captcha_day": {
   "region": "hmao",
@@ -7966,23 +7997,23 @@
    },
    "first_instance|https://hmray--hmao.sudrf.ru/modules.php?case_id=279511504&case_uid=4c69d4ea-0f5a-46a6-8af7-dda73930a927&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "read_timeout"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=12157613&case_uid=21a9ebcd-1321-4559-9be6-1af225d3e277&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=26887345&case_uid=7d48886c-ad4b-41bf-a71a-9c66f6628d6d&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286154230&case_uid=18e3023f-0f0b-4587-a8f1-a1dd60191540&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=12194244&case_uid=3d426514-1156-48ab-946a-d7f49596a256&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27063209&case_uid=a84b176a-9f3f-4643-9221-043ad77df120&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
@@ -7990,19 +8021,19 @@
    },
    "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286472812&case_uid=5d1f9aa7-5df5-471e-99f0-363a0ed0352f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=13918479&case_uid=3238afb0-926e-4993-8251-8dcdff2985df&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27122078&case_uid=1a06bdcc-f2b9-43b2-a634-53881378c0c8&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286554031&case_uid=bb52fa87-a1bf-4963-ab85-a7eb4fa96d4e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=16570121&case_uid=abb5624f-9e98-43ad-b270-6bb9725ee78c&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
@@ -8094,7 +8125,7 @@
    },
    "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=271728837&case_uid=27465a5d-92ab-413b-bda3-c8d822eb5c9e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=271978068&case_uid=bb2e752a-5155-45bd-8e52-50144b258418&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -8234,7 +8265,7 @@
    },
    "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=264225764&case_uid=b9ca05c3-3536-4928-b362-df001a1be963&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=265880453&case_uid=2908c6c8-b307-4fd6-acf8-de074c6b1afe&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",

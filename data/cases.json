@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:06:01+05:00",
+  "updated_at": "2026-12-01T08:39:23+05:00",
   "cases": [
     {
       "id": "М-7895/2026",
@@ -2162,8 +2162,8 @@
             "posted_at": "29.10.2026"
           }
         ],
-        "last_checked_at": "2026-11-24",
-        "act_absent_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "appellant_is_bank": false,
         "appellant_status": "Ответчик",
         "judicial_uid": "86RS0004-01-2026-000082-76"
@@ -10922,8 +10922,8 @@
             "posted_at": "30.09.2026"
           }
         ],
-        "last_checked_at": "2026-11-24",
-        "act_absent_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "appellant_is_bank": false,
         "appellant_status": "Ответчик",
         "judicial_uid": "86RS0021-01-2026-000529-65"
@@ -12533,7 +12533,7 @@
           }
         ],
         "link": "16484097|f019f3aa-489e-4437-99b4-351c02b0698a",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "discovered_via_cassation": false,
         "act_absent_checked_at": "2026-11-18",
         "act_detected_at": "2026-11-19",
@@ -27992,7 +27992,7 @@
         "link": "279511504|4c69d4ea-0f5a-46a6-8af7-dda73930a927",
         "act_published": true,
         "act_date": "",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-2460/2026",
@@ -28040,7 +28040,7 @@
         "writ_watch_status": "waiting",
         "writ_watch_reason": "appeal_pending",
         "writ_observed_bank_role": "Истец",
-        "writ_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
         "act_absent_checked_at": "2026-10-22",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-10-23",
@@ -28194,7 +28194,7 @@
         "link": "27289294|475fcb9c-b545-4c61-b748-eff2d5165559",
         "act_published": false,
         "act_date": "",
-        "appellant": "",
+        "appellant": "Ответчик",
         "events": [
           {
             "date": "27.11.2026",
@@ -28206,7 +28206,9 @@
         ],
         "judicial_uid": "86RS0001-01-2026-004143-80",
         "last_checked_at": "2026-12-01",
-        "act_absent_checked_at": "2026-12-01"
+        "act_absent_checked_at": "2026-12-01",
+        "appellant_is_bank": false,
+        "appellant_status": "Ответчик"
       },
       "initial_bank_role": "Истец",
       "import": {
@@ -29506,9 +29508,9 @@
           }
         ],
         "link": "12157613|21a9ebcd-1321-4559-9be6-1af225d3e277",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "discovered_via_cassation": false,
-        "act_absent_checked_at": "2026-11-24"
+        "act_absent_checked_at": "2026-12-01"
       },
       "parent": {
         "id": "33-3073/2026",
@@ -29648,11 +29650,11 @@
         "sent_to_cassation_date": "13.07.2026",
         "decision_date": "02.02.2026"
       },
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "policy_version": 2,
       "attempt_count": 1,
-      "attempt_day": "2026-11-24",
-      "last_attempt_at": "2026-11-24T07:34:06"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "7kas.sudrf.ru|2800001|8Г-13815/2026": {
       "status": "complete",
@@ -30218,9 +30220,9 @@
           }
         ],
         "link": "12194244|3d426514-1156-48ab-946a-d7f49596a256",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "discovered_via_cassation": false,
-        "act_absent_checked_at": "2026-11-24"
+        "act_absent_checked_at": "2026-12-01"
       },
       "parent": {
         "id": "33-1161/2026",
@@ -30373,11 +30375,11 @@
         "objections_set_at": "2025-12-22",
         "objections_emitted": "2026-01-19"
       },
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "policy_version": 2,
       "attempt_count": 1,
-      "attempt_day": "2026-11-24",
-      "last_attempt_at": "2026-11-24T07:34:06"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "7kas.sudrf.ru|2800001|8Г-13152/2026": {
       "status": "complete",
@@ -32231,9 +32233,9 @@
           }
         ],
         "link": "13918479|3238afb0-926e-4993-8251-8dcdff2985df",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "discovered_via_cassation": false,
-        "act_absent_checked_at": "2026-11-24"
+        "act_absent_checked_at": "2026-12-01"
       },
       "parent": {
         "id": "2-2408/2026 (2-13712/2025;)",
@@ -32440,10 +32442,10 @@
         "act_received_at": "2026-10-12T06:53:47+00:00"
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-11-24",
-      "last_attempt_at": "2026-11-24T07:34:06"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "7kas.sudrf.ru|2800001|8Г-15054/2026": {
       "status": "complete",
@@ -33931,36 +33933,14 @@
           }
         ],
         "link": "16484097|f019f3aa-489e-4437-99b4-351c02b0698a",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "discovered_via_cassation": false,
         "act_absent_checked_at": "2026-11-18",
         "act_detected_at": "2026-11-19",
         "act_decision_date": "05.11.2026",
         "act_notification_kind": "new_publication",
         "act_source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16484097&case_uid=f019f3aa-489e-4437-99b4-351c02b0698a&delo_id=2800001&new=2800001",
-        "act_received_at": "2026-11-19T01:59:10+00:00",
-        "act_analysis": {
-          "html": "<p><b>Почему:</b> Апелляционный суд взыскал неустойку за период до предъявления претензии и не применил запрет Постановления Правительства РФ № 326 на начисление санкций за время моратория (с 22.03.2024 по 31.12.2025), а штраф рассчитал с учетом недоказанной неустойки. При этом кассация подтвердила взыскание стоимости устранения недостатков в полном объеме (373 880,48 руб.), так как требование предъявлено до 01.01.2025 и трехпроцентное ограничение ст. 10 ФЗ-214 не применяется.</p>",
-          "source": "llm_summary",
-          "act_date": "05.11.2026",
-          "generated_at": "2026-11-19T03:47:17+00:00",
-          "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-          "source_hash": "7dac8dae9b161595250b46f8e4b76bc77d26b82db1040ce3735b0b0df18b3ce7",
-          "preparation": {
-            "version": "full-act-v1",
-            "source_hash": "7dac8dae9b161595250b46f8e4b76bc77d26b82db1040ce3735b0b0df18b3ce7",
-            "raw_chars": 17452,
-            "prepared_chars": 17452,
-            "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16484097&case_uid=f019f3aa-489e-4437-99b4-351c02b0698a&delo_id=2800001&new=2800001",
-            "court_domain": "7kas.sudrf.ru",
-            "received_at": "2026-11-19T01:59:10+00:00",
-            "case_number": "8Г-16466/2026",
-            "stage": "cassation",
-            "judicial_uid": "86RS0002-01-2024-009001-68",
-            "identity_check": "matched_uid",
-            "status": "ready"
-          }
-        }
+        "act_received_at": "2026-11-19T01:59:10+00:00"
       },
       "parent": {
         "id": "33-5185/2026",
@@ -36937,8 +36917,8 @@
             "posted_at": "30.09.2026"
           }
         ],
-        "last_checked_at": "2026-11-24",
-        "act_absent_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "appellant_is_bank": false,
         "appellant_status": "Ответчик",
         "judicial_uid": "86RS0021-01-2026-000529-65"
@@ -37090,11 +37070,11 @@
         "judicial_uid": "86RS0021-01-2026-000529-65"
       },
       "judicial_uid": "86RS0021-01-2026-000529-65",
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "policy_version": 2,
       "attempt_count": 1,
-      "attempt_day": "2026-11-24",
-      "last_attempt_at": "2026-11-24T07:34:06"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "oblsud--hmao.sudrf.ru|5|1|33-5492/2026": {
       "status": "waiting",
@@ -59522,8 +59502,8 @@
             "posted_at": "29.10.2026"
           }
         ],
-        "last_checked_at": "2026-11-24",
-        "act_absent_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "appellant_is_bank": false,
         "appellant_status": "Ответчик",
         "judicial_uid": "86RS0004-01-2026-000082-76"
@@ -59560,10 +59540,10 @@
       },
       "judicial_uid": "86RS0004-01-2026-000082-76",
       "policy_version": 2,
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-11-24",
-      "last_attempt_at": "2026-11-24T07:34:06"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "oblsud--hmao.sudrf.ru|5|1|33-6931/2026": {
       "status": "complete",
@@ -65488,15 +65468,15 @@
             "posted_at": "22.10.2026"
           }
         ],
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "material_number": "М-3394/2026",
         "accepted_pending_emit": false,
         "judicial_uid": "86RS0002-01-2026-004941-58",
         "decision_date": "22.09.2026",
         "resolved_emitted": true,
-        "act_absent_checked_at": "2026-11-24",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-24"
+        "fi_act_checked_at": "2026-12-01"
       },
       "parent": {
         "id": "2-6693/2026",
@@ -65509,7 +65489,7 @@
       },
       "legacy_absent_checked_at": "2026-10-07",
       "policy_version": 2,
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
       "attempt_day": "2026-11-24",
       "last_attempt_at": "2026-11-24T07:34:06"
@@ -73240,7 +73220,7 @@
         "act_published": false,
         "act_date": "",
         "resolved_emitted": false,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "default_judgment": true,
@@ -73260,10 +73240,10 @@
         "judicial_uid": "86RS0021-01-2026-000054-35",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "events": [
           {
             "date": "23.01.2026",
@@ -75593,7 +75573,7 @@
         "link": "279511504|4c69d4ea-0f5a-46a6-8af7-dda73930a927",
         "act_published": true,
         "act_date": "",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-2460/2026",
@@ -75641,7 +75621,7 @@
         "writ_watch_status": "waiting",
         "writ_watch_reason": "appeal_pending",
         "writ_observed_bank_role": "Истец",
-        "writ_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
         "act_absent_checked_at": "2026-10-22",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-10-23",
@@ -75793,7 +75773,7 @@
       "attempt_count": 1,
       "attempt_day": "2026-10-23",
       "last_attempt_at": "2026-10-23T07:35:28",
-      "completed_at": "2026-10-23"
+      "completed_at": "2026-12-01"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3025/2026|2026-09-18": {
       "status": "complete",
@@ -79735,7 +79715,7 @@
         "link": "274105365|edc47b06-0555-41eb-9ab4-68bcc698ad34",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "resolved_emitted": false,
@@ -79745,10 +79725,10 @@
         "legal_force_emitted": "2026-10-10",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "motivirovka_date": "26.08.2026",
         "decision_date_vacated": "12.08.2026",
         "default_cancel_filed_emitted": "28.09.2026",
@@ -79886,7 +79866,7 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2027-01-20"
     },
     "surgray--hmao.sudrf.ru|1540005|1|2-1563/2026|2026-08-11": {
       "status": "waiting",
@@ -108258,23 +108238,32 @@
         "link": "264225764|b9ca05c3-3536-4928-b362-df001a1be963",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "45RS0023-01-2025-000806-40",
-        "writ_checked_at": "2026-11-24",
-        "act_absent_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-24",
+        "fi_act_checked_at": "2026-12-01",
         "decision_date": "13.10.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ",
+        "writ_watch_status": "complete",
+        "writ_watch_reason": "issued_observation_finished",
         "legal_force_est": "2026-11-14",
         "writ_awaited_since": "2026-11-14",
         "motivirovka_date": "13.10.2026",
         "legal_force_emitted": "2026-11-14",
+        "writs": [
+          {
+            "issue_date": "17.11.2026",
+            "blank_number": "ФС № 051994642",
+            "electronic_id": "",
+            "recipient": "Взыскатель",
+            "status": "Выдан"
+          }
+        ],
         "events": [
           {
             "date": "06.02.2026",
@@ -108374,15 +108363,6 @@
             "name": "Дело сдано в отдел судебного делопроизводства",
             "posted_at": "19.10.2026"
           }
-        ],
-        "writs": [
-          {
-            "issue_date": "17.11.2026",
-            "blank_number": "ФС № 051994642",
-            "electronic_id": "",
-            "recipient": "Взыскатель",
-            "status": "Выдан"
-          }
         ]
       },
       "parent": {
@@ -108395,7 +108375,7 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
       "attempt_day": "2026-11-17",
       "last_attempt_at": "2026-11-17T07:11:32"
@@ -128574,8 +128554,8 @@
       "policy_version": 2,
       "next_check_at": "2026-12-01",
       "attempt_count": 1,
-      "attempt_day": "2026-11-30",
-      "last_attempt_at": "2026-11-30T07:29:52"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "pth--hmao.sudrf.ru|1540005|1|2-795/2026|2026-11-17": {
       "status": "waiting",
@@ -129503,11 +129483,11 @@
         "judicial_uid": "86RS0004-01-2026-019776-67",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "material_number": "М-9125/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -129569,10 +129549,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-01",
+      "next_check_at": "2026-12-02",
       "attempt_count": 1,
-      "attempt_day": "2026-11-30",
-      "last_attempt_at": "2026-11-30T07:29:52"
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10519/2026|2026-11-25": {
       "status": "waiting",
@@ -131231,13 +131211,19 @@
         "judicial_uid": "86RS0004-01-2026-020380-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "material_number": "М-9329/2026",
         "accepted_pending_emit": false,
+        "decision_date": "25.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
         "events": [
           {
             "date": "12.10.2026",
@@ -131294,9 +131280,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "19.11.2026"
           }
-        ],
-        "decision_date": "25.11.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-11330/2026",
@@ -131308,7 +131292,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-01"
+      "next_check_at": "2026-12-02",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-01",
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3629/2026|2026-11-24": {
       "status": "waiting",
@@ -132125,6 +132112,550 @@
         "defendant": "Уразов Сергей Юсупович, Уразова Светлана Николаевна",
         "bank_role": "Истец",
         "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "track": "plaintiff_light",
+        "track_origin": null
+      },
+      "policy_version": 2,
+      "next_check_at": "2026-12-02"
+    },
+    "vartovgor--hmao.sudrf.ru|1540005|1|2-7486/2026|2026-11-11": {
+      "status": "waiting",
+      "created_at": "2026-12-01",
+      "previously_announced": false,
+      "block": {
+        "case_number": "2-7486/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Артеменко А.В.",
+        "filing_date": "11.06.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 10:30. 207. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 18.09.2026",
+        "event_date": "11.11.2026",
+        "hearing_date": "11.11.2026",
+        "hearing_time": "10:30",
+        "link": "275807240|2a37f054-9b41-4fbd-ac0c-c3efb2b97370",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0002-01-2026-005702-06",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "11.06.2026",
+            "time": "13:27",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 13:27. 11.06.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "11.06.2026"
+          },
+          {
+            "date": "11.06.2026",
+            "time": "16:56",
+            "text": "Передача материалов судье. 16:56. 11.06.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "11.06.2026"
+          },
+          {
+            "date": "15.06.2026",
+            "time": "11:57",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 11:57. Оставление иска (заявления, жалобы) без движения. 18.06.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Оставление иска (заявления, жалобы) без движения",
+            "posted_at": "18.06.2026"
+          },
+          {
+            "date": "03.07.2026",
+            "time": "14:12",
+            "text": "Рассмотрение исправленных материалов, поступивших в суд. 14:12. Иск (заявление, жалоба) принят к производству. 23.07.2026",
+            "name": "Рассмотрение исправленных материалов, поступивших в суд",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "03.07.2026",
+            "time": "14:12",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 14:12. 23.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "03.07.2026",
+            "time": "14:12",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 14:12. 23.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "18.09.2026",
+            "time": "11:30",
+            "text": "Предварительное судебное заседание. 11:30. 207. Назначено судебное заседание. 23.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "207",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "11.11.2026",
+            "time": "10:30",
+            "text": "Судебное заседание. 10:30. 207. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 18.09.2026",
+            "name": "Судебное заседание",
+            "place": "207",
+            "result_event": "Вынесено решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "18.09.2026"
+          }
+        ],
+        "decision_date": "11.11.2026",
+        "resolved_emitted": true
+      },
+      "parent": {
+        "id": "2-7486/2026",
+        "plaintiff": "ПАО Сбербанк",
+        "defendant": "Бахмутов Вячеслав Игоревич",
+        "bank_role": "Истец",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "track": "plaintiff_light",
+        "track_origin": null
+      },
+      "policy_version": 2,
+      "next_check_at": "2026-12-02"
+    },
+    "surggor--hmao.sudrf.ru|1540005|1|2-8410/2026|2026-11-24": {
+      "status": "waiting",
+      "created_at": "2026-12-01",
+      "previously_announced": false,
+      "block": {
+        "case_number": "2-8410/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Смирнова Юлия Николаевна",
+        "filing_date": "16.07.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 11:00. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+        "event_date": "24.11.2026",
+        "hearing_date": "24.11.2026",
+        "hearing_time": "11:00",
+        "link": "278836847|471d4c1f-1914-4655-ab43-07c6d508484d",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-014143-88",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "16.07.2026",
+            "time": "13:08",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 13:08. 17.07.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "17.07.2026",
+            "time": "15:34",
+            "text": "Передача материалов судье. 15:34. 17.07.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "14:51",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 14:51. Иск (заявление, жалоба) принят к производству. 21.07.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "14:51",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 14:51. 21.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "14:51",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 14:51. 21.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "05.11.2026",
+            "time": "10:45",
+            "text": "Предварительное судебное заседание. 10:45. Зал судебного заседания 407. Назначено судебное заседание. 21.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "24.11.2026",
+            "time": "11:00",
+            "text": "Судебное заседание. 11:00. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "06.11.2026"
+          }
+        ],
+        "decision_date": "24.11.2026",
+        "resolved_emitted": true
+      },
+      "parent": {
+        "id": "2-8410/2026",
+        "plaintiff": "ПАО Сбербанк в лице филиала Уральский Банк ПАО Сбербанк",
+        "defendant": "ООО \"Юрко\", Хомяков Юрий Юрьевич",
+        "bank_role": "Истец",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "track": "plaintiff_light",
+        "track_origin": null
+      },
+      "policy_version": 2,
+      "next_check_at": "2026-12-02"
+    },
+    "surggor--hmao.sudrf.ru|1540005|1|2-8420/2026|2026-11-24": {
+      "status": "waiting",
+      "created_at": "2026-12-01",
+      "previously_announced": false,
+      "block": {
+        "case_number": "2-8420/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Смирнова Юлия Николаевна",
+        "filing_date": "16.07.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 11:50. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+        "event_date": "24.11.2026",
+        "hearing_date": "24.11.2026",
+        "hearing_time": "11:50",
+        "link": "278820910|eb76363c-7d50-471e-8c35-c34da6a2db88",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-014070-16",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "16.07.2026",
+            "time": "11:00",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 11:00. 17.07.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "17.07.2026",
+            "time": "15:34",
+            "text": "Передача материалов судье. 15:34. 17.07.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "15:04",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 15:04. Иск (заявление, жалоба) принят к производству. 21.07.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "15:04",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 15:04. 21.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "15:04",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 15:04. 21.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "05.11.2026",
+            "time": "12:00",
+            "text": "Предварительное судебное заседание. 12:00. Зал судебного заседания 407. Назначено судебное заседание. 21.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "24.11.2026",
+            "time": "11:50",
+            "text": "Судебное заседание. 11:50. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "06.11.2026"
+          }
+        ],
+        "decision_date": "24.11.2026",
+        "resolved_emitted": true
+      },
+      "parent": {
+        "id": "2-8420/2026",
+        "plaintiff": "ПАО Сбербанк в лице филиала Югорское отделение №5940",
+        "defendant": "Исмагилова Эльвира Абузаровна, Коврижин Константин Сергеевич",
+        "bank_role": "Истец",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "track": "plaintiff_light",
+        "track_origin": null
+      },
+      "policy_version": 2,
+      "next_check_at": "2026-12-02"
+    },
+    "surggor--hmao.sudrf.ru|1540005|1|2-7961/2026|2026-11-16": {
+      "status": "waiting",
+      "created_at": "2026-12-01",
+      "previously_announced": false,
+      "block": {
+        "case_number": "2-7961/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Каликина Ольга Андреевна",
+        "filing_date": "19.06.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 16:00. Зал судебного заседания 418. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 28.10.2026",
+        "event_date": "16.11.2026",
+        "hearing_date": "16.11.2026",
+        "hearing_time": "16:00",
+        "link": "277117497|d93cd384-6c2e-4157-8895-824685affd7f",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-012200-97",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "19.06.2026",
+            "time": "12:47",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 12:47. 22.06.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "22.06.2026"
+          },
+          {
+            "date": "22.06.2026",
+            "time": "16:27",
+            "text": "Передача материалов судье. 16:27. 22.06.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "22.06.2026"
+          },
+          {
+            "date": "23.06.2026",
+            "time": "09:58",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 09:58. Иск (заявление, жалоба) принят к производству. 06.07.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "23.06.2026",
+            "time": "10:00",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 10:00. 06.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "23.06.2026",
+            "time": "10:30",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 10:30. 06.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "28.09.2026",
+            "time": "15:30",
+            "text": "Предварительное судебное заседание. 15:30. Зал судебного заседания 418. Назначено судебное заседание. 06.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 418",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "19.10.2026",
+            "time": "16:00",
+            "text": "Судебное заседание. 16:00. Зал судебного заседания 418. Заседание отложено. ИНЫЕ ПРИЧИНЫ. 29.09.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 418",
+            "result_event": "Заседание отложено",
+            "ground": "ИНЫЕ ПРИЧИНЫ",
+            "posted_at": "29.09.2026"
+          },
+          {
+            "date": "16.11.2026",
+            "time": "16:00",
+            "text": "Судебное заседание. 16:00. Зал судебного заседания 418. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 28.10.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 418",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "28.10.2026"
+          }
+        ],
+        "decision_date": "16.11.2026",
+        "resolved_emitted": true
+      },
+      "parent": {
+        "id": "2-7961/2026",
+        "plaintiff": "Сбербанк России ПАО",
+        "defendant": "Исмагилова Марина Владимировна",
+        "bank_role": "Истец",
+        "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+        "track": "plaintiff_light",
+        "track_origin": null
+      },
+      "policy_version": 2,
+      "next_check_at": "2026-12-02"
+    },
+    "surggor--hmao.sudrf.ru|1540005|1|2-4411/2026|2026-11-03": {
+      "status": "waiting",
+      "created_at": "2026-12-01",
+      "previously_announced": false,
+      "block": {
+        "case_number": "2-4411/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Ким Аркадий Анатольевич",
+        "filing_date": "20.02.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) ОСТАВЛЕН БЕЗ РАССМОТРЕНИЯИСТЕЦ (не просивший о разбирательстве в его отсутствии) НЕ ЯВИЛСЯ В СУД ПО ВТОРИЧНОМУ ВЫЗОВУ",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 10:23. 25.11.2026",
+        "event_date": "23.11.2026",
+        "hearing_date": "03.11.2026",
+        "hearing_time": "09:00",
+        "link": "266834813|e5bc1ac6-469f-4b5e-aa2c-83cf9b8f7005",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-003158-63",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "writ_expected": false,
+        "events": [
+          {
+            "date": "20.02.2026",
+            "time": "09:27",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 09:27. 24.02.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "24.02.2026"
+          },
+          {
+            "date": "24.02.2026",
+            "time": "13:01",
+            "text": "Передача материалов судье. 13:01. 24.02.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "24.02.2026"
+          },
+          {
+            "date": "24.02.2026",
+            "time": "19:35",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 19:35. Иск (заявление, жалоба) принят к производству. 05.03.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "05.03.2026"
+          },
+          {
+            "date": "24.02.2026",
+            "time": "19:35",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 19:35. 05.03.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "05.03.2026"
+          },
+          {
+            "date": "24.02.2026",
+            "time": "19:35",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 19:35. 05.03.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "05.03.2026"
+          },
+          {
+            "date": "06.05.2026",
+            "time": "10:00",
+            "text": "Предварительное судебное заседание. 10:00. Зал судебного заседания 505. 05.03.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 505",
+            "posted_at": "05.03.2026"
+          },
+          {
+            "date": "06.05.2026",
+            "time": "10:05",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 10:05. 18.05.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "18.05.2026"
+          },
+          {
+            "date": "01.09.2026",
+            "time": "09:00",
+            "text": "Предварительное судебное заседание. 09:00. Зал судебного заседания 505. Рассмотрение дела начато с начала. Вступлении в процесс третьего лица, не заявляющего самостоятельных требований относительно предмета спора. 18.05.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 505",
+            "result_event": "Рассмотрение дела начато с начала",
+            "ground": "Вступлении в процесс третьего лица, не заявляющего самостоятельных требований относительно предмета спора",
+            "posted_at": "18.05.2026"
+          },
+          {
+            "date": "01.09.2026",
+            "time": "09:05",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 09:05. 03.09.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "03.09.2026"
+          },
+          {
+            "date": "03.11.2026",
+            "time": "09:00",
+            "text": "Предварительное судебное заседание. 09:00. Зал судебного заседания 505. Иск (заявление, жалоба) оставлены без рассмотрения. ИСТЕЦ (не просивший о разбирательстве в его отсутствии) НЕ ЯВИЛСЯ В СУД ПО ВТОРИЧНОМУ ВЫЗОВУ. 03.09.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 505",
+            "result_event": "Иск (заявление, жалоба) оставлены без рассмотрения",
+            "ground": "ИСТЕЦ (не просивший о разбирательстве в его отсутствии) НЕ ЯВИЛСЯ В СУД ПО ВТОРИЧНОМУ ВЫЗОВУ",
+            "posted_at": "03.09.2026"
+          },
+          {
+            "date": "23.11.2026",
+            "time": "10:23",
+            "text": "Дело сдано в отдел судебного делопроизводства. 10:23. 25.11.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "25.11.2026"
+          }
+        ],
+        "decision_date": "03.11.2026",
+        "resolved_emitted": true
+      },
+      "parent": {
+        "id": "2-4411/2026",
+        "plaintiff": "Сбербанк России ПАО",
+        "defendant": "наследственное имущество умершего заемщика Меремкулов Артур Нурзиевич",
+        "bank_role": "Истец",
+        "category": "Споры, связанные с наследственными отношениями → Споры, связанные с наследованием имущества → об ответственности наследников по долгам наследодателя",
         "track": "plaintiff_light",
         "track_origin": null
       },
@@ -140220,7 +140751,7 @@
         "default_judgment": true,
         "motivirovka_date": "09.07.2026",
         "default_copy_served_date": "21.07.2026",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "default_cancel_filed_emitted": "28.07.2026",
         "default_cancel_hearing_emitted": "10.08.2026",
         "act_text": "2-616/2026\n\n86RS0007-01-2026-001618-62\n\nЗАОЧНОЕ РЕШЕНИЕ\n\nИМЕНЕМ РОССИЙСКОЙ ФЕДЕРАЦИИ\n\n9 июля 2026 года город Пыть-Ях\n\nПыть-Яхский городской суд Ханты-Мансийского автономного округа - Югры в составе председательствующего судьи Дудыревой Ю.В.,\nпри секретаре Шваб К.Ю., рассмотрев в порядке заочного производства гражданское дело по иску ПАО Сбербанк к наследственному имуществу Рычкова Павла Николаевича, Рычковой Светлане Павловне, Максимовой Ольге Павловне, Рычкову Николаю Павловичу о взыскании задолженности по кредитному договору,\n\nУСТАНОВИЛ:\n\nПАО \"Сбербанк\" обратилось в суд с иском к наследственному имуществу Рычкова П.Н. о взыскании задолженности по кредитному договору.\n\nТребования мотивированы тем, что ПАО Сбербанк и Рычков Павел Николаевич заключили договор от 11.08.2022 на предоставление возобновляемой кредитной линии посредством выдачи кредитной карты Сбербанка с предоставленным по ней кредитом и обслуживанием счета по данной карте в российских рублях.\n\nУказанный договор заключён в результате публичной оферты путем оформления Заемщиком заявления на получение кредитной карты Сбербанка.\n\nВо исполнение заключенного договора Заемщику была выдана кредитная карта МИР по эмиссионному контракту от 11.08.2022. Также Заемщику был открыт лицевой счет для отражения операций, проводимых с использованием кредитной карты в соответствии с заключенным договором.\n\nВ соответствии с условиями выпуска и обслуживания кредитной карты ПАО Сбербанк, Условия в совокупности с Памяткой держателя карт ПАО Сбербанк, Памяткой по безопасности при использовании карт, Заявлением на получение карты, надлежащим образом заполненным и подписанным Заемщиком, Альбомом тарифов на услуги, предоставляемые ПАО Сбербанк физическим лицам, являются договором на выпуск и обслуживание банковской карты, открытие счета для учета операций с использованием карты и предоставление Заемщику возобновляемой кредитной линии для проведения операций по счету карты.\n\nСо всеми вышеуказанными документами Заемщик был ознакомлен и обязался их исполнять, о чем свидетельствует подпись в заявлении на получение карты.\n\nВ соответствии с Условиями на сумму основного долга начисляются проценты за пользование кредитом по ставке и на условиях, определенных Тарифами Банка.\n\nПроцентная ставка за пользование кредитом: 25.4 % годовых.\n\nСогласно Общим условиям, погашение кредита и уплата процентов за его использование осуществляется ежемесячно по частям (оплата суммы обязательного платежа) или полностью (оплата суммы общей задолженности) в соответствии с информацией, указанной в отчете, путем пополнения счета карты не позднее 30 календарных дней с даты формирования отчета по карте.\n\nУсловиями предусмотрено, что за несвоевременное погашение обязательного платежа взимается неустойка в соответствии с Тарифами Банка. Сумма неустойки рассчитывается от остатка просроченного основного долга по ставке, установленной Тарифами Банка, и включается в сумму очередной обязательного платежа до полной оплаты Заемщиком всей суммы неустойки, рассчитанной по дату оплаты суммы просроченного основного долга в полном объеме.\n\n29.06.2023 заемщик Рычков Павел Николаевич умер.\n\nИстец просит суд взыскать в пользу ПАО Сбербанк в пределах стоимости наследственного имущества Рычкова Павла Николаевича с наследников сумму задолженности по Кредитному договору от 11.08.2022 за период с 31.07.2023 по 16.12.2025 (включительно) в размере 95 652,90 руб., в том числе: - просроченные проценты - 30 585,55 руб., - просроченный основной долг - 65 067,35 руб., судебные расходы по оплате государственной пошлины в размере 4 000,00 руб. Всего взыскать 99 652 рублей 90 копеек.\n\nОпределением суда к участию в деле привлечены в качестве ответчиков Рычкова С.П., Максимова О.П., Рычков Н.П.\n\nДело рассмотрено в отсутствие истца ПАО \"Сбербанк\", ответчика Рычковой С.П., ответчика Максимовой О.П., ответчика Рычкова Н.П., по правилам ст.ст. 167, 233 ГПК РФ, извещались о времени и месте рассмотрения дела надлежащим образом.\n\nИзучив материалы дела, суд приходит к следующему.\n\nВ соответствии со ст. 819 ГК РФ по кредитному договору банк или иная кредитная организация (кредитор) обязуются предоставить денежные средства заемщику в размере и на условиях, предусмотренных договором, а заемщик обязуется возвратить полученную денежную сумму и уплатить проценты на нее.\n\nВ соответствие со ст. 810 ГК РФ заемщик обязан возвратить заимодавцу полученную сумму займа в срок и в порядке, которые предусмотрены законом. Заимодавец имеет право на получение с заемщика процентов на сумму займа в размере и в порядке, определенных договором (ст. 809 ГК РФ).\n\nСогласно ч. 2 ст. 811 ГК РФ если договором займа предусмотрено возвращение займа по частям (в рассрочку), то при нарушении заемщиком срока, установленного для возврата очередной части займа, заемщик вправе потребовать досрочного возврата всей оставшейся суммы займа вместе с причитающимися процентами.\n\nВ соответствии со статьями 309, 310 Гражданского кодекса Российской Федерации обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства и требованиями закона, иных правовых актов, а при отсутствии таких условий и требований - в соответствии с обычаями или иными обычно предъявляемыми требованиями. Односторонний отказ от исполнения обязательства и одностороннее изменение его условий не допускаются, за исключением случаев, предусмотренных настоящим Кодексом, другими законами или иными правовыми актами.\n\nКак усматривается из материалов дела и установлено в судебном заседании, ПАО Сбербанк и Рычков Павел Николаевич заключили договор от 11.08.2022 на предоставление возобновляемой кредитной линии посредством выдачи кредитной карты Сбербанка с предоставленным по ней кредитом и обслуживанием счета по данной карте в российских рублях.\n\nВо исполнение заключенного договора Заемщику была выдана кредитная карта МИР по эмиссионному контракту от 11.08.2022. Также Заемщику был открыт лицевой счет для отражения операций, проводимых с использованием кредитной карты в соответствии с заключенным договором.\n\nВ соответствии с условиями выпуска и обслуживания кредитной карты ПАО Сбербанк, Условия в совокупности с Памяткой держателя карт ПАО Сбербанк, Памяткой по безопасности при использовании карт, Заявлением на получение карты, надлежащим образом заполненным и подписанным Заемщиком, Альбомом тарифов на услуги, предоставляемые ПАО Сбербанк физическим лицам, являются договором на выпуск и обслуживание банковской карты, открытие счета для учета операций с использованием карты и предоставление Заемщику возобновляемой кредитной линии для проведения операций по счету карты.\n\nСо всеми вышеуказанными документами Заемщик был ознакомлен и обязался их исполнять, о чем свидетельствует подпись в заявлении на получение карты.\n\nВ соответствии с Условиями на сумму основного долга начисляются проценты за пользование кредитом по ставке и на условиях, определенных Тарифами Банка.Процентная ставка за пользование кредитом: 25.4 % годовых.\n\nСогласно Общим условиям, погашение кредита и уплата процентов за его использование осуществляется ежемесячно по частям (оплата суммы обязательного платежа) или полностью (оплата суммы общей задолженности) в соответствии с информацией, указанной в отчете, путем пополнения счета карты не позднее 30 календарных дней с даты формирования отчета по карте.\n\nУсловиями предусмотрено, что за несвоевременное погашение обязательного платежа взимается неустойка в соответствии с Тарифами Банка. Сумма неустойки рассчитывается от остатка просроченного основного долга по ставке, установленной Тарифами Банка, и включается в сумму очередной обязательного платежа до полной оплаты Заемщиком всей суммы неустойки, рассчитанной по дату оплаты суммы просроченного основного долга в полном объеме.\n\n29.06.2023 заемщик Рычков Павел Николаевич умер.\n\nВ соответствии со статьей 129 Гражданского кодекса Российской Федерации, объекты гражданских прав могут свободно отчуждаться или переходить от одного лица к другому в порядке универсального правопреемства (наследование, реорганизация юридического лица) либо иным способом, если они не ограничены в обороте.\n\nВ силу статьи 418 Гражданского кодекса Российской Федерации смерть заемщика не является основанием для прекращения обязательств, вытекающих из кредитного договора, как по уплате основной суммы долга, так и процентов за пользование кредитом.\n\nСогласно пункту 1 статьи 1175 Гражданского кодекса Российской Федерации наследники, принявшие наследство, отвечают по долгам наследодателя солидарно. Каждый из наследников отвечает по долгам наследодателя в пределах стоимости перешедшего к нему наследственного имущества.\n\nТаким образом, наследник должника при условии принятия им наследства становится должником перед кредитором в пределах стоимости перешедшего к нему наследственного имущества.\n\nДля приобретения наследства наследник должен его принять. Принятое наследство признается принадлежащим наследнику со дня открытия наследства независимо от времени его фактического принятия, а также независимо от момента государственной регистрации права наследника на наследственное имущество, когда такое право подлежит государственной регистрации (ст. 1152 ГК Российской Федерации).\n\nИз наследственного дела открытого к имуществу Рычкова П.Н. следует, что с заявлениями о принятии наследства обратились дети наследодателя - Рычкова С.П., Максимова О.П., Рычков Н.П. Наследственное имущество состоит из земельного участка кадастровый номер , местоположение которого установлено относительно ориентира, расположенного за пределами участка. Почтовый адрес ориентира: (выписка из ЕГРН .\n\nКак разъяснено судам в абзаце первом пункта 35, абзаце первом пункта 36, абзаце втором пункта 37 Постановления Пленума Верховного Суда Российской Федерации от 29 мая 2012 года N 9 \"О судебной практике по делам о наследовании\", принятие наследником по закону какого-либо незавещанного имущества из состава наследства или его части, а наследником по завещанию - какого-либо завещанного ему имущества (или его части) означает принятие всего причитающегося наследнику по соответствующему основанию наследства, в чем бы оно ни заключалось и где бы оно ни находилось, включая и то, которое будет обнаружено после принятия наследства; под совершением наследником действий, свидетельствующих о фактическом принятии наследства, следует понимать совершение предусмотренных пунктом 2 статьи 1153 ГК РФ действий, а также иных действий по управлению, распоряжению и пользованию наследственным имуществом, поддержанию его в надлежащем состоянии, в которых проявляется отношение наследника к наследству как к собственному имуществу; факт непринятия наследником наследства может быть установлен после его смерти по заявлению заинтересованных лиц (иных наследников, принявших наследство).\n\nОтветственность по долгам наследодателя несут все принявшие наследство наследники независимо от основания наследования и способа принятия наследства, а также Российская Федерация, города федерального значения Москва и Санкт-Петербург или муниципальные образования, в собственность которых переходит выморочное имущество в порядке наследования по закону.\n\nПринявшие наследство наследники должника становятся солидарными должниками (статья 323 ГК РФ) в пределах стоимости перешедшего к ним наследственного имущества.\n\nОценив представленные сторонами по делу доказательства в их совокупности, учитывая вышеизложенные требования действующего законодательства, а также те обстоятельства, что ответчики обратились к нотариусу с заявлениями о принятии наследства, наследственное имущество состоит из земельного участка, стоимость которого очевидно превышает размер долга, суд приходит к выводу о наличии оснований для удовлетворения требований и возложении на ответчиков солидарной обязанности по возвращению задолженности.\n\nВ соответствии со ст.98 ГПК РФ с ответчиков в пользу ПАО \"Сбербанк\" надлежит взыскать расходы по уплате государственной пошлины в размере 4000 руб.\n\nРуководствуясь ст.ст. 194-198, 233-235 Гражданского процессуального кодекса Российской Федерации, суд\n\nРЕШИЛ:\n\nисковые требования ПАО Сбербанк к наследственному имуществу Рычкова Павла Николаевича, Рычковой Светлане Павловне, Максимовой Ольге Павловне, Рычкову Николаю Павловичу о взыскании задолженности по кредитному договору, удовлетворить.\n\nВзыскать солидарно с Рычковой Светланы Павловны Максимовой Ольги Павловны , Рычкова Николая Павловича в пользу ПАО Сбербанк в пределах стоимости наследственного имущества Рычкова Павла Николаевича сумму задолженности по Кредитному договору от 11.08.2022 за период с 31.07.2023 по 16.12.2025 (включительно) в размере 95 652,90 руб., в том числе: просроченные проценты - 30 585,55 руб., просроченный основной долг - 65 067,35 руб., а также судебные расходы по оплате государственной пошлины в размере 4000,00 руб. Всего взыскать: 99 652 рублей 90 копеек.\n\nОтветчик вправе подать в Пыть-Яхский городской суд ХМАО-Югры заявление об отмене заочного решения суда в течение семи дней со дня вручения ему копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в суд ХМАО-Югры в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении заявления об отмене этого решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешён судом, заочное решение суда может быть обжаловано в апелляционном порядке в суд ХМАО-Югры в течение одного месяца по истечении срока подачи ответчиками заявления об отмене этого решения суда, а в случае, если такое заявление подано, - в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nСудья. Подпись.\n\nКопия верна. Судья Ю.В. Дудырева",
@@ -140248,7 +140779,7 @@
         "act_decision_date": "09.07.2026",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
         "events": [
           {
             "date": "25.06.2026",
@@ -140345,7 +140876,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "surggor--hmao.sudrf.ru|1|2-8869/2026|31.08.2026": {
       "created_at": "2026-10-07",
@@ -142700,7 +143231,7 @@
         "act_published": false,
         "act_date": "",
         "resolved_emitted": false,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "default_judgment": true,
@@ -142720,10 +143251,10 @@
         "judicial_uid": "86RS0021-01-2026-000054-35",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "events": [
           {
             "date": "23.01.2026",
@@ -142859,7 +143390,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "sovetsk--hmao.sudrf.ru|1|2-776/2026|19.08.2026": {
       "created_at": "2026-10-07",
@@ -147741,7 +148272,7 @@
         "act_published": true,
         "act_date": "",
         "resolved_emitted": false,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "default_judgment": true,
@@ -147768,7 +148299,7 @@
         "act_decision_date": "20.07.2026",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
         "events": [
           {
             "date": "01.04.2026",
@@ -147909,7 +148440,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "uganskray--hmao.sudrf.ru|1|2-1490/2026|04.05.2026": {
       "created_at": "2026-10-07",
@@ -147930,7 +148461,7 @@
         "act_date": "",
         "resolved_emitted": true,
         "decision_date": "04.05.2026",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "act_text": "дело № 2-1490/2026\n\nУИД 86RS0007-01-2026-001469-24\n\nЗ А О Ч Н О Е Р Е Ш Е Н И Е\n\nИМЕНЕМ РОССИЙСКОЙ ФЕДЕРАЦИИ\n\n04 мая 2026 года г. Нефтеюганск\n\nНефтеюганский районный суд Ханты-Мансийского автономного округа – Югры в составе:\n\nпредседательствующего судьи Ефремовой И.Б.\n\nпри секретаре Шабалиной В.А.\n\nрассмотрев в открытом судебном заседании гражданское дело по исковому заявлению публичного акционерного общества «Сбербанк России» в лице Югорского отделения №5940 к Мамедовой Назакет Дунямалы кызы о расторжении кредитного договора, взыскании задолженности по кредитному договору, обращении взыскания на заложенное имущество, возмещении понесенных судебных расходов\n\nУ С Т А Н О В И Л:\n\nПубличное акционерное общество «Сбербанк России» в лице Югорского отделения №5940 обратилось с исковыми требованиями к Мамедовой Назакет Дунямалы кызы о расторжении кредитного договора №, заключенного 21 февраля 2025 года, взыскании задолженности по кредитному договору за период с 23 июня 2025 года по 28 октября 2025 года в сумме 2 441 210 рублей 89 копеек, в том числе:\n\n- 2 142 090 рублей 53 копейки – основной долг;\n\n- 288 281 рубль 32 копейки – просроченные проценты;\n\n- 152 рубля 63 копейки – неустойка на просроченный основной долг;\n\n- 10 686 рублей 41 копейка – неустойка на просроченные проценты.\n\nТакже истец просит взыскать с ответчика проценты в размере 30,80% годовых, начисляемых на остаток задолженности по кредиту, начиная с 29 октября 2025 года до дня вступления решения суда о расторжении кредитного договора в законную силу на сумму задолженности в размере 2 142 090 рублей 53 копейки, возместить расходы по уплате государственной пошлины, обратить взыскание на заложенное имущество - земельный участок кадастровый №, расположенный по адресу: (адрес), площадь 999+/-16, определив способ продажи его в виде публичных торгов, установив начальную продажную цену в сумме 275 200 рублей.\n\nИсковые требования мотивированы тем, что 21 февраля 2025 года с ответчиком заключен кредитный договор № в соответствии, с которым ей предоставлен кредит в сумме 2 149 630 рублей на 240 месяцев. Ответчик обязалась вернуть кредит и уплатить проценты за пользование денежными средствами в размере 30,80% годовых. Кредит предоставлен на приобретение земельного участка кадастровый №, расположенного по адресу: (адрес), площадь 999+/-16. Однако ответчик не надлежащим образом исполняет свои обязательства по кредитному договору в части возврата денежных средств и уплаты процентов за пользование денежными средствами. Истец направил ответчику требование, которым уведомил о досрочном истребовании кредита, а также о расторжении кредитного договора, однако ответчиком требование не удовлетворено. Задолженность ответчика по кредитному договору № от 21 февраля 2025 года за период с 23 июня 2025 года по 28 октября 2025 года составляет 2 441 210 рублей 89 копеек, в том числе:\n\n- 2 142 090 рублей 53 копейки – основной долг;\n\n- 288 281 рубль 32 копейки – просроченные проценты;\n\n- 152 рубля 63 копейки – неустойка на просроченный основной долг;\n\n- 10 686 рублей 41 копейка – неустойка на просроченные проценты.\n\nКроме того, заключая кредитный договор, стороны установили, что исполнение обязательств по нему обеспечивается залогом (ипотекой) земельного участка, кадастровый №, расположенного по адресу: (адрес), площадь 999+/-16.\n\nПредставитель истца в судебное заседание не явился, просил рассмотреть дело в его отсутствие, о времени и месте судебного заседания извещен (л.д.6,76).\n\nОтветчик в судебное заседание не явилась, направленное ей извещение о времени и месте судебного заседания ею не получено, поскольку она за ним не явилась (л.д. 75,78).\n\nВ соответствии со ст. ст. 167, 233 Гражданского процессуального кодекса Российской Федерации суд считает возможным рассмотреть дело в отсутствие сторон, в порядке заочного судопроизводства.\n\nИсследовав имеющиеся доказательства, суд приходит к следующему.\n\nВ соответствии со ст. 309 Гражданского кодекса Российской Федерации обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства и требованиями закона, иных правовых актов, а при отсутствии таких условий и требований - в соответствии с обычаями делового оборота или иными обычно предъявляемыми требованиями.\n\nВ соответствии со ст. 310 Гражданского кодекса Российской Федерации односторонний отказ от исполнения обязательства и одностороннее изменение его условий не допускаются, за исключением случаев, предусмотренных законом. Односторонний отказ от исполнения обязательства, связанного с осуществлением его сторонами предпринимательской деятельности, и одностороннее изменение условий такого обязательства допускаются также в случаях, предусмотренных договором, если иное не вытекает из закона или существа обязательства.\n\nВ соответствии со ст. 819 Гражданского кодекса Российской Федерации по кредитному договору банк или иная кредитная организация (кредитор) обязуются предоставить денежные средства (кредит) заемщику в размере и на условиях, предусмотренных договором, а заемщик обязуется возвратить полученную денежную сумму и уплатить проценты на нее.\n\nК отношениям по кредитному договору применяются правила, предусмотренные параграфом 1 главы 42 ГК РФ, если иное не предусмотрено правилами данного параграфа и не вытекает из существа кредитного договора.\n\nВ силу ст. 807 Гражданского кодекса Российской Федерации по договору займа одна сторона (заимодавец) передает в собственность другой стороне (заемщику) деньги или другие вещи, определенные родовыми признаками, а заемщик обязуется возвратить заимодавцу такую же сумму денег (сумму займа) или равное количество других полученных им вещей того же рода и качества.\n\nСогласно ст. 809 Гражданского кодекса Российской Федерации, если иное не предусмотрено законом или договором займа, заимодавец имеет право на получение с заемщика процентов на сумму займа в размерах и в порядке, определенных договором. При отсутствии в договоре условия о размере процентов их размер определяется существующей в месте жительства заимодавца, а если заимодавцем является юридическое лицо, в месте его нахождения ставкой банковского процента (ставкой рефинансирования) на день уплаты заемщиком суммы долга или его соответствующей части.\n\nСогласно п. 4 ст. 809 Гражданского кодекса Российской Федерации в случае возврата досрочно суммы займа, предоставленного под проценты в соответствии с п. 2 ст. 810 настоящего Кодекса, заимодавец имеет право на получение с заемщика процентов по договору займа, начисленных включительно до дня возврата суммы займа полностью или ее части.\n\nВ соответствии с ч.1 ст. 810 ГК РФ заемщик обязан возвратить заимодавцу полученную сумму займа в срок и в порядке, которые предусмотрены договором.\n\nСогласно ч.2 ст. 811 ГК РФ, если договором займа предусмотрено возвращение займа по частям (в рассрочку), то при нарушении заемщиком срока, установленного для возврата очередной части займа, заимодавец вправе потребовать досрочного возврата всей оставшейся суммы займа вместе с причитающимися процентами.\n\nВ судебном заседании установлено, что 21 февраля 2025 года между истцом и ответчиком заключен кредитный договор № в соответствии, с которым истец обязался предоставить ответчику денежные средства в сумме 2 149 630 рублей на 240 месяцев, а ответчик обязалась вернуть кредит и уплатить проценты за пользование денежными средствами в размере 30,80% годовых. Кредит предоставлен на приобретение земельного участка кадастровый №, расположенного по адресу: (адрес). Ответчик обязалась производить погашение кредита аннуитетными платежами 21 числа каждого месяца. Ответчик должна была возвращать кредит и платить проценты за пользование денежными средствами:\n\n- с 21 марта 2025 года по 21 февраля 2030 года по 56 231 рубль 97 копеек;\n\n- с 21 марта 2030 года по 21 февраля 2035 года по 52 141 рубль 17 копеек;\n\n- с 21 марта 2035 года по 21 февраля 2045 года по 49 821 рубль 22 копейки. За несвоевременное погашение задолженности ответчик обязалась уплатить неустойку. Исполнение обязательств заемщика по договору обеспечено ипотекой (залогом) земельного участка (кадастровый №), расположенного по адресу: (адрес), площадь 999+/-16 (л.д.17,32).\n\nБанк исполнил свои обязательства по кредитному договору, предоставив ответчику денежные средства 21 февраля 2025 года в сумме 2 149 630 рублей, что подтверждается справкой о зачислении суммы кредита (л.д.45,47).\n\nОднако ответчик обязательства по кредитному договору исполняет ненадлежащим образом, систематически допускает нарушения сроков возврата денежных средств, что подтверждается выпиской по счету (л.д.13-16).\n\nЗадолженность ответчика Мамедовой Н.Д. по кредитному договору № от 21 февраля 2025 года за период с 23 июня 2025 года по 28 октября 2025 года составляет 2 441 210 рублей 89 копеек, в том числе:\n\n- 2 142 090 рублей 53 копейки – основной долг;\n\n- 288 281 рубль 32 копейки – просроченные проценты;\n\n- 152 рубля 63 копейки – неустойка на просроченный основной долг;\n\n- 10 686 рублей 41 копейка – неустойка на просроченные проценты, в том числе:\n\n- 2 463 738 рублей 18 копеек – просроченный основной долг;\n\n- 184 173 рубля 37 копеек – начисленные проценты;\n\n- 14 374 рубля 50 копеек – штрафы и неустойки (л.д. 13).\n\nУказанный расчет соответствует принципам относимости и допустимости доказательств, поэтому судом принимается при определении размера задолженности, имеющейся у ответчика перед истцом по кредитному договору.\n\nПри указанных обстоятельствах требования истца о взыскании с ответчика задолженности по кредитному договору № от 21 февраля 2025 года в сумме 2 441 210 рублей 89 копеек являются обоснованными и подлежат удовлетворению. Также с ответчика подлежат взысканию проценты в размере 30,80% годовых на сумму задолженности в размере 2 142 090 рублей 53 копейки, начисленные с 29 октября 2025 года по день вступления в законную силу решения суда.\n\nКроме того, в соответствии со ст. 348 Гражданского кодекса Российской Федерации взыскание на заложенное имущество для удовлетворения требований залогодержателя (кредитора) может быть обращено в случае неисполнения или ненадлежащего исполнения должником обеспеченного залогом обязательства по обстоятельствам, за которые он отвечает. Если договором залога не предусмотрено иное, обращение взыскания на имущество, заложенное для обеспечения обязательства, исполняемого периодическими платежами, допускается при систематическом нарушении сроков их внесения, то есть при нарушении сроков внесения платежей более чем три раза в течение двенадцати месяцев, предшествующих дате обращения в суд или дате направления уведомления об обращении взыскания на заложенное имущество во внесудебном порядке, даже при условии, что каждая просрочка незначительна.\n\nВ соответствии с п. 1 ст. 349 Гражданского кодекса Российской Федерации обращение взыскания на заложенное имущество осуществляется по решению суда, если соглашением залогодателя и залогодержателя не предусмотрен внесудебный порядок обращения взыскания на заложенное имущество.\n\nВ соответствии с п. 1 ст. 77 Федерального закона от 16 июля 1998 года №ФЗ-102 «Об ипотеке (залоге недвижимости)» жилое помещение, приобретенное либо построенное полностью или частично с использованием кредитных средств банка или иной кредитной организации либо средств целевого займа, предоставленного другим юридическим лицом на приобретение или строительство указанного жилого помещения, находится в залоге с момента государственной регистрации ипотеки в Едином государственном реестре прав на недвижимое имущество и сделок с ним.\n\nВ соответствии с п. 5 ст. 54.1 Федерального закона от 16 июля 1998 года №ФЗ-102 «Об ипотеке (залоге недвижимости)» если договором об ипотеке не предусмотрено иное, обращение взыскания на имущество, заложенное для обеспечения обязательства, исполняемого периодическими платежами, допускается при систематическом нарушении сроков их внесения, то есть при нарушении сроков внесения платежей более чем три раза в течение 12 месяцев, предшествующих дате обращения в суд или дате направления уведомления об обращении взыскания на заложенное имущество во внесудебном порядке, даже при условии, что каждая просрочка незначительна.\n\nВ соответствии с п. 2 ст. 54 Федерального закона от 16 июля 1998 года №ФЗ-102 «Об ипотеке (залоге недвижимости)» принимая решение об обращении взыскания на имущество, заложенное по договору об ипотеке, суд должен определить и указать в нем:\n\n1) суммы, подлежащие уплате залогодержателю из стоимости заложенного имущества, за исключением сумм расходов по охране и реализации имущества, которые определяются по завершении его реализации. Для сумм, исчисляемых в процентном отношении, должны быть указаны сумма, на которую начисляются проценты, размер процентов и период, за который они подлежат начислению;\n\n2) наименование, место нахождения, кадастровый номер или номер записи о праве в Едином реестре прав на недвижимое имущество и сделок с ним заложенного имущества, из стоимости которого удовлетворяются требования залогодержателя;\n\n3) способ и порядок реализации заложенного имущества, на которое обращается взыскание.\n\n4) начальную продажную цену заложенного имущества при его реализации. Начальная продажная цена имущества на публичных торгах определяется на основе соглашения между залогодателем и залогодержателем, достигнутого в ходе рассмотрения дела в суде, а в случае спора - самим судом. Если начальная продажная цена заложенного имущества определяется на основании отчета оценщика, она устанавливается равной восьмидесяти процентам рыночной стоимости такого имущества, определенной в отчете оценщика.\n\nФакт возникновения залога земельного участка (кадастровый №), расположенного по адресу: (адрес), площадь 999+/-16, принадлежащего на праве собственности ответчику, в пользу истца подтверждается сведениями из Единого государственного реестра недвижимости (л.д.40).\n\nСуд приходит к выводу, что требования истца об обращении взыскания на заложенное имущество – земельный участок (кадастровый №), расположенный по адресу: (адрес), принадлежащий ответчику на праве собственности являются обоснованными, поскольку установлено, что она не исполняет надлежащим образом обязательства по кредитному договору в части возврата денежных средств и уплате процентов за пользование денежными средствами с июня 2025 года, то есть более трех раз в течение двенадцати месяцев, предшествующих обращению истца в суд 27 марта 2026 года с настоящим исковым заявлением (л.д.5).\n\nРазрешая вопрос о начальной продажной цене указанного земельного участка, суд принимает в качестве доказательства отчет ООО «(иные данные)» №, согласно которого стоимость спорного земельного участка установлена в размере 344 000 рублей (л.д.51).\n\nДоказательств об иной стоимости земельного участка не предоставлено.\n\nУчитывая, что рыночная стоимость недвижимого имущества, установленная оценщиком, составляет 344 000 рублей, тогда, начальная продажная цена указанного земельного участка составляет 275 200 рублей (344 000 х 80%).\n\nКроме того, в соответствии с п.2 ст. 450 Гражданского кодекса Российской Федерации по требованию одной из сторон договор может быть изменен или расторгнут по решению суда только при существенном нарушении договора другой стороной… Существенным признается нарушение договора одной из сторон, которое влечет для другой стороны такой ущерб, что она в значительной степени лишается того, на что была вправе рассчитывать при заключении договора.\n\nПоскольку со стороны ответчика имеет место существенное нарушение условий кредитного договора в части возврата суммы кредита и уплаты процентов, следовательно, есть все основания для расторжения кредитного договора.\n\nОтветчик уведомлялся банком о расторжении договора и необходимости досрочного возврата кредита, на указанное требование ответчик не ответила (л.д.54-56).\n\nВ соответствии со ст. 98 Гражданского процессуального кодекса Российской Федерации стороне, в пользу которой состоялось решение суда, суд присуждает возместить с другой стороны все понесенные по делу судебные расходы.\n\nПоскольку исковые требования истца подлежат удовлетворению, с ответчика в пользу истца в возмещение понесенных судебных расходов подлежат взысканию денежные средства, в связи с оплатой государственной пошлины, в сумме 79 412 рублей, указанные расходы подтверждены платежными поручениями ( л.д.7).\n\nРуководствуясь ст. ст. 194-199,233 Гражданского процессуального кодекса Российской Федерации, суд\n\nР Е Ш И Л:\n\nИсковые требования публичного акционерного общества «Сбербанк России» удовлетворить.\n\nРасторгнуть кредитный договор №, заключенный 21 февраля 2025 года между публичным акционерным обществом «Сбербанк России» и Мамедовой Назакет Дунямалы кызы.\n\nВзыскать с Мамедовой Назакет Дунямалы кызы (ИНН №) в пользу публичного акционерного общества «Сбербанк России» (ИНН №) задолженность по кредитному договору № от 21 февраля 2025 года за период с 23 июня 2025 года по 28 октября 2025 года в сумме 2 441 210 рублей 89 копеек, в том числе:\n\n- 2 142 090 рублей 53 копейки – основной долг;\n\n- 288 281 рубль 32 копейки – просроченные проценты;\n\n- 152 рубля 63 копейки – неустойка на просроченный основной долг;\n\n- 10 686 рублей 41 копейка – неустойка на просроченные проценты.\n\nВзыскать с Мамедовой Назакет Дунямалы кызы (ИНН №) в пользу публичного акционерного общества «Сбербанк России» (ИНН №) проценты в размере 38,80% годовых, начиная с 29 октября 2025 года и до дня вступления решения суда в законную силу на сумму задолженности в размере 2 142 090 рублей 53 копейки.\n\nВзыскать с Мамедовой Назакет Дунямалы кызы (ИНН №) в пользу публичного акционерного общества «Сбербанк России» (ИНН №) в возмещение понесенных судебных расходов в связи с уплатой государственной пошлины, денежные средства в сумме 79 412 рублей.\n\nОбратить взыскание на заложенное имущество, принадлежащее на праве собственности Мамедовой Назакет Дунямалы кызы (ИНН №)– земельный участок кадастровый №, расположенный по адресу: (адрес), площадь 999+/-16, путем продажи с публичных торгов, установив начальную продажную стоимость в размере 275 200 рублей.\n\nКопия заочного решения суда высылается ответчику не позднее чем в течение трех дней со дня его принятия с уведомлением о вручении.\n\nИстцу, не присутствовавшему в судебном заседании и просившему суд рассмотреть дело в его отсутствие, копия заочного решения суда высылается не позднее чем в течение трех дней со дня его принятия с уведомлением о вручении.\n\nОтветчик вправе подать в Нефтеюганский районный суд ХМАО-Югры заявление об отмене заочного решения суда в течение семи дней со дня вручения ему копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в суд ХМАО-Югры в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении заявления об отмене этого решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешён судом, заочное решение суда может быть обжаловано в апелляционном порядке в суд ХМАО-Югры в течение одного месяца по истечении срока подачи ответчиком заявления об отмене этого решения суда, а в случае, если такое заявление подано, - в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nСудья Нефтеюганского\n\nрайонного суда",
         "delo_id": 1540005,
         "srv_num": 1,
@@ -147946,7 +148477,7 @@
         "judicial_uid": "86RS0007-01-2026-001469-24",
         "writ_watch_status": "waiting",
         "writ_watch_reason": "awaiting_writ",
-        "writ_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
         "act_received_at": "2026-10-13T01:30:23+00:00",
         "act_source_url": "https://uganskray--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=268818803&case_uid=7646a2be-974c-46f9-815f-dfa115d5516a&delo_id=1540005&new=0",
         "act_decision_date": "04.05.2026",
@@ -148050,7 +148581,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": true,
-      "next_check_at": "2026-12-24"
+      "next_check_at": "2026-12-31"
     },
     "hmray--hmao.sudrf.ru|1|2-3097/2026|29.09.2026": {
       "created_at": "2026-10-07",
@@ -148069,7 +148600,7 @@
         "link": "279511504|4c69d4ea-0f5a-46a6-8af7-dda73930a927",
         "act_published": true,
         "act_date": "",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-2460/2026",
@@ -148117,7 +148648,7 @@
         "writ_watch_status": "waiting",
         "writ_watch_reason": "appeal_pending",
         "writ_observed_bank_role": "Истец",
-        "writ_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
         "act_absent_checked_at": "2026-10-22",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-10-23",
@@ -148267,10 +148798,10 @@
         "current_stage": "appeal"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-01",
-      "attempt_count": 1,
+      "next_check_at": "2026-12-08",
+      "attempt_count": 2,
       "attempt_day": "2026-12-01",
-      "last_attempt_at": "2026-12-01T08:04:44"
+      "last_attempt_at": "2026-12-01T08:35:03"
     },
     "hmray--hmao.sudrf.ru|1|2-3025/2026|18.09.2026": {
       "created_at": "2026-10-07",
@@ -154592,7 +155123,7 @@
         "link": "276958130|e90d481e-8756-4c7b-a071-73d70b2352f0",
         "act_published": true,
         "act_date": "",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "resolved_emitted": false,
@@ -154605,7 +155136,7 @@
         "act_text": "Дело № 2-1656/2026\n\n86RS0005-01-2026-002060-06\n\nЗАОЧНОЕ РЕШЕНИЕ\n\nИМЕНЕМ РОССИЙСКОЙ ФЕДЕРАЦИИ\n\n4 августа 2026 года г. Сургут\n\nСургутский районный суд Ханты-Мансийского автономного округа - Югры в составе председательствующего судьи Тюленева В.В., при секретаре Садардинове Р.А., рассмотрев в открытом судебном заседании гражданское дело по иску ПАО «Сбербанк» к Куванаева С.К. о расторжении договора, взыскании задолженности по кредиту, обращении взыскания на заложенное имущество\n\nУСТАНОВИЛ:\n\nПАО «Сбербанк» обратилось в суд с указанным иском, мотивируя свои требования тем, что ДД.ММ.ГГГГ между ПАО «Сбербанк» и Куванаева С.К. заключен кредитный договор № на сумму 3 500 000 рублей на срок 240 месяцев под 12,5 % годовых, на приобретение и под залог квартиры, расположенной по адресу: <адрес>.\n\nВ связи с ненадлежащим исполнением Куванаева С.К. условий кредитного договора образовалась задолженность.\n\nНа основании изложенного ПАО «Сбербанк» просит расторгнуть кредитный договор № от ДД.ММ.ГГГГ.\n\nВзыскать с Куванаева С.К. в пользу ПАО «Сбербанк» в счет задолженности по кредиту за период с ДД.ММ.ГГГГ по ДД.ММ.ГГГГ 2 812 660 рублей 77 копеек, в счет расходов по оплате госпошлины 63 126 рублей 61 копейку.\n\nОбратить взыскание на заложенное имущество – квартиру, расположенную по адресу: <адрес>, путем продажи с публичных торгов установив начальную цену продажи 3 489 600 рублей.\n\nВзыскать с Куванаева С.К. в пользу ПАО «Сбербанк» проценты за пользование кредитом в размере 12,5 % годовых, начисляемых на сумму основного долга в размере 2 069 919 рублей 35 копеек, начиная с ДД.ММ.ГГГГ до дня вступления решения в законную силу.\n\nПредставитель истца ПАО «Сбербанк» в судебное заседание не явился, о времени и месте судебного заседания извещен надлежащим образом.\n\nОтветчик Куванаева С.К. в судебное заседание не явилась, надлежащим образом извещалась о времени и месте рассмотрения дела.\n\nВ соответствии со ст. 233 ГПК РФ дело рассмотрено в отсутствие ответчика в порядке заочного производства.\n\nИзучив и проанализировав материалы дела, суд приходит к следующему.\n\nУстановлено, что ДД.ММ.ГГГГ между ПАО «Сбербанк» и Куванаева С.К. заключен кредитный договор № на сумму 3 500 000 рублей на срок 240 месяцев под 12,5 % годовых, на приобретение и под залог квартиры, расположенной по адресу: <адрес>.\n\nВ связи с ненадлежащим исполнением Куванаева С.К. условий кредитного договора образовалась задолженность в размере 2 812 660 рублей 77 копеек.\n\nДанные обстоятельства подтверждаются общими условиями кредитования; дополнительным соглашением к кредитному договору; заключением об оценке №; выпиской из ЕГРН; договором купли-продажи квартиры; графиком платежей; кредитным договором; выпиской по счету.\n\nСогласно ст. 307 ГК РФ, в силу обязательства одно лицо (должник) обязано совершить в пользу другого лица (кредитора) определенное действие, как то: передать имущество, выполнить работу, уплатить деньги и т.п., либо воздержаться от определенного действия, а кредитор имеет право требовать от должника исполнения его обязанности.\n\nСогласно ст. 310 ГК РФ, односторонний отказ от исполнения обязательства и одностороннее изменение его условий не допускаются, за исключением случаев, предусмотренных законом. Односторонний отказ от исполнения обязательства, связанного с осуществлением его сторонами предпринимательской деятельности, и одностороннее изменение условий такого обязательства допускаются также в случаях, предусмотренных договором, если иное не вытекает из закона или существа обязательства.\n\nВ силу ст. 819 ГК РФ по кредитному договору банк или иная кредитная организация обязуются предоставить денежные средства заемщику в размере и на условиях, предусмотренных договором, а заемщик обязуется возвратить полученную денежную сумму и уплатить проценты на нее.\n\nВ силу ч.1 ст. 810 ГК РФ заемщик обязан возвратить займодавцу полученную сумму займа в срок и в порядке, которые предусмотрены договором займа.\n\nСогласно ч.1 ст. 809 ГК РФ, если иное не предусмотрено законом или договором займа, займодавец имеет право на получение с заемщика процентов на сумму займа в размерах и в порядке, определенных договором. При отсутствии в договоре условия о размере процентов их размер определяется существующей в месте жительства займодавца, а если займодавцем является юридическое лицо, в месте его нахождения ставкой банковского процента (ставкой рефинансирования) на день уплаты заемщиком суммы долга или его соответствующей части.\n\nВ соответствии со ст. 330 ГК РФ неустойкой (штрафом, пеней) признается определенная законом или договором денежная сумма, которую должник обязан уплатить кредитору в случае неисполнения или ненадлежащего исполнения обязательства, в частности в случае просрочки исполнения. По требованию об уплате неустойки кредитор не обязан доказывать причинение ему убытков.\n\nВ соответствии с ч.1 ст. ст. 395 ГК РФ в случаях неправомерного удержания денежных средств, уклонения от их возврата, иной просрочки в их уплате подлежат уплате проценты на сумму долга. Размер процентов определяется ключевой ставкой Банка России, действовавшей в соответствующие периоды. Эти правила применяются, если иной размер процентов не установлен законом или договором.\n\nВ силу ч.1 ст. 348 ГК РФ взыскание на заложенное имущество для удовлетворения требований залогодержателя может быть обращено в случае неисполнения или ненадлежащего исполнения должником обеспеченного залогом обязательства.\n\nВ соответствии с ч.1 ст. 349 ГК РФ обращение взыскания на заложенное имущество осуществляется по решению суда, если соглашением залогодателя и залогодержателя не предусмотрен внесудебный порядок обращения взыскания на заложенное имущество.\n\nСогласно ст. 350 ГК РФ реализация заложенного имущества, на которое взыскание обращено на основании решения суда, осуществляется путем продажи с публичных торгов в порядке, установленном настоящим Кодексом и процессуальным законодательством, если законом или соглашением между залогодержателем и залогодателем не установлено, что реализация предмета залога осуществляется в порядке, установленном абзацами вторым и третьим пункта 2 статьи 350.1 настоящего Кодекса.\n\nОбеспечением исполнения обязательства по кредитному договору является квартира, расположенная по адресу: <адрес>.\n\nВ силу ст. 56 Федерального Закона № 102-ФЗ от 16.07.1998г. «Об ипотеке», имущество, заложенное по договору об ипотеке, на которое по решению суда обращается взыскание, должно быть реализовано путем продажи с публичных торгов.\n\nВ соответствии с п. 2 ст. 54 Федерального Закона от 16.07.1998 г. № 102-ФЗ «Об ипотеке» принимая решение об обращении взыскания на имущество, заложенное по договору об ипотеке, суд должен определить и указать в нем: начальную продажную цену заложенного имущества при его реализации. Начальная продажная цена имущества па публичных торгах определяется на основе соглашения между залогодателем и залогодержателем, а в случае спора - самим судом. Если начальная продажная цена заложенного имущества определяется на основании отчета оценщика, она устанавливается равной восьмидесяти процентам рыночной стоимости такого имущества, определенной в отчете оценщика.\n\nСогласно заключению о стоимости №, рыночная стоимость недвижимого имущества составляет 4 362 000 рублей, следовательно, начальная продажная стоимость составляет 3 489 600 рублей.\n\nПри таких обстоятельствах, суд считает требование истца об обращении взыскания на заложенное имущество и взыскании задолженности по кредитному договору подлежащими удовлетворению.\n\nСогласно ч. 2 ст. 450 ГПК РФ по требованию одной из сторон договор может быть изменен или расторгнут по решению суда только при существенном нарушении договора другой стороной. Существенным признается нарушение договора одной из сторон, которое влечет для другой стороны такой ущерб, что она в значительной степени лишается того, на что была вправе рассчитывать при заключении договора.\n\nСогласно ч. 2 ст. 452 ГК РФ требование об изменении или о расторжении договора может быть заявлено стороной в суд только после получения отказа другой стороны на предложение изменить или расторгнуть договор либо неполучения ответа в срок, указанный в предложении или установленный законом либо договором, а при его отсутствии - в тридцатидневный срок.\n\nУчитывая, что в нарушение условий кредитного договора Куванаева С.К. не производились платежи в счет погашения кредита и уплата процентов, начисленных за пользование кредитом, ответчиком нарушены сроки возврата очередной части задолженности, суд считает исковые требования о взыскании с ответчика задолженности по кредитному договору, обращении взыскания законными, обоснованными и подлежащими удовлетворению.\n\nСогласно ст. 98 ГПК РФ, стороне, в пользу которой состоялось решение суд, присуждает возместить с другой стороны все понесенные судебные расходы пропорционально размеру удовлетворенных судом исковых требований. Судом требования истца удовлетворены, в связи с чем в пользу истца подлежит взысканию госпошлина в размере 63 126 рублей 61 копейка.\n\nРуководствуясь ст.ст. 194-198, 233 ГПК РФ, суд\n\nРЕШИЛ:\n\nРасторгнуть кредитный договор № от ДД.ММ.ГГГГ заключенный между ПАО «Сбербанк» и Куванаева С.К..\n\nВзыскать с Куванаева С.К. <данные изъяты> в пользу ПАО «Сбербанк» ИНН 7707083893 в счет задолженности по кредитному договору 2 812 660 рублей 77 копеек, в счет возмещения судебных расходов 63 126 рублей 61 копейку.\n\nВзыскать с Куванаева С.К. <данные изъяты> в пользу ПАО «Сбербанк» ИНН 7707083893 проценты за пользование кредитом в размере 12,5 % годовых, начисляемых на сумму основного долга в размере 2 069 919 рублей 35 копеек, начиная с ДД.ММ.ГГГГ до дня вступления решения суда в законную силу.\n\nОбратить путем продажи с публичных торгов взыскание на заложенное имущество - квартиру, расположенную по адресу: <адрес>, установив начальную продажную цену 3 489 600 рублей.\n\nОтветчик вправе подать в Сургутский районный суд, принявший заочное решение, заявление об отмене этого решения суда в течение семи дней со дня вручения ему копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в судебную коллегию по гражданским делам суда Ханты-Мансийского автономного округа-Югры в течение одного месяца со дня вынесения определения Сургутского районного суда об отказе в удовлетворении заявления об отмене этого решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешен судом, заочное решение суда может быть обжаловано в апелляционном порядке в течение одного месяца по истечении срока подачи ответчиком заявления об отмене этого решения суда, а в случае, если такое заявление подано, - в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nМотивированное решение изготовлено ДД.ММ.ГГГГ.\n\nПредседательствующий: подпись В.В. Тюленев\n\nКопия верна\n\nСудья Сургутского районного суда В.В. Тюленев",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
         "act_received_at": "2026-10-13T01:35:15+00:00",
         "act_source_url": "https://surgray--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=276958130&case_uid=e90d481e-8756-4c7b-a071-73d70b2352f0&delo_id=1540005&new=0",
         "act_decision_date": "04.08.2026",
@@ -154748,7 +155279,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "surgray--hmao.sudrf.ru|1|2-1691/2026|16.07.2026": {
       "created_at": "2026-10-07",
@@ -154908,7 +155439,7 @@
         "act_published": true,
         "act_date": "",
         "resolved_emitted": false,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "default_judgment": true,
         "delo_id": 1540005,
         "srv_num": 1,
@@ -154920,7 +155451,7 @@
         "default_copy_served_date": "14.08.2026",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
         "act_received_at": "2026-10-13T01:35:56+00:00",
         "act_source_url": "https://surgray--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=276880972&case_uid=ed2b2d26-8485-4ea4-bd47-804ede66c2cf&delo_id=1540005&new=0",
         "act_decision_date": "17.07.2026",
@@ -155050,7 +155581,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "surgray--hmao.sudrf.ru|1|2-1606/2026|10.08.2026": {
       "created_at": "2026-10-07",
@@ -155216,7 +155747,7 @@
         "link": "274105365|edc47b06-0555-41eb-9ab4-68bcc698ad34",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "resolved_emitted": false,
@@ -155226,10 +155757,10 @@
         "legal_force_emitted": "2026-10-10",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "motivirovka_date": "26.08.2026",
         "decision_date_vacated": "12.08.2026",
         "default_cancel_filed_emitted": "28.09.2026",
@@ -155369,7 +155900,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "surgray--hmao.sudrf.ru|1|2-1563/2026|11.08.2026": {
       "created_at": "2026-10-07",
@@ -155536,7 +156067,7 @@
         "link": "272349907|c42af732-d045-4135-aa7a-4fecdaeb2ab6",
         "act_published": true,
         "act_date": "",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
         "resolved_emitted": false,
         "delo_id": 1540005,
         "srv_num": 1,
@@ -155561,7 +156092,7 @@
         "act_decision_date": "29.07.2026",
         "writ_watch_status": "needs_review",
         "writ_watch_reason": "decision_cancelled",
-        "writ_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-01",
         "events": [
           {
             "date": "01.06.2026",
@@ -155689,7 +156220,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "surgray--hmao.sudrf.ru|1|2-1527/2026|14.09.2026": {
       "created_at": "2026-10-07",
@@ -156512,7 +157043,7 @@
         "act_date": "",
         "resolved_emitted": true,
         "decision_date": "29.05.2026",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "act_text": "Дело № 2-1175/2026 УИД 86RS005-01-2026-001093-94 ЗАОЧНОЕ РЕШЕНИЕ ИМЕНЕМ РОССИЙСКОЙ ФЕДЕРАЦИИ 29 мая 2026 года г. Сургут Сургутский районный суд Ханты-Мансийского автономного округа - Югры в составе председательствующего судьи Алешкова А.Л., при секретаре Горбуновой Г.Р., рассмотрев в открытом судебном заседании дело по иску Публичного акционерного общества «Сбербанк России» к ООО «МАРС ИТ», ФИО5 о взыскании задолженности по кредитному договору, УСТАНОВИЛ: Истец обратился в суд к ответчикам с вышеуказанным иском, мотивируя тем, что ПАО «Сбербанк России» на основании Заявления о присоединении к Общим условиям кредитования № от ДД.ММ.ГГГГ (Кредитный договор) выдало кредит ООО «МАРС ИТ» (Должник, Заемщик) в сумме в сумме 2 350 000 руб. на срок 24 мес. под 22.9 % годовых. Кредитный договор состоит из Заявления о присоединении к Общим условиям и Общих условий кредитования. В обеспечение исполнения обязательств Заемщика заключен Договор поручительства № от ДД.ММ.ГГГГ , Поручитель – ФИО2 . В соответствии с условиями Договора поручительства и Общих условий договора поручительства, Поручитель обязался отвечать перед Банком за исполнение Заемщиком всех обязательств по возврату суммы кредита по Кредитному договору. Обязательства по выдаче кредита были исполнены Кредитором надлежащим образом, что подтверждается выпиской по счету. Однако Заемщик систематически не исполняет свои обязательства, нарушая условия о сроках платежа, что подтверждается представленным расчетом задолженности. При несвоевременном перечислении платежа в погашение кредита, или уплаты процентов, или иных платежей, предусмотренных условиями кредитования и заявлением о присоединении, Заемщик уплачивает Банку неустойку в размере 0,1 процент от суммы просроченного платежа за каждый день просрочки с даты возникновения просроченной задолженности по дату полного погашения просроченной задолженности. На основании вышеизложенного, истец просил: Взыскать в пользу ПАО Сбербанк солидарно с ООО «МАРС ИТ», ФИО2 задолженность по кредитному договору № от ДД.ММ.ГГГГ в размере 1 337 782,71 руб., в том числе: - просроченный основной долг - 1 147 571,44руб., - просроченные проценты - 174 060,92 руб., - неустойку за просроченный основной долг -13 405,92 руб., - неустойку за просроченные проценты - 2 744,43 руб., судебные расходы по оплате государственной пошлины в размере 28 378 руб. Представитель истца в судебное заседание не явился, о времени и месте судебного заседания уведомлен надлежащим образом, в представленном заявлении просил дело рассмотреть в свое отсутствие. Ответчики в судебное заседание не явились. Согласно почтовым идентификаторам ответчики уведомлены о времени и месте рассмотрения дела надлежащим образом в порядке ст. 165.1 ГК РФ. Согласно ч. 3 ст. 167 ГПК РФ, суд вправе рассмотреть дело в случае неявки кого-либо из лиц, участвующих в деле и извещенных о времени и месте судебного заседания, если ими не представлены сведения о причинах неявки или суд признает причины их неявки неуважительными. При таких обстоятельствах, руководствуясь ч. 3 ст. 167 ГПК РФ, суд счел возможным рассмотреть дело в отсутствие сторон по имеющимся материалам дела в порядке заочного производства. В судебном заседании установлено, что ПАО «Сбербанк России» на основании Заявления о присоединении к Общим условиям кредитования № от ДД.ММ.ГГГГ (Кредитный договор) выдало кредит ООО «МАРС ИТ» (Должник, Заемщик) в сумме в сумме 2 350 000 руб. на срок 24 мес. под 22.9 % годовых. Кредитный договор состоит из Заявления о присоединении к Общим условиям и Общих условий кредитования. Обязательства по выдаче кредита были исполнены Кредитором надлежащим образом, что подтверждается выпиской по счету. Однако Заемщик систематически не исполняет свои обязательства, нарушая условия о сроках платежа, что подтверждается представленным расчетом задолженности. В соответствии со ст. 819 Гражданского кодекса Российской Федерации, по кредитному договору банк или иная кредитная организация (кредитор) обязуются предоставить денежные средства (кредит) заемщику в размере и на условиях, предусмотренных договором, а заемщик обязуется возвратить полученную денежную сумму и уплатить проценты за нее. Согласно ст. 809 Гражданского кодекса Российской Федерации, если иное не предусмотрено законом или договором займа, заимодавец имеет право на получение с заемщика процентов на сумму займа в размерах и в порядке, определенных договором. В соответствии с ч. 2 ст. 811 Гражданского кодекса Российской Федерации, если договором займа предусмотрено возвращение займа по частям (в рассрочку), то при нарушении заемщиком срока, установленного для возврата очередной части займа, заимодавец вправе потребовать досрочного возврата всей оставшейся суммы займа вместе с причитающимися процентами. На основании ст. 330 Гражданского кодекса Российской Федерации, неустойкой (штрафом, пеней) признается определенная законом или договором денежная сумма, которую должник обязан уплатить кредитору в случае неисполнения или ненадлежащего исполнения обязательства, в частности в случае просрочки исполнения. По требованию об уплате неустойки кредитор не обязан доказывать причинение ему убытков. Согласно ст. 309 Гражданского кодекса Российской Федерации, обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства. В данном случае, истец свои обязательства по предоставлению ответчику кредита выполнил в полном объеме. Вместе с тем, воспользовавшись кредитными средствами, в нарушение условий Кредитного договора, ООО «МАРС ИТ» ненадлежащим образом выполняло свою обязанность по возврату кредита (уплате процентов), нарушая график возврата, в связи с чем, по состоянию на ДД.ММ.ГГГГ , за период с ДД.ММ.ГГГГ (дата прекращения исполнения обязательств заемщиком) у ответчика перед истцом возникла заложенность размере 1 337 782,71 руб., в том числе: - просроченный основной долг - 1 147 571,44руб., - просроченные проценты - 174 060,92 руб., - неустойку за просроченный основной долг -13 405,92 руб., - неустойку за просроченные проценты - 2 744,43 руб., В соответствии со ст. 363 ГК РФ при неисполнении или ненадлежащем исполнении должником обеспеченного поручителем обязательства поручитель и должник отвечают перед кредитором солидарно, если законом или договором не предусмотрена субсидиарная ответственность поручителя. В обеспечение исполнения обязательств Заемщика заключен Договор поручительства № от ДД.ММ.ГГГГ , Поручитель – ФИО2 . В соответствии с условиями Договора поручительства и Общих условий договора поручительства, Поручитель обязался отвечать перед Банком за исполнение Заемщиком всех обязательств по возврату суммы кредита по Кредитному договору. При таких обстоятельствах, суд пришел к выводу о том, что исковые требования Банка к ответчикам о солидарном взыскании задолженности по кредиту являются законными, обоснованными, в связи с чем, подлежащими удовлетворению в полном объеме. Согласно ст. 98 Гражданского процессуального кодекса Российской Федерации, стороне, в пользу которой состоялось решение суд, присуждает возместить с другой стороны все понесенные судебные расходы пропорционально удовлетворенных судом исковых требований. В данном случае, требования истца удовлетворены в полном объеме, в связи с чем, ответчики обязаны солидарно возместить истцу судебные расходы, понесенные на оплату госпошлины, в размере 28 378 рублей. Руководствуясь ст. ст. 194-198, 233-237 Гражданского процессуального кодекса Российской Федерации, суд Р Е Ш ИЛ: Взыскать солидарно с ООО «МАРС ИТ» (ИНН: № ОГРН: № ), ФИО2 , ДД.ММ.ГГГГ г.р., в пользу ПАО Сбербанк (ОГРН: № ИНН: № ) задолженность по кредитному договору № от ДД.ММ.ГГГГ в размере 1 337 782 (один миллион триста тридцать семь тысяч семьсот восемьдесят два) рубля 71 копейку, судебные расходы в размере 28 378 (двадцать восемь тысяч триста семьдесят восемь) рублей 00 копеек. Ответчик вправе подать в суд, принявший заочное решение, заявление об отмене этого решения суда в течение семи дней со дня вручения ему копии этого решения. Ответчиком з",
         "legal_force_est": "2026-07-21",
         "default_judgment": true,
@@ -156543,7 +157074,7 @@
         ],
         "writ_watch_status": "monitoring",
         "writ_watch_reason": "issued_status_observation",
-        "writ_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
         "events": [
           {
             "date": "30.03.2026",
@@ -156642,7 +157173,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": true,
-      "next_check_at": "2026-12-24",
+      "next_check_at": "2026-12-31",
       "attempt_count": 1,
       "attempt_day": "2026-10-13",
       "last_attempt_at": "2026-10-13T06:58:44"
@@ -156666,7 +157197,7 @@
         "act_date": "",
         "resolved_emitted": true,
         "decision_date": "22.05.2026",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "legal_force_est": "2026-08-21",
         "default_judgment": true,
         "motivirovka_date": "05.06.2026",
@@ -156689,7 +157220,7 @@
         "act_text": "Дело № 2-1066/2026 86RS0005-01-2026-001003-73 ЗАОЧНОЕ РЕШЕНИЕ ИМЕНЕМ РОССИЙСКОЙ ФЕДЕРАЦИИ 22 мая 2025 года г. Сургут Сургутский районный суд Ханты-Мансийского автономного округа-Югры, в составе: председательствующего судьи Гариной Н.В., при секретаре Шабановой Н.А., рассмотрев в открытом судебном заседании гражданское дело по иску ПАО «Сбербанк» к ФИО7 Исе ФИО2 о взыскании задолженности по кредитному договору, УСТАНОВИЛ: ПАО «Сбербанк» обратилось к с указанным иском к ФИО7 , в обоснование требований указав, что ДД.ММ.ГГГГ между ПАО «Сбербанк» и ФИО7 заключен договор № на предоставление возобновляемой кредитной линии посредством выдачи кредитной карты Сбербанка с предоставленным по ней кредитом и обслуживанием счета по данной карте в ФИО1 рублях. Указанный договор заключён в результате публичной оферты путем оформления Заемщиком заявления на получение кредитной карты Сбербанка., по условиям которого банк предоставил ответчику кредитную карту с предоставленным кредитом в размере 80 000 руб. Во исполнение условий договора ответчику выдана кредитная карта № и открыт счет № для отражения операций, проводимых с использованием кредитной карты. В соответствии с условиями выпуска и обслуживания кредитной карты ПАО Сбербанк (далее - Условия), Условия в совокупности с Памяткой держателя карт ПАО Сбербанк, Памяткой по безопасности при использовании карт, Заявлением на получение карты, надлежащим образом заполненным и подписанным Заемщиком, Альбомом тарифов на услуги, предоставляемые ПАО Сбербанк физическим лицам (далее - Тарифы Банка), являются договором на выпуск и обслуживание банковской карты, открытие счета для учета операций с использованием карты и предоставление Заемщику возобновляемой кредитной линии для проведения операций по счету карты. Со всеми вышеуказанными документами ответчик был ознакомлен и обязался их исполнять, о чем свидетельствует подпись в заявлении на получение карты. В соответствии с Условиями на сумму основного долга начисляются проценты за пользование кредитом по ставке и на условиях, определенных Тарифами Банка. Процентная ставка за пользование кредитом: 29,8% годовых. Согласно Общим условиям, погашение кредита и уплата процентов за его использование осуществляется ежемесячно по частям (оплата суммы обязательного платежа) или полностью (оплата суммы общей задолженности) в соответствии с информацией, указанной в отчете, путем пополнения счета карты не позднее 31 календарных дней с даты формирования отчета по карте. Условиями предусмотрено, что за несвоевременное погашение обязательного платежа взимается неустойка в соответствии с Тарифами Банка. Сумма неустойки рассчитывается от остатка просроченного основного долга по ставке, установленной Тарифами Банка, и включается в сумму очередного обязательного платежа до полной оплаты Заемщиком всей суммы неустойки, рассчитанной по дату оплаты суммы просроченного основного долга в полном объеме. Тарифами Банка определена неустойка в размере 36% годовых. Поскольку платежи по карте производились заемщиком с нарушениями в части сроков и сумм, обязательных к погашению, за заемщиком согласно расчету образовалась просроченная задолженность в размере 505 314 руб. 57 коп., из которых: просроченный основной долг – 409 999 руб. 18 коп., просроченные проценты – 82 192 руб. 86 коп., неустойка за просроченный основной долг – 5 791 руб. 13 коп., неустойка за просроченные проценты – 7 331 руб. 40 коп. Ответчику было направлено требование о досрочном возврате суммы кредита, процентов за пользование кредитом и уплате неустойки. Требование до настоящего момента не выполнено. На основании изложенного, ПАО «Сбербанк» просит взыскать с ФИО7 задолженность по кредитному договору № ТКПР24021500687406 от ДД.ММ.ГГГГ , за период с ДД.ММ.ГГГГ по ДД.ММ.ГГГГ включительно в размере 505 314 руб. 57 коп., из которых: просроченный основной долг – 409 999 руб. 18 коп., просроченные проценты – 82 192 руб. 86 коп., неустойка за просроченный основной долг – 5 791 руб. 13 коп., неустойка за просроченные проценты – 7 331 руб. 40 коп., а также расходы по оплате государственной пошлины в размере 15 106 руб. Представитель истца в судебное заседание не явился, о времени и месте рассмотрения дела уведомлен надлежащим образом, в исковом заявлении содержится ходатайство о рассмотрении дела в его отсутствие. Ответчик в судебное заседание не явился, о времени и месте рассмотрения дела уведомлен надлежащим образом. Согласно ч. 1 ст. 167 ГПК РФ лица, участвующие в деле, обязаны известить суд о причинах неявки и представить доказательства уважительности этих причин. В силу ч. 3 ст. 167 ГПК РФ суд вправе рассмотреть дело в случае неявки кого-либо из лиц, участвующих в деле, извещенных о времени и месте судебного заседания, если ими не представлены сведения о причинах неявки или суд признает причины их неявки неуважительными. В связи с изложенным, на основании ст. 233 ГПК РФ, суд считает возможным рассмотреть дело в отсутствие ответчика в порядке заочного производства. Исследовав материалы дела, суд приходит к следующему. Согласно ст. 309 ГК РФ, обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства. В соответствии со ст. 819 Гражданского кодекса Российской Федерации, по кредитному договору банк или иная кредитная организация (кредитор) обязуются предоставить денежные средства (кредит) заемщику в размере и на условиях, предусмотренных договором, а заемщик обязуется возвратить полученную денежную сумму и уплатить проценты за нее. Согласно ст. 809 Гражданского кодекса Российской Федерации, если иное не предусмотрено законом или договором займа, заимодавец имеет право на получение с заемщика процентов на сумму займа в размерах и в порядке, определенных договором. В соответствии с ч. 2 ст. 811 Гражданского кодекса Российской Федерации, если договором займа предусмотрено возвращение займа по частям (в рассрочку), то при нарушении заемщиком срока, установленного для возврата очередной части займа, заимодавец вправе потребовать досрочного возврата всей оставшейся суммы займа вместе с причитающимися процентами. В силу п. 1 ст. 810 ГК РФ заемщик обязан возвратить займодавцу полученную сумму займа в срок и в порядке, которые предусмотрены договором займа. В судебном заседании установлено и подтверждается материалами дела, что ДД.ММ.ГГГГ между ПАО «Сбербанк» и ФИО4 заключен кредитный договор № на предоставление возобновляемой кредитной линии посредством выдачи кредитной карты. Лимит кредита установлен в 80 000 руб., под 29,8% годовых. Во исполнение заключенного договора ФИО5 выдана кредитная карта № ******5165 по эмиссионному контракту № от ДД.ММ.ГГГГ и открыт счет № для отражения операций, проводимых с использованием кредитной карты. По условиям договора погашение кредита и уплата процентов за его использование осуществляется ежемесячно по частям или полностью в соответствии с информацией, указанной в отчете, путем пополнения счета карты не позднее 31 календарных дней с даты формирования отчета по карте. В соответствии с кредитным договором, при несвоевременном погашении обязательного платежа взимается неустойка в размере 36% годовых. Сумма неустойки рассчитывается от остатка просроченного основного долга по ставке, установленной Тарифами Банка, включается в сумму очередного обязательного платежа до полной оплаты заемщиком всей суммы неустойки рассчитанной по дату оплаты суммы просроченного основного долга в полном объеме. Материалами дела подтверждается, что заявлением от ДД.ММ.ГГГГ ответчик попросил Банк увеличить лимит кредита до 200 000 руб. Факт предоставления суммы кредита подтверждается выпиской по счету. При этом обязательства по возврату суммы долга и уплаты процентов заемщик исполнял с нарушением сроков и сумм, установленных кредитным договором. За период с ДД.ММ.ГГГГ по ДД.ММ.ГГГГ (включительно) общая задолженность ответчика составила 505 314 руб. 57 коп., из которых: просроченный основной долг – 409 999 руб. 18 коп., просроченные проценты – 82 192 руб. 86 коп., неустойка за просроченный основной долг – 5 7",
         "writ_watch_status": "monitoring",
         "writ_watch_reason": "issued_status_observation",
-        "writ_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
         "act_source_review_reason": "act_identity_mismatch",
         "events": [
           {
@@ -156799,7 +157330,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": true,
-      "next_check_at": "2026-12-24",
+      "next_check_at": "2026-12-31",
       "attempt_count": 1,
       "attempt_day": "2026-10-20",
       "last_attempt_at": "2026-10-20T06:58:57"
@@ -184109,14 +184640,14 @@
         "link": "264225764|b9ca05c3-3536-4928-b362-df001a1be963",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-24",
+        "last_checked_at": "2026-12-01",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "45RS0023-01-2025-000806-40",
-        "writ_checked_at": "2026-11-24",
-        "act_absent_checked_at": "2026-11-24",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-24",
+        "fi_act_checked_at": "2026-12-01",
         "decision_date": "13.10.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -199052,6 +199583,11 @@
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
         "writ_watch_reason": "writ_not_required",
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "",
+        "termination_date": "18.11.2026",
+        "writ_expected": false,
         "events": [
           {
             "date": "11.11.2026",
@@ -199083,11 +199619,7 @@
             "name": "Дело передано в экспедицию",
             "posted_at": "26.11.2026"
           }
-        ],
-        "termination_emitted": true,
-        "resolved_emitted": true,
-        "decision_date": "",
-        "termination_date": "18.11.2026"
+        ]
       },
       "status": "closed",
       "reason": "writ_not_required",
@@ -199469,11 +200001,11 @@
         "judicial_uid": "86RS0004-01-2026-019776-67",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "material_number": "М-9125/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -199537,7 +200069,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "pth--hmao.sudrf.ru|1|2-845/2026|24.11.2026": {
       "created_at": "2026-11-27",
@@ -200964,11 +201496,11 @@
         "judicial_uid": "86RS0004-01-2026-020380-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-01",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-01",
         "material_number": "М-9329/2026",
         "accepted_pending_emit": false,
         "decision_date": "25.11.2026",
@@ -201047,7 +201579,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08"
     },
     "hmray--hmao.sudrf.ru|1|2-3629/2026|24.11.2026": {
       "created_at": "2026-11-30",
@@ -201501,6 +202033,12 @@
         "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-12-01",
+        "decision_date": "26.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
         "events": [
           {
             "date": "29.09.2026",
@@ -201566,11 +202104,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "29.11.2026"
           }
-        ],
-        "decision_date": "26.11.2026",
-        "resolved_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -201613,6 +202147,12 @@
         "fi_act_checked_at": "2026-12-01",
         "material_number": "М-791/2026",
         "accepted_pending_emit": false,
+        "decision_date": "30.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-15",
+        "writ_awaited_since": "2027-01-15",
         "events": [
           {
             "date": "23.10.2026",
@@ -201668,11 +202208,7 @@
             "ground": "СТОРОНЫ ЗАКЛЮЧИЛИ МИРОВОЕ СОГЛАШЕНИЕ и оно утверждено судом",
             "posted_at": "17.11.2026"
           }
-        ],
-        "decision_date": "30.11.2026",
-        "resolved_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -201715,6 +202251,12 @@
         "act_absent_checked_at": "2026-12-01",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-12-01",
+        "decision_date": "30.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-15",
+        "writ_awaited_since": "2027-01-15",
         "events": [
           {
             "date": "25.08.2026",
@@ -201771,11 +202313,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "09.11.2026"
           }
-        ],
-        "decision_date": "30.11.2026",
-        "resolved_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -201783,6 +202321,428 @@
         "id": "2-10105/2026",
         "plaintiff": "Сбербанк России ПАО",
         "defendant": "Уразов Сергей Юсупович, Уразова Светлана Николаевна",
+        "bank_role": "Истец",
+        "track": "plaintiff_light",
+        "track_origin": null,
+        "current_stage": "first_instance"
+      },
+      "long_wait": false,
+      "next_check_at": "2026-12-08"
+    },
+    "vartovgor--hmao.sudrf.ru|1|2-7486/2026|11.11.2026": {
+      "created_at": "2026-12-01",
+      "block": {
+        "case_number": "2-7486/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Артеменко А.В.",
+        "filing_date": "11.06.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 10:30. 207. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 18.09.2026",
+        "event_date": "11.11.2026",
+        "hearing_date": "11.11.2026",
+        "hearing_time": "10:30",
+        "link": "275807240|2a37f054-9b41-4fbd-ac0c-c3efb2b97370",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0002-01-2026-005702-06",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "11.06.2026",
+            "time": "13:27",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 13:27. 11.06.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "11.06.2026"
+          },
+          {
+            "date": "11.06.2026",
+            "time": "16:56",
+            "text": "Передача материалов судье. 16:56. 11.06.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "11.06.2026"
+          },
+          {
+            "date": "15.06.2026",
+            "time": "11:57",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 11:57. Оставление иска (заявления, жалобы) без движения. 18.06.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Оставление иска (заявления, жалобы) без движения",
+            "posted_at": "18.06.2026"
+          },
+          {
+            "date": "03.07.2026",
+            "time": "14:12",
+            "text": "Рассмотрение исправленных материалов, поступивших в суд. 14:12. Иск (заявление, жалоба) принят к производству. 23.07.2026",
+            "name": "Рассмотрение исправленных материалов, поступивших в суд",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "03.07.2026",
+            "time": "14:12",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 14:12. 23.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "03.07.2026",
+            "time": "14:12",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 14:12. 23.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "18.09.2026",
+            "time": "11:30",
+            "text": "Предварительное судебное заседание. 11:30. 207. Назначено судебное заседание. 23.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "207",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "23.07.2026"
+          },
+          {
+            "date": "11.11.2026",
+            "time": "10:30",
+            "text": "Судебное заседание. 10:30. 207. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 18.09.2026",
+            "name": "Судебное заседание",
+            "place": "207",
+            "result_event": "Вынесено решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "18.09.2026"
+          }
+        ],
+        "decision_date": "11.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ"
+      },
+      "status": "waiting",
+      "reason": "awaiting_writ",
+      "parent": {
+        "id": "2-7486/2026",
+        "plaintiff": "ПАО Сбербанк",
+        "defendant": "Бахмутов Вячеслав Игоревич",
+        "bank_role": "Истец",
+        "track": "plaintiff_light",
+        "track_origin": null,
+        "current_stage": "first_instance"
+      },
+      "long_wait": false,
+      "next_check_at": "2026-12-08"
+    },
+    "surggor--hmao.sudrf.ru|1|2-8410/2026|24.11.2026": {
+      "created_at": "2026-12-01",
+      "block": {
+        "case_number": "2-8410/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Смирнова Юлия Николаевна",
+        "filing_date": "16.07.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 11:00. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+        "event_date": "24.11.2026",
+        "hearing_date": "24.11.2026",
+        "hearing_time": "11:00",
+        "link": "278836847|471d4c1f-1914-4655-ab43-07c6d508484d",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-014143-88",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "16.07.2026",
+            "time": "13:08",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 13:08. 17.07.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "17.07.2026",
+            "time": "15:34",
+            "text": "Передача материалов судье. 15:34. 17.07.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "14:51",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 14:51. Иск (заявление, жалоба) принят к производству. 21.07.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "14:51",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 14:51. 21.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "14:51",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 14:51. 21.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "05.11.2026",
+            "time": "10:45",
+            "text": "Предварительное судебное заседание. 10:45. Зал судебного заседания 407. Назначено судебное заседание. 21.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "24.11.2026",
+            "time": "11:00",
+            "text": "Судебное заседание. 11:00. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "06.11.2026"
+          }
+        ],
+        "decision_date": "24.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ"
+      },
+      "status": "waiting",
+      "reason": "awaiting_writ",
+      "parent": {
+        "id": "2-8410/2026",
+        "plaintiff": "ПАО Сбербанк в лице филиала Уральский Банк ПАО Сбербанк",
+        "defendant": "ООО \"Юрко\", Хомяков Юрий Юрьевич",
+        "bank_role": "Истец",
+        "track": "plaintiff_light",
+        "track_origin": null,
+        "current_stage": "first_instance"
+      },
+      "long_wait": false,
+      "next_check_at": "2026-12-08"
+    },
+    "surggor--hmao.sudrf.ru|1|2-8420/2026|24.11.2026": {
+      "created_at": "2026-12-01",
+      "block": {
+        "case_number": "2-8420/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Смирнова Юлия Николаевна",
+        "filing_date": "16.07.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 11:50. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+        "event_date": "24.11.2026",
+        "hearing_date": "24.11.2026",
+        "hearing_time": "11:50",
+        "link": "278820910|eb76363c-7d50-471e-8c35-c34da6a2db88",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-014070-16",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "16.07.2026",
+            "time": "11:00",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 11:00. 17.07.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "17.07.2026",
+            "time": "15:34",
+            "text": "Передача материалов судье. 15:34. 17.07.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "17.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "15:04",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 15:04. Иск (заявление, жалоба) принят к производству. 21.07.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "15:04",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 15:04. 21.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "21.07.2026",
+            "time": "15:04",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 15:04. 21.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "05.11.2026",
+            "time": "12:00",
+            "text": "Предварительное судебное заседание. 12:00. Зал судебного заседания 407. Назначено судебное заседание. 21.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "21.07.2026"
+          },
+          {
+            "date": "24.11.2026",
+            "time": "11:50",
+            "text": "Судебное заседание. 11:50. Зал судебного заседания 407. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 407",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "06.11.2026"
+          }
+        ],
+        "decision_date": "24.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ"
+      },
+      "status": "waiting",
+      "reason": "awaiting_writ",
+      "parent": {
+        "id": "2-8420/2026",
+        "plaintiff": "ПАО Сбербанк в лице филиала Югорское отделение №5940",
+        "defendant": "Исмагилова Эльвира Абузаровна, Коврижин Константин Сергеевич",
+        "bank_role": "Истец",
+        "track": "plaintiff_light",
+        "track_origin": null,
+        "current_stage": "first_instance"
+      },
+      "long_wait": false,
+      "next_check_at": "2026-12-08"
+    },
+    "surggor--hmao.sudrf.ru|1|2-7961/2026|16.11.2026": {
+      "created_at": "2026-12-01",
+      "block": {
+        "case_number": "2-7961/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Каликина Ольга Андреевна",
+        "filing_date": "19.06.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 16:00. Зал судебного заседания 418. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 28.10.2026",
+        "event_date": "16.11.2026",
+        "hearing_date": "16.11.2026",
+        "hearing_time": "16:00",
+        "link": "277117497|d93cd384-6c2e-4157-8895-824685affd7f",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-01",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0004-01-2026-012200-97",
+        "writ_checked_at": "2026-12-01",
+        "act_absent_checked_at": "2026-12-01",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-01",
+        "events": [
+          {
+            "date": "19.06.2026",
+            "time": "12:47",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 12:47. 22.06.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "22.06.2026"
+          },
+          {
+            "date": "22.06.2026",
+            "time": "16:27",
+            "text": "Передача материалов судье. 16:27. 22.06.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "22.06.2026"
+          },
+          {
+            "date": "23.06.2026",
+            "time": "09:58",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 09:58. Иск (заявление, жалоба) принят к производству. 06.07.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "23.06.2026",
+            "time": "10:00",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 10:00. 06.07.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "23.06.2026",
+            "time": "10:30",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 10:30. 06.07.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "28.09.2026",
+            "time": "15:30",
+            "text": "Предварительное судебное заседание. 15:30. Зал судебного заседания 418. Назначено судебное заседание. 06.07.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "Зал судебного заседания 418",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "06.07.2026"
+          },
+          {
+            "date": "19.10.2026",
+            "time": "16:00",
+            "text": "Судебное заседание. 16:00. Зал судебного заседания 418. Заседание отложено. ИНЫЕ ПРИЧИНЫ. 29.09.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 418",
+            "result_event": "Заседание отложено",
+            "ground": "ИНЫЕ ПРИЧИНЫ",
+            "posted_at": "29.09.2026"
+          },
+          {
+            "date": "16.11.2026",
+            "time": "16:00",
+            "text": "Судебное заседание. 16:00. Зал судебного заседания 418. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 28.10.2026",
+            "name": "Судебное заседание",
+            "place": "Зал судебного заседания 418",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "28.10.2026"
+          }
+        ],
+        "decision_date": "16.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ"
+      },
+      "status": "waiting",
+      "reason": "awaiting_writ",
+      "parent": {
+        "id": "2-7961/2026",
+        "plaintiff": "Сбербанк России ПАО",
+        "defendant": "Исмагилова Марина Владимировна",
         "bank_role": "Истец",
         "track": "plaintiff_light",
         "track_origin": null,
@@ -205441,9 +206401,9 @@
     "1": {
       "stage": "first_instance",
       "keys": {
-        "first_instance": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=285874335&case_uid=3ef992c3-e976-4015-b030-6f32e3b77ffd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-        "cassation": "cassation|https://7kas.sudrf.ru/modules.php?case_id=18588929&case_uid=210a8cd0-a537-4c18-ac1a-eb305875f730&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
-        "appeal": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=26655575&case_uid=903e608c-6a1a-4a71-9252-e470605d51d9&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1"
+        "first_instance": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=286554031&case_uid=bb52fa87-a1bf-4963-ab85-a7eb4fa96d4e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
+        "cassation": "cassation|https://7kas.sudrf.ru/modules.php?case_id=13918479&case_uid=3238afb0-926e-4993-8251-8dcdff2985df&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
+        "appeal": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27122078&case_uid=1a06bdcc-f2b9-43b2-a634-53881378c0c8&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1"
       }
     },
     "2": {
