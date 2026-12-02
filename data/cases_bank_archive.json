@@ -1,6 +1,7 @@
 {
   "version": 1,
   "track": "plaintiff_light",
+  "updated_at": "2026-12-02T08:23:08+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -6730,7 +6731,7 @@
         "judicial_uid": "86RS0001-01-2026-005172-97",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-25",
+        "last_checked_at": "2026-12-02",
         "material_number": "М-3064/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -6738,10 +6739,10 @@
         "decision_date": "",
         "termination_date": "24.09.2026",
         "writ_expected": false,
-        "writ_checked_at": "2026-11-25",
-        "act_absent_checked_at": "2026-11-25",
+        "writ_checked_at": "2026-12-02",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-25"
+        "fi_act_checked_at": "2026-12-02"
       },
       "appeal": null,
       "track": "plaintiff_light",
@@ -8850,13 +8851,13 @@
         "judicial_uid": "86RS0001-01-2026-004650-14",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-25",
+        "last_checked_at": "2026-12-02",
         "material_number": "М-2758/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-11-25",
-        "act_absent_checked_at": "2026-11-25",
+        "writ_checked_at": "2026-12-02",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-25",
+        "fi_act_checked_at": "2026-12-02",
         "writ_expected": false,
         "decision_date": "08.10.2026",
         "resolved_emitted": true,
@@ -10637,15 +10638,15 @@
         "judicial_uid": "86RS0002-01-2026-008667-35",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-25",
+        "last_checked_at": "2026-12-02",
         "material_number": "М-5980/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
         "writ_expected": false,
-        "writ_checked_at": "2026-11-25",
-        "act_absent_checked_at": "2026-11-25",
+        "writ_checked_at": "2026-12-02",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-25",
+        "fi_act_checked_at": "2026-12-02",
         "decision_date": "",
         "resolved_emitted": true
       },
@@ -12290,11 +12291,11 @@
         "judicial_uid": "86RS0009-01-2026-001282-91",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-27",
-        "writ_checked_at": "2026-11-27",
-        "act_absent_checked_at": "2026-11-27",
+        "last_checked_at": "2026-12-02",
+        "writ_checked_at": "2026-12-02",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-27",
+        "fi_act_checked_at": "2026-12-02",
         "material_number": "М-717/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "waiting",
@@ -13229,6 +13230,5 @@
       },
       "archived_at": "2026-12-02"
     }
-  ],
-  "updated_at": "2026-12-02T07:39:52+05:00"
+  ]
 }

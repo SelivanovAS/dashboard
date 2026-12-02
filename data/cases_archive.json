@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T07:39:53+05:00",
+  "updated_at": "2026-12-02T08:23:11+05:00",
   "cases": [
     {
       "id": "9-1012/2026",
@@ -61,14 +61,14 @@
             "posted_at": "19.06.2026"
           }
         ],
-        "last_checked_at": "2026-11-11",
+        "last_checked_at": "2026-12-02",
         "material_number": "М-4978/2026",
         "accepted_pending_emit": false,
         "resolved_emitted": true,
         "judicial_uid": "86RS0004-01-2026-010699-41",
-        "act_absent_checked_at": "2026-11-11",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-11",
+        "fi_act_checked_at": "2026-12-02",
         "termination_date": "08.06.2026"
       },
       "appeal": null,
@@ -3519,9 +3519,9 @@
           }
         ],
         "link": "11595351|1dd19e0c-c504-4cb0-8f81-9dd45faa7eed",
-        "last_checked_at": "2026-11-02",
+        "last_checked_at": "2026-12-02",
         "discovered_via_cassation": true,
-        "act_absent_checked_at": "2026-11-02"
+        "act_absent_checked_at": "2026-12-02"
       },
       "initial_bank_role": "Третье лицо",
       "archived_at": "2026-07-27"
@@ -22573,9 +22573,9 @@
         "remanded_to": "",
         "events": [],
         "link": "27000814|10f9d0d7-5e3f-4271-98c4-1b5457bbf00c",
-        "last_checked_at": "2026-11-25",
+        "last_checked_at": "2026-12-02",
         "discovered_via_cassation": true,
-        "act_absent_checked_at": "2026-11-25"
+        "act_absent_checked_at": "2026-12-02"
       },
       "import": {
         "source": "targeted_presidium",
@@ -26093,13 +26093,13 @@
           }
         ],
         "material_number": "М-258/2026",
-        "last_checked_at": "2026-11-25",
+        "last_checked_at": "2026-12-02",
         "judicial_uid": "86RS0019-01-2026-000400-73",
         "decision_date": "28.09.2026",
         "resolved_emitted": true,
-        "act_absent_checked_at": "2026-11-25",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-25",
+        "fi_act_checked_at": "2026-12-02",
         "motivirovka_emitted": true
       },
       "appeal": null,
