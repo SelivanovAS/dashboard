@@ -3420,5 +3420,55 @@
       "status": "ready"
     },
     "generated_at": "2026-11-30T03:47:09+00:00"
+  },
+  "d72ec5a3531cbc2c": {
+    "summary": "Суды не установили, какая редакция договора и анкеты заключалась сторонами, и не исследовали довод истца о несобственоручном заполнении анкеты, хотя от этого зависело наличие обмана. Выводы нижестоящих судов о недействительности договора и отсутствии страхового случая сделаны преждевременно, без полного выяснения юридически значимых обстоятельств.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_503",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 58129,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_503",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 58129,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 58129,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "0f4c0799ff556da4f380f21f411da4966fd69382181c1f8bc1349af919830366",
+      "raw_chars": 29002,
+      "prepared_chars": 29002,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16570639&case_uid=2d6e6b84-7ec8-48c4-b671-67ba833e5e5f&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-01T07:08:44+00:00",
+      "case_number": "8Г-17292/2026",
+      "stage": "cassation",
+      "judicial_uid": "86RS0004-01-2025-015053-58",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-02T04:06:15+00:00"
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T09:04:06+05:00",
+  "updated_at": "2026-12-02T09:06:28+05:00",
   "cases": [
     {
       "id": "М-7895/2026",
@@ -11252,7 +11252,29 @@
         "act_decision_date": "12.11.2026",
         "act_notification_kind": "new_publication",
         "act_source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16570639&case_uid=2d6e6b84-7ec8-48c4-b671-67ba833e5e5f&delo_id=2800001&new=2800001",
-        "act_received_at": "2026-12-01T07:08:44+00:00"
+        "act_received_at": "2026-12-01T07:08:44+00:00",
+        "act_analysis": {
+          "html": "<p><b>Почему:</b> Суды не установили, какая редакция договора и анкеты заключалась сторонами, и не исследовали довод истца о несобственоручном заполнении анкеты, хотя от этого зависело наличие обмана. Выводы нижестоящих судов о недействительности договора и отсутствии страхового случая сделаны преждевременно, без полного выяснения юридически значимых обстоятельств.</p>",
+          "source": "llm_summary",
+          "act_date": "12.11.2026",
+          "generated_at": "2026-12-02T04:04:27+00:00",
+          "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source_hash": "0f4c0799ff556da4f380f21f411da4966fd69382181c1f8bc1349af919830366",
+          "preparation": {
+            "version": "full-act-v1",
+            "source_hash": "0f4c0799ff556da4f380f21f411da4966fd69382181c1f8bc1349af919830366",
+            "raw_chars": 29002,
+            "prepared_chars": 29002,
+            "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16570639&case_uid=2d6e6b84-7ec8-48c4-b671-67ba833e5e5f&delo_id=2800001&new=2800001",
+            "court_domain": "7kas.sudrf.ru",
+            "received_at": "2026-12-01T07:08:44+00:00",
+            "case_number": "8Г-17292/2026",
+            "stage": "cassation",
+            "judicial_uid": "86RS0004-01-2025-015053-58",
+            "identity_check": "matched_uid",
+            "status": "ready"
+          }
+        }
       }
     },
     {
