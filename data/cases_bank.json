@@ -28820,14 +28820,14 @@
         "link": "277156722|01295965-1cb2-46b7-a9c5-80db808da65a",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-02",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0004-01-2026-012230-07",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-02",
+        "act_absent_checked_at": "2026-12-02",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-02",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -33096,5 +33096,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-02T09:04:05+05:00"
+  "updated_at": "2026-12-02T12:06:13+05:00"
 }
