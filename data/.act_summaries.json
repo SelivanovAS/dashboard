@@ -3470,5 +3470,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-02T04:06:15+00:00"
+  },
+  "7a31487d7041fc5f": {
+    "summary": "Суд установил, что единственный ответчик-физическое лицо ФИО4 проживает в Карачаево-Черкесской Республике, поэтому дело по спору о наследственном имуществе подлежит передаче по подсудности в районный суд по месту его жительства. Наличие недвижимости в ХМАО-Югре не удерживает дело, так как наследники не определены и имущество не перешло в собственность ответчиков.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 17560,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "1ab574a6e056be79850f478e08e0329ed004c222e004759f76b88b7769381fc3",
+      "raw_chars": 6682,
+      "prepared_chars": 6682,
+      "source_url": "https://rdj--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=264228172&case_uid=e335be3d-72ac-4437-84f5-e5cb17787acb&delo_id=1540005&new=0",
+      "court_domain": "rdj--hmao.sudrf.ru",
+      "received_at": "2026-12-04T02:29:09+00:00",
+      "case_number": "2-233/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0013-01-2026-000117-76",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-04T03:45:46+00:00"
+  },
+  "d1bfe4c407082088": {
+    "summary": "Суд отказал в иске, так как вступившее в силу заочное решение по другому делу с участием тех же лиц преюдициально установило общую стоимость наследственного имущества в размере 34 911,69 руб., что недостаточно для погашения требований кредиторов. В связи с отсутствием иного имущества наследодателя обязательства по кредитному договору подлежат прекращению в неисполненной части по основанию невозможности исполнения.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 56528,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "d24c09424abbbe72824148dc5e75ac46b575b3a117d878a4a0cd9b79872f0a4d",
+      "raw_chars": 28180,
+      "prepared_chars": 28180,
+      "source_url": "https://rdj--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=267156331&case_uid=2cefe11f-78db-4685-9603-ce29c2874437&delo_id=1540005&new=0",
+      "court_domain": "rdj--hmao.sudrf.ru",
+      "received_at": "2026-12-04T03:23:30+00:00",
+      "case_number": "2-277/2026",
+      "stage": "first_instance",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-04T03:45:57+00:00"
   }
 }
