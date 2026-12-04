@@ -6,7 +6,7 @@
     "total": 644,
     "parsed": 0,
     "skip": 642,
-    "failed": 0,
+    "failed": 2,
     "no_card": 0,
     "not_in_queue": 0,
     "intake_new": 0
@@ -8221,9 +8221,9 @@
       "last_checked_at": "2026-11-30"
     },
     {
-      "outcome": "unknown",
+      "outcome": "fetch_invalid",
       "reason": "",
-      "reason_ru": "",
+      "reason_ru": "суд отклонил ссылку на карточку: «Неверный формат запроса»",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -8257,9 +8257,9 @@
       "last_checked_at": "2026-11-27"
     },
     {
-      "outcome": "unknown",
+      "outcome": "fetch_invalid",
       "reason": "",
-      "reason_ru": "",
+      "reason_ru": "суд отклонил ссылку на карточку: «Неверный формат запроса»",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -11605,5 +11605,5 @@
       "last_checked_at": "2026-12-04"
     }
   ],
-  "updated_at": "2026-12-04T08:44:59+05:00"
+  "updated_at": "2026-12-04T12:06:44+05:00"
 }

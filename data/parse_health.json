@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T08:44:58+05:00",
+ "updated_at": "2026-12-04T12:06:43+05:00",
  "sources": {
   "fi:surggor--hmao.sudrf.ru": {
    "counts": [
@@ -556,9 +556,9 @@
   }
  },
  "last_run": {
-  "at": "2026-12-04T08:44:58",
+  "at": "2026-12-04T12:06:43",
   "alerts": [],
-  "requests_ok": 0,
+  "requests_ok": 5,
   "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
@@ -569,7 +569,7 @@
   "cards_planned": 9,
   "cards_read_today": 367,
   "cards_planned_today": 375,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
     "read": 0,
@@ -590,9 +590,30 @@
     "planned_today": 12
    }
   },
-  "latency": {},
-  "failure_latency": {},
-  "fail_kinds": {},
+  "latency": {
+   "n": 5,
+   "p50": 11.0,
+   "p90": 15.9,
+   "max": 15.9
+  },
+  "failure_latency": {
+   "identity_mismatch": {
+    "n": 1,
+    "p50": 6.7,
+    "p90": 6.7,
+    "max": 6.7
+   },
+   "invalid_card_request": {
+    "n": 4,
+    "p50": 11.0,
+    "p90": 15.9,
+    "max": 15.9
+   }
+  },
+  "fail_kinds": {
+   "invalid_card_request": 4,
+   "identity_mismatch": 1
+  },
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -612,8 +633,8 @@
   "courts_outage": 0,
   "cards_unreachable": 0,
   "cards_unread_other": 9,
-  "run_deadline_seconds": 3300.0,
-  "run_deadline_reached": true,
+  "run_deadline_seconds": 1500.0,
+  "run_deadline_reached": false,
   "appeal_captcha": {
    "region": "hmao",
    "court": "oblsud--hmao.sudrf.ru",
@@ -626,8 +647,8 @@
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
    "fallback_used": false,
    "model_requests": [],
-   "at": "2026-12-04T08:44:42+05:00",
-   "status": "skipped_today",
+   "at": "2026-12-04T12:05:11+05:00",
+   "status": "skipped_retry_only",
    "max_attempts": 3,
    "attempts": [],
    "model_calls": 0,
