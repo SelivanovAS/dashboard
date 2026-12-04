@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T12:06:43+05:00",
+ "updated_at": "2026-12-04T16:06:14+05:00",
  "sources": {
   "fi:surggor--hmao.sudrf.ru": {
    "counts": [
@@ -556,7 +556,7 @@
   }
  },
  "last_run": {
-  "at": "2026-12-04T12:06:43",
+  "at": "2026-12-04T16:06:14",
   "alerts": [],
   "requests_ok": 5,
   "requests_failed": 0,
@@ -569,7 +569,7 @@
   "cards_planned": 9,
   "cards_read_today": 367,
   "cards_planned_today": 375,
-  "daily_attempts": 5,
+  "daily_attempts": 6,
   "instances": {
    "first_instance": {
     "read": 0,
@@ -592,22 +592,22 @@
   },
   "latency": {
    "n": 5,
-   "p50": 11.0,
-   "p90": 15.9,
-   "max": 15.9
+   "p50": 3.5,
+   "p90": 15.4,
+   "max": 15.4
   },
   "failure_latency": {
    "identity_mismatch": {
     "n": 1,
-    "p50": 6.7,
-    "p90": 6.7,
-    "max": 6.7
+    "p50": 3.5,
+    "p90": 3.5,
+    "max": 3.5
    },
    "invalid_card_request": {
     "n": 4,
-    "p50": 11.0,
-    "p90": 15.9,
-    "max": 15.9
+    "p50": 2.5,
+    "p90": 15.4,
+    "max": 15.4
    }
   },
   "fail_kinds": {
@@ -647,7 +647,7 @@
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
    "fallback_used": false,
    "model_requests": [],
-   "at": "2026-12-04T12:05:11+05:00",
+   "at": "2026-12-04T16:05:10+05:00",
    "status": "skipped_retry_only",
    "max_attempts": 3,
    "attempts": [],
