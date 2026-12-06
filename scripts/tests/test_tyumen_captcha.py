@@ -93,6 +93,14 @@ def test_pilot_cannot_be_reused_for_another_court(env):
     assert p.search(COURTS[1]) is None and not env.calls and not p.used
 
 
+def test_fi_result_links_may_omit_default_new_zero(env):
+    html = RESULT.replace('&amp;new=0', '')
+    attempt(env, html)
+    p = pilot.Pilot(court=COURTS[0])
+    assert p.search(COURTS[0]) == html
+    assert p.value['accepted'] and p.value['rows'] == 2
+
+
 @pytest.mark.parametrize('bad', [
     FI_FORM.replace('value="1540005"', 'value="5"'),
     FI_FORM.replace('value="0"', 'value="5"'),
@@ -164,6 +172,22 @@ def test_main_search_feeds_both_tracks_and_deduplicates_court(env):
     assert state['health_obs'][runs.fi_health_key(c)] == 2
     assert report.load()['fi_captcha'][c.domain]['accepted']
     assert len(env.calls) == 3
+
+
+@pytest.mark.parametrize('enabled', [True, False])
+def test_main_selects_exactly_three_courts_only_when_enabled(env, monkeypatch, enabled):
+    monkeypatch.setenv('TYUMEN_FI_CAPTCHA_ENABLED', '1' if enabled else '0')
+    tree = ast.parse(Path(inspect.getfile(runs)).read_text())
+    main = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'main_json')
+    names = {'fi_captcha_last', 'fi_captcha_pilots', 'enabled_courts'}
+    statements = [n for n in main.body if (
+        isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id in names for t in n.targets)
+        or isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name) and n.target.id == 'enabled_courts')]
+    state = dict(vars(runs), FIRST_INSTANCE_COURTS=get_region('tyumen').first_instance_courts,
+                 load_parse_health=lambda: {}, courts_for_search=lambda: [])
+    exec(compile(ast.Module(body=statements, type_ignores=[]), '<fi selection>', 'exec'), state)
+    assert state['enabled_courts'] == (list(COURTS) if enabled else [])
+    assert not env.calls
 
 
 @pytest.mark.parametrize('retry', [True, False])

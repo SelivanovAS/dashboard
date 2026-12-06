@@ -175,7 +175,9 @@ class _ResultRegistry(HTMLParser):
         valid = (target.scheme == 'https' and target.netloc in self.scope.hosts
                  and target.path == '/modules.php'
                  and query.get('delo_id') == [str(self.scope.delo_id)]
-                 and query.get('new') == [str(self.scope.new)]
+                 # Формы FI подтверждают new=0, но ссылки выдачи опускают
+                 # этот дефолт. Для апелляции явный new=5 по-прежнему обязателен.
+                 and query.get('new', ['0'] if self.scope.region == 'tyumen' else []) == [str(self.scope.new)]
                  and query.get('srv_num', ['1']) == ['1'])
         key = cid[0] + '|' + uid[0]
         self.cards[key] = self.cards.get(key, True) and valid
