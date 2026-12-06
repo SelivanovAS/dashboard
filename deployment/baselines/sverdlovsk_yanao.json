@@ -155,6 +155,7 @@
     "docs/test_reduction_second_pass_2026-10-18.csv": null,
     "docs/Загрузка_дампов_четырёх_территорий_2026-10-15.md": null,
     "docs/Исправление_ИЛ_2026-11-11.md": null,
+    "docs/Капча_судов_Тюмени.md": null,
     "docs/Общая_программа.md": null,
     "docs/Пилот_капчи_ХМАО.md": null,
     "docs/Сокращение_тестов_2026-10-18.md": null,
@@ -1303,6 +1304,7 @@
     },
     "scripts/tests/test_tyumen_domain_aliases.py": null,
     "scripts/tests/test_tyumen_presidium_dump.py": null,
+    "scripts/tests/test_tyumen_captcha.py": null,
     "scripts/tests/test_tyumen_region.py": null,
     "scripts/tests/test_tyumen_upload_relay.py": null,
     "scripts/tests/test_versions.py": {
