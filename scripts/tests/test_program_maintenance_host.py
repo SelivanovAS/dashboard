@@ -327,9 +327,25 @@ def test_hmao_captcha_environment_is_rejected_in_other_territories(fixture, regi
     f = fixture
     path = Path(f["config"]["config_dir"]) / ("env." + region)
     write(path.parent, path.name, ("REGION=" + region + "\n" + assignment + "\n").encode(), 0o600)
+    if region == 'tyumen' and assignment.startswith(('OPENROUTER_API_KEY=', 'OPENROUTER_PROXY_URL=')):
+        assert f['hooks']._audit_routing()['config_files']['env.tyumen']['sha256'] == release.digest(path.read_bytes())
+        return
     with pytest.raises(host.HostError, match="values suppressed") as error:
         f["hooks"]._audit_routing()
     assert assignment not in str(error.value)
+
+
+@pytest.mark.parametrize('region', ['hmao', 'tyumen', 'sverdlovsk_yanao', 'bashkortostan'])
+@pytest.mark.parametrize('flag', ['0', '1', 'true', 'secret-value'])
+def test_tyumen_captcha_flag_is_scoped_and_literal(fixture, region, flag):
+    path = Path(fixture['config']['config_dir']) / ('env.' + region)
+    write(path.parent, path.name, ('TYUMEN_FI_CAPTCHA_ENABLED=' + flag + '\n').encode(), 0o600)
+    if region == 'tyumen' and flag in ('0', '1'):
+        assert fixture['hooks']._audit_routing()['config_files']['env.tyumen']['sha256'] == release.digest(path.read_bytes())
+    else:
+        with pytest.raises(host.HostError, match='values suppressed') as error:
+            fixture['hooks']._audit_routing()
+        assert 'secret-value' not in str(error.value)
 
 
 @pytest.mark.parametrize("assignment", [

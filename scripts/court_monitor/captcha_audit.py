@@ -13,6 +13,11 @@ PROVIDER_LABELS = {'openrouter': 'OpenRouter', 'cloudru': 'Cloud.ru'}
 MODEL = 'qwen/qwen3-vl-30b-a3b-instruct'
 FALLBACK_MODEL = 'nvidia/nemotron-3.5-super-vl:free'
 DOMAIN = 'oblsud--hmao.sudrf.ru'
+TYUMEN_COURTS = {
+    'leninsky--tum.sudrf.ru': 'Ленинский районный суд г. Тюмени',
+    'kalininsky--tum.sudrf.ru': 'Калининский районный суд г. Тюмени',
+    'tobolskygor--tum.sudrf.ru': 'Тобольский городской суд',
+}
 MAX_ATTEMPTS = 3
 # Дата исторического тарифа — резерв для старых записей аудита.
 TARIFF_DATE = '2026-10-10'
@@ -44,8 +49,9 @@ REASONS = {
     'form_method': 'неожиданный метод формы',
     'form_target': 'неожиданный адрес отправки формы',
     'form_scope': 'форма другого раздела дел',
-    'form_registry': 'форма не подтвердила современную картотеку апелляции (new=5)',
-    'result_registry': 'ссылки выдачи не подтвердили современную картотеку апелляции (new=5)',
+    'form_registry': 'форма не подтвердила выбранную картотеку суда',
+    'result_registry': 'ссылки выдачи не подтвердили суд, раздел и картотеку',
+    'form_server': 'форма другой площадки суда',
     'captcha_id': 'отсутствует идентификатор капчи',
     'image_missing': 'картинка капчи не найдена в форме',
     'image_count': 'в форме несколько встроенных картинок',
@@ -65,7 +71,9 @@ def persist(value, telemetry_path):
     """
     if not telemetry_path:
         return
-    target = Path(telemetry_path).with_name('appeal_captcha_last_search.json')
+    fi = value.get('region') == 'tyumen' and value.get('court') in TYUMEN_COURTS
+    prefix = 'fi_captcha_' + value['court'] if fi else 'appeal_captcha'
+    target = Path(telemetry_path).with_name(prefix + '_last_search.json')
     temporary = None
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -78,8 +86,8 @@ def persist(value, telemetry_path):
             os.fsync(stream.fileno())
         os.replace(temporary, target)  # tempfile создаёт файл с правами 0600.
         # Keep checkpoints of earlier searches across a killed parser as well.
-        day_path = target.with_name('appeal_captcha_day.json')
-        previous = read_day(telemetry_path)
+        day_path = target.with_name('fi_captcha_day.json' if fi else 'appeal_captcha_day.json')
+        previous = read_day(telemetry_path, first_instance=fi)
         day = day_summary([*(previous.get('searches') or []), value],
                           value.get('region'), str(value.get('at') or '')[:10])
         with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=target.parent,
@@ -90,7 +98,7 @@ def persist(value, telemetry_path):
             os.fsync(stream.fileno())
         os.replace(temporary, day_path)
     except OSError:
-        logging.getLogger(__name__).warning('Не удалось сохранить локальный журнал капчи ХМАО')
+        logging.getLogger(__name__).warning('Не удалось сохранить локальный журнал капчи')
     finally:
         if temporary is not None:
             try:
@@ -99,11 +107,12 @@ def persist(value, telemetry_path):
                 pass
 
 
-def read_day(telemetry_path):
+def read_day(telemetry_path, *, first_instance=False):
     if not telemetry_path:
         return {}
     try:
-        value = json.loads(Path(telemetry_path).with_name('appeal_captcha_day.json').read_text())
+        filename = 'fi_captcha_day.json' if first_instance else 'appeal_captcha_day.json'
+        value = json.loads(Path(telemetry_path).with_name(filename).read_text())
         return value if isinstance(value, dict) else {}
     except (OSError, ValueError):
         return {}
@@ -115,9 +124,9 @@ def detail(value):
 NORMAL = {'accepted', 'empty', 'skipped_today', 'skipped_retry_only'}
 
 
-def new_audit():
+def new_audit(*, region='hmao', court=DOMAIN, delo_id=5):
     return {
-        'region': 'hmao', 'court': DOMAIN, 'delo_id': 5, 'model': MODEL,
+        'region': region, 'court': court, 'delo_id': delo_id, 'model': MODEL,
         'provider': PRIMARY_PROVIDER, 'primary_provider': PRIMARY_PROVIDER,
         'fallback_provider': FALLBACK_PROVIDER,
         'primary_model': MODEL, 'fallback_model': FALLBACK_MODEL,
@@ -131,27 +140,30 @@ def new_audit():
     }
 
 
-def scoped(value, region, date):
+def scoped(value, region, date, *, court=None):
     """Чужой регион/раздел или вчерашний успех не становятся текущим результатом."""
-    if (not isinstance(value, dict) or region != 'hmao' or value.get('region') != region
-            or value.get('court') != DOMAIN or value.get('delo_id') != 5
+    if (not isinstance(value, dict) or value.get('region') != region
+            or not ((region == 'hmao' and value.get('court') == DOMAIN and value.get('delo_id') == 5)
+                    or (region == 'tyumen' and value.get('court') in TYUMEN_COURTS
+                        and value.get('delo_id') == 1540005))
+            or (court is not None and value.get('court') != court)
             or str(value.get('at') or '')[:10] != date):
         return {}
     return value
 
 
-def day_summary(values, region, date):
+def day_summary(values, region, date, *, court=None):
     """Deduplicate checkpoints of each real search; skips never erase its work."""
     searches = {}
     for value in values:
-        value = scoped(value, region, date)
+        value = scoped(value, region, date, court=court)
         if not value:
             continue
         for item in [value.get('last_search'), value]:
-            item = scoped(item, region, date)
+            item = scoped(item, region, date, court=value['court'])
             if not item or item.get('status') in {'skipped_today', 'skipped_retry_only', 'not_started'}:
                 continue
-            searches[item['at']] = {k: v for k, v in item.items() if k != 'last_search'}
+            searches[(item['at'], item['court'])] = {k: v for k, v in item.items() if k != 'last_search'}
     if not searches:
         return {}
     ordered = [searches[k] for k in sorted(searches)]
@@ -167,10 +179,15 @@ def day_summary(values, region, date):
     return result
 
 
+def court_label(value):
+    return TYUMEN_COURTS.get(value.get('court'), 'апелляция суда ХМАО')
+
+
 def action(value):
     status = value.get('status')
     if status in {'skipped_today', 'skipped_retry_only'}:
-        previous = scoped(value.get('last_search'), 'hmao', str(value.get('at') or '')[:10])
+        previous = scoped(value.get('last_search'), value.get('region'), str(value.get('at') or '')[:10],
+                          court=value.get('court'))
         if previous:
             return action({k: v for k, v in previous.items() if k != 'last_search'})
     if not value or status in NORMAL:
@@ -179,8 +196,8 @@ def action(value):
         provider = PROVIDER_LABELS.get(value.get('provider'), 'Cloud.ru')
         if status == 'missing_key':
             provider = PROVIDER_LABELS.get(value.get('primary_provider'), 'Cloud.ru')
-        return f'проверить доступ к {provider}; при необходимости загрузить дамп апелляции ХМАО'
-    return 'проверить поиск апелляции ХМАО; при необходимости загрузить дамп выдачи'
+        return f'проверить доступ к {provider}; при необходимости загрузить дамп: {court_label(value)}'
+    return f'проверить поиск: {court_label(value)}; при необходимости загрузить дамп выдачи'
 
 
 def lines(value):
@@ -188,7 +205,7 @@ def lines(value):
         return []
     attempts = value.get('attempts') or []
     daily = value.get('scope') == 'day'
-    result = [('Капча за день · апелляция суда ХМАО:' if daily else 'Капча · апелляция суда ХМАО:'),
+    result = [('Капча за день · ' if daily else 'Капча · ') + court_label(value) + ':',
               f'Модель: {PROVIDER_LABELS.get(value.get("provider"), "Cloud.ru")} / {value.get("model", MODEL)}.',
               f'Попыток: {len(attempts)}' + (f' (поисков: {len(value.get("searches") or [])})' if daily else '/3') +
               f'; обращений к модели: {value.get("model_calls", 0)}; '
@@ -235,7 +252,8 @@ def lines(value):
                       'без пересчёта в рубли, не выписка списаний.')
         if not value.get('usd_cost_complete', False):
             result.append('Стоимость OpenRouter неполная: по части обращений usage.cost неизвестен.')
-    previous = scoped(value.get('last_search'), 'hmao', str(value.get('at') or '')[:10])
+    previous = scoped(value.get('last_search'), value.get('region'), str(value.get('at') or '')[:10],
+                      court=value.get('court'))
     if previous:
         result.append(f'Последний поиск сегодня ({str(previous["at"])[11:19]}): '
                       f'{LABELS.get(previous.get("status"), "результат не подтверждён")}; '

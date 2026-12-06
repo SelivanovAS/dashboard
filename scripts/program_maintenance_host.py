@@ -47,6 +47,7 @@ ENV_KEYS = {"DASHBOARD_URL", "BANK_TRACK", "BANK_AUTO_INTAKE", "BANK_INTAKE_DRY_
             "BANK_INTAKE_MAX_PER_RUN", "BANK_INTAKE_MAX_CARDS_PER_COURT", "BANK_INTAKE_DIGEST_FOLD",
             "BANK_FORCE_DIGEST_FOLD", "DIGEST_PARTIES_MAX_LEN", "DIGEST_PARTIES_KEEP", "REGION"}
 HMAO_ENV_KEYS = {"HMAO_APPEAL_CAPTCHA_ENABLED", "CLOUDRU_API_KEY", "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
+TYUMEN_ENV_KEYS = {"TYUMEN_FI_CAPTCHA_ENABLED", "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
 
 
 class HostError(RuntimeError):
@@ -397,15 +398,15 @@ class HostHooks:
                 if len(parts) != 1:
                     raise HostError("Ambiguous territory environment; values suppressed")
                 key, sep, value = parts[0].partition("=")
-                allowed_keys = ENV_KEYS | (HMAO_ENV_KEYS if region == "hmao" else set())
+                allowed_keys = ENV_KEYS | {"hmao": HMAO_ENV_KEYS, "tyumen": TYUMEN_ENV_KEYS}.get(region, set())
                 if not sep or key not in allowed_keys or (key == "REGION" and value != region):
                     raise HostError("Unknown territory environment; values suppressed")
                 if key == "OPENROUTER_PROXY_URL" and value != "http://127.0.0.1:18129":
                     raise HostError("Invalid OpenRouter route; values suppressed")
-                if key == "HMAO_APPEAL_CAPTCHA_ENABLED" and value not in ("0", "1"):
-                    raise HostError("Invalid HMAO CAPTCHA flag; values suppressed")
+                if key in {"HMAO_APPEAL_CAPTCHA_ENABLED", "TYUMEN_FI_CAPTCHA_ENABLED"} and value not in ("0", "1"):
+                    raise HostError("Invalid CAPTCHA flag; values suppressed")
                 if key in {"CLOUDRU_API_KEY", "OPENROUTER_API_KEY"} and (not value or any(char.isspace() or ord(char) < 32 or ord(char) == 127 for char in value)):
-                    raise HostError("Invalid HMAO provider credential; values suppressed")
+                    raise HostError("Invalid provider credential; values suppressed")
         config_files = {}
         for path in sorted(self.config_dir.rglob("*")):
             _path(path)

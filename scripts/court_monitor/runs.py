@@ -3577,6 +3577,13 @@ def main_json():
                      if any(appeal_captcha.enabled_for(c) for c in APPEAL_COURTS) else None)
     if captcha_pilot:
         tech_report.update(appeal_captcha=captcha_pilot.value)
+    fi_captcha_last = load_parse_health().get('fi_captcha_last_search') or {}
+    fi_captcha_pilots = {
+        c.domain: appeal_captcha.Pilot(fi_captcha_last.get(c.domain), court=c)
+        for c in FIRST_INSTANCE_COURTS if appeal_captcha.enabled_for(c)
+    }
+    if fi_captcha_pilots:
+        tech_report.update(fi_captcha={d: p.value for d, p in fi_captcha_pilots.items()})
 
     # Smart-skip нерабочих дней РФ (включается при автозапуске через
     # Worker — он передаёт SKIP_NON_WORKING_DAYS=1 / --smart-skip).
@@ -4762,9 +4769,11 @@ def main_json():
     # персистим, но в дайджест/push не отдаём, дальше split_archived_json
     # отправит их в архив этим же прогоном.
     fi_discovered_resolved: list[dict] = []
-    # Автопоиск — только по судам без капчи (search_gated=True исключаются:
-    # их дела заводит импортёр, карточки мониторятся ниже через fi_court_map).
+    # Закрытые суды подключаются только узким разрешением капчи своего региона.
+    # Ручной импорт и вспомогательные поиски сохраняют прежние ограничения.
     enabled_courts = courts_for_search()
+    enabled_courts += [c for c in FIRST_INSTANCE_COURTS
+                      if c.domain in fi_captcha_pilots and c not in enabled_courts]
     log_phase(5, 9, f"Поиск новых дел: {len(enabled_courts)} судов 1-й инстанции")
 
     # Индекс существующих cases по id — нужен для промоушена М-записей
@@ -4827,12 +4836,18 @@ def main_json():
     for court_idx, court in enumerate(intake_courts, 1):
         court_tag = f"[{court_idx}/{len(intake_courts)}]"
         health_key = fi_health_key(court)
+        _fi_pilot = fi_captcha_pilots.get(court.domain)
+        if _fi_pilot and _fi_pilot.used:
+            continue
         # Дочитка поисков: выдача суда сегодня уже отдала строки — повторный
         # слот её не запрашивает. Гейт стоит ДО polite_delay (как пре-чеки
         # предохранителя): пропуск не тратит ни каденс, ни HTTP. Вместе с
         # поиском пропускается discovery, но сохранённые кандидаты исков
         # банка дочитываются независимо от сегодняшнего успеха выдачи.
         if retry_only or court in queue_only_courts or health_key in search_skip_keys:
+            if _fi_pilot:
+                _fi_pilot.skip('skipped_retry_only' if retry_only else 'skipped_today')
+                tech_report.update(fi_captcha={d: p.value for d, p in fi_captcha_pilots.items()})
             if court in enabled_courts:
                 fi_search_skipped_today += 1
             log.debug(
@@ -4848,7 +4863,19 @@ def main_json():
         _t_court = time.perf_counter()
         _fi_search_url = court.search_url()
         _fi_search_context = shorten_court_name(court.name)
-        search_html = fetch_page(_fi_search_url, context=_fi_search_context)
+        if _fi_pilot:
+            search_html = _fi_pilot.search(court)
+            tech_report.update(fi_captcha={d: p.value for d, p in fi_captcha_pilots.items()})
+            log.info("Капча %s: %s; попыток %s/3; причина %s", court.name,
+                     _fi_pilot.value['status'], len(_fi_pilot.value['attempts']),
+                     _fi_pilot.value.get('reason', '—'))
+            if not search_html:
+                # Отказ OCR не запрещает чтение известных карточек этого суда.
+                health_obs[health_key] = None
+                consume_bank_candidates(court, [], court_tag)
+                continue
+        else:
+            search_html = fetch_page(_fi_search_url, context=_fi_search_context)
         if not search_html:
             _fi_fail_kind = str(
                 config.FETCH_DIAG.get("kind") or "request_error"
@@ -6036,6 +6063,8 @@ def main_json():
         }
         if captcha_pilot:
             captcha_pilot.save_snapshot(health_state)
+        for _fi_pilot in fi_captcha_pilots.values():
+            _fi_pilot.save_snapshot(health_state)
         tech_report.accumulate_card_day(health_state, card_report, today.isoformat(),
                                        read_keys=card_refresh.read_keys(),
                                        attempt_count=int(_daily_telemetry.get('attempt_count') or 1))
