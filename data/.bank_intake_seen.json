@@ -59,7 +59,7 @@
   "vartovray--hmao.sudrf.ru|9-2-65/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovray--hmao.sudrf.ru|2-2-87/2026": {
    "reason": "excluded_result",
@@ -99,22 +99,22 @@
   "uray--hmao.sudrf.ru|2-444/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uray--hmao.sudrf.ru|9-92/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uray--hmao.sudrf.ru|2-346/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uray--hmao.sudrf.ru|2-345/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uray--hmao.sudrf.ru|2-264/2026": {
    "reason": "excluded_result",
@@ -136,15 +136,10 @@
    "first_seen": "2026-08-03",
    "last_seen": "2026-10-08"
   },
-  "nyagan--hmao.sudrf.ru|2-552/2026": {
-   "reason": "excluded_writ",
-   "first_seen": "2026-08-03",
-   "last_seen": "2026-10-06"
-  },
   "kogalym--hmao.sudrf.ru|9-167/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kondinsk--hmao.sudrf.ru|2-228/2026": {
    "reason": "excluded_writ",
@@ -204,22 +199,22 @@
   "langepas--hmao.sudrf.ru|9-152/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|2-243/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|2-233/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|2-206/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|2-192/2026": {
    "reason": "excluded_writ",
@@ -241,20 +236,15 @@
    "first_seen": "2026-08-03",
    "last_seen": "2026-10-09"
   },
-  "langepas--hmao.sudrf.ru|2-201/2026": {
-   "reason": "excluded_result",
-   "first_seen": "2026-08-03",
-   "last_seen": "2026-10-05"
-  },
   "megion--hmao.sudrf.ru|2-845/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "megion--hmao.sudrf.ru|2-646/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "megion--hmao.sudrf.ru|2-610/2026": {
    "reason": "excluded_result",
@@ -264,27 +254,27 @@
   "sovetsk--hmao.sudrf.ru|9-94/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "sovetsk--hmao.sudrf.ru|2-696/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "sovetsk--hmao.sudrf.ru|2-487/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "sovetsk--hmao.sudrf.ru|2-402/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "sovetsk--hmao.sudrf.ru|2-396/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "sovetsk--hmao.sudrf.ru|2-358/2026": {
    "reason": "excluded_writ",
@@ -294,7 +284,7 @@
   "ugorsk--hmao.sudrf.ru|2-386/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "ugorsk--hmao.sudrf.ru|2-303/2026": {
    "reason": "excluded_result",
@@ -309,22 +299,22 @@
   "bel--hmao.sudrf.ru|2-158/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-155/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-147/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-72/2026 (2-580/2025;)": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-53/2026 (2-560/2025;)": {
    "reason": "excluded_writ",
@@ -334,12 +324,12 @@
   "pth--hmao.sudrf.ru|9-56/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "pth--hmao.sudrf.ru|2-417/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "pth--hmao.sudrf.ru|2-374/2026": {
    "reason": "excluded_result",
@@ -389,32 +379,32 @@
   "berezovo--hmao.sudrf.ru|2-274/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|2-273/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|2-265/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|2-246/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|2-205/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|2-189/2026": {
    "reason": "excluded_writ",
    "first_seen": "2026-08-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|2-177/2026": {
    "reason": "excluded_result",
@@ -440,16 +430,6 @@
    "reason": "excluded_result",
    "first_seen": "2026-08-03",
    "last_seen": "2026-11-05"
-  },
-  "rdj--hmao.sudrf.ru|2-353/2026": {
-   "reason": "excluded_result",
-   "first_seen": "2026-08-03",
-   "last_seen": "2026-10-06"
-  },
-  "rdj--hmao.sudrf.ru|2-318/2026": {
-   "reason": "excluded_result",
-   "first_seen": "2026-08-03",
-   "last_seen": "2026-10-06"
   },
   "oktb--hmao.sudrf.ru|9-171/2026": {
    "reason": "excluded_result",
@@ -491,20 +471,15 @@
    "first_seen": "2026-08-03",
    "last_seen": "2026-10-21"
   },
-  "oktb--hmao.sudrf.ru|2-232/2026": {
-   "reason": "excluded_result",
-   "first_seen": "2026-08-03",
-   "last_seen": "2026-10-07"
-  },
   "berezovo--hmao.sudrf.ru|2-223/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "berezovo--hmao.sudrf.ru|9-31/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-05",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kondinsk--hmao.sudrf.ru|2-182/2026": {
    "reason": "excluded_result",
@@ -514,7 +489,7 @@
   "uray--hmao.sudrf.ru|9-121/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-07",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "megion--hmao.sudrf.ru|2-552/2026": {
    "reason": "excluded_result",
@@ -524,17 +499,12 @@
   "langepas--hmao.sudrf.ru|9-168/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-17",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "megion--hmao.sudrf.ru|2-945/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-20",
-   "last_seen": "2026-12-04"
-  },
-  "uganskray--hmao.sudrf.ru|2-2645/2026": {
-   "reason": "excluded_result",
-   "first_seen": "2026-08-26",
-   "last_seen": "2026-10-05"
+   "last_seen": "2026-12-07"
   },
   "rdj--hmao.sudrf.ru|2-334/2026": {
    "reason": "excluded_result",
@@ -549,12 +519,12 @@
   "pth--hmao.sudrf.ru|2-716/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-08-31",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovray--hmao.sudrf.ru|9-2-97/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "surgray--hmao.sudrf.ru|2-2043/2026": {
    "reason": "excluded_result",
@@ -564,12 +534,12 @@
   "bel--hmao.sudrf.ru|2-355/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-07",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-214/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-07",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "oktb--hmao.sudrf.ru|2-226/2026": {
    "reason": "excluded_result",
@@ -579,7 +549,7 @@
   "vartovray--hmao.sudrf.ru|2-2-204/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "oktb--hmao.sudrf.ru|2-194/2026": {
    "reason": "excluded_result",
@@ -589,12 +559,12 @@
   "sovetsk--hmao.sudrf.ru|2-813/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovray--hmao.sudrf.ru|2-2-332/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovgor--hmao.sudrf.ru|9-935/2026": {
    "reason": "excluded_result",
@@ -614,22 +584,22 @@
   "ugorsk--hmao.sudrf.ru|2-617/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "pth--hmao.sudrf.ru|2-646/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|9-213/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-424/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "hmray--hmao.sudrf.ru|9-449/2026": {
    "reason": "excluded_result",
@@ -659,22 +629,17 @@
   "megion--hmao.sudrf.ru|2-813/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-04"
-  },
-  "vartovgor--hmao.sudrf.ru|9-973/2026": {
-   "reason": "excluded_result",
-   "first_seen": "2026-10-01",
-   "last_seen": "2026-10-05"
+   "last_seen": "2026-12-07"
   },
   "bel--hmao.sudrf.ru|2-445/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "pth--hmao.sudrf.ru|2-815/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "rdj--hmao.sudrf.ru|2-537/2026": {
    "reason": "excluded_result",
@@ -689,12 +654,12 @@
   "ugorsk--hmao.sudrf.ru|2-684/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovray--hmao.sudrf.ru|2-2-354/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "hmray--hmao.sudrf.ru|2-3601/2026": {
    "reason": "excluded_result",
@@ -704,7 +669,7 @@
   "vartovray--hmao.sudrf.ru|2-2-348/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "oktb--hmao.sudrf.ru|2-299/2026": {
    "reason": "excluded_result",
@@ -719,42 +684,42 @@
   "surgray--hmao.sudrf.ru|2-2371/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "rdj--hmao.sudrf.ru|2-734/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovray--hmao.sudrf.ru|2-2-353/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uganskray--hmao.sudrf.ru|9-271/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kogalym--hmao.sudrf.ru|2-1083/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|9-243/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "vartovray--hmao.sudrf.ru|2-2-422/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uray--hmao.sudrf.ru|2-676/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uganskray--hmao.sudrf.ru|2-3067/2026": {
    "reason": "excluded_result",
@@ -769,7 +734,7 @@
   "kogalym--hmao.sudrf.ru|2-1101/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kondinsk--hmao.sudrf.ru|9-211/2026": {
    "reason": "excluded_result",
@@ -779,22 +744,22 @@
   "surgray--hmao.sudrf.ru|2-2628/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "surgray--hmao.sudrf.ru|2-2549/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "rdj--hmao.sudrf.ru|2-729/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kogalym--hmao.sudrf.ru|2-1172/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kondinsk--hmao.sudrf.ru|2-399/2026": {
    "reason": "excluded_result",
@@ -804,52 +769,52 @@
   "vartovray--hmao.sudrf.ru|9-2-136/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "ugorsk--hmao.sudrf.ru|2-698/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "surgray--hmao.sudrf.ru|9-472/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "rdj--hmao.sudrf.ru|2-748/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uganskray--hmao.sudrf.ru|2-3628/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "surggor--hmao.sudrf.ru|9-1985/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uganskray--hmao.sudrf.ru|2-3391/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "langepas--hmao.sudrf.ru|2-683/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "kogalym--hmao.sudrf.ru|2-1195/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "uray--hmao.sudrf.ru|2-717/2026": {
    "reason": "excluded_result",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-07"
   },
   "oktb--hmao.sudrf.ru|2-298/2026": {
    "reason": "excluded_result",
@@ -860,6 +825,16 @@
    "reason": "excluded_result",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
+  },
+  "surggor--hmao.sudrf.ru|2-11875/2026": {
+   "reason": "excluded_result",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  "kogalym--hmao.sudrf.ru|2-1114/2026": {
+   "reason": "excluded_result",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
   }
  }
 }
