@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T12:25:49+05:00",
+  "updated_at": "2026-12-07T16:12:37+05:00",
   "cases": [
     {
       "id": "33-8202/2026",
@@ -69319,7 +69319,7 @@
         "judicial_uid": "86RS0002-01-2026-008357-92",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-5756/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -69327,10 +69327,10 @@
         "decision_date": "28.09.2026",
         "termination_date": "28.09.2026",
         "writ_expected": false,
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-07",
         "events": [
           {
             "date": "31.08.2026",
@@ -69373,10 +69373,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-14",
       "attempt_count": 1,
-      "attempt_day": "2026-11-30",
-      "last_attempt_at": "2026-11-30T07:29:52"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "langepas--hmao.sudrf.ru|1540005|1|9-213/2026|2026-09-24": {
       "status": "waiting",
@@ -70219,7 +70219,7 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-07",
         "judicial_uid": "86RS0002-01-2026-007840-91",
         "material_number": "М-5390/2026",
         "accepted_pending_emit": false,
@@ -70228,10 +70228,10 @@
         "decision_date": "22.09.2026",
         "writ_expected": false,
         "termination_date": "22.09.2026",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-07",
         "events": [
           {
             "date": "14.08.2026",
@@ -70320,10 +70320,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-14",
       "attempt_count": 1,
-      "attempt_day": "2026-11-30",
-      "last_attempt_at": "2026-11-30T07:29:52"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "uganskray--hmao.sudrf.ru|1540005|1|2-2742/2026|2026-09-23": {
       "status": "waiting",
@@ -122333,7 +122333,7 @@
         "judicial_uid": "86RS0002-01-2026-008931-19",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-11-30",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-6142/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -122341,10 +122341,10 @@
         "decision_date": "",
         "writ_expected": false,
         "termination_date": "17.09.2026",
-        "writ_checked_at": "2026-11-30",
-        "act_absent_checked_at": "2026-11-30",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-30",
+        "fi_act_checked_at": "2026-12-07",
         "events": [
           {
             "date": "15.09.2026",
@@ -122413,10 +122413,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-14",
       "attempt_count": 1,
-      "attempt_day": "2026-11-30",
-      "last_attempt_at": "2026-11-30T07:29:52"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "surggor--hmao.sudrf.ru|1540005|1|9-1012/2026|2026-06-08": {
       "status": "expired",
@@ -126725,14 +126725,14 @@
         "judicial_uid": "86RS0002-01-2026-008808-97",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-6076/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "writ_expected": false,
         "decision_date": "",
         "resolved_emitted": true,
@@ -126795,10 +126795,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-12-04",
-      "last_attempt_at": "2026-12-04T07:29:47"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8603/2026|2026-11-03": {
       "status": "waiting",
@@ -127446,9 +127446,9 @@
       },
       "policy_version": 2,
       "next_check_at": "2026-12-04",
-      "attempt_count": 2,
-      "attempt_day": "2026-12-04",
-      "last_attempt_at": "2026-12-04T08:18:19"
+      "attempt_count": 1,
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "langepas--hmao.sudrf.ru|1540005|1|2-635/2026|2026-11-18": {
       "status": "waiting",
@@ -128809,13 +128809,13 @@
         "judicial_uid": "86RS0021-01-2026-001018-53",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-591/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "20.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -128889,10 +128889,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
-      "attempt_count": 1,
+      "next_check_at": "2026-12-08",
+      "attempt_count": 2,
       "attempt_day": "2026-12-07",
-      "last_attempt_at": "2026-12-07T12:06:48"
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3562/2026|2026-11-20": {
       "status": "waiting",
@@ -129032,13 +129032,13 @@
         "judicial_uid": "86RS0002-01-2026-008810-91",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-6077/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "09.11.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -129122,10 +129122,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-12-04",
-      "last_attempt_at": "2026-12-04T07:29:47"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8317/2026|2026-11-16": {
       "status": "waiting",
@@ -129721,14 +129721,14 @@
         "judicial_uid": "86RS0002-01-2026-008164-89",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-5630/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "23.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -129803,10 +129803,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-12-04",
-      "last_attempt_at": "2026-12-04T07:29:47"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "vartovray--hmao.sudrf.ru|1540005|2|9-2-136/2026|2026-11-18": {
       "status": "waiting",
@@ -129830,11 +129830,11 @@
         "judicial_uid": "86RS0003-02-2026-000661-88",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-04",
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "material_number": "М-2-541/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -129905,10 +129905,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-12-04",
-      "last_attempt_at": "2026-12-04T07:29:47"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "surgray--hmao.sudrf.ru|1540005|1|2-2336/2026|2026-11-24": {
       "status": "waiting",
@@ -130408,11 +130408,11 @@
         "judicial_uid": "86RS0003-02-2026-000579-43",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-04",
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "material_number": "М-2-472/2026",
         "accepted_pending_emit": false,
         "decision_date": "26.11.2026",
@@ -130496,10 +130496,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07",
+      "next_check_at": "2026-12-08",
       "attempt_count": 1,
-      "attempt_day": "2026-12-04",
-      "last_attempt_at": "2026-12-04T07:29:47"
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-11001/2026|2026-11-26": {
       "status": "waiting",
@@ -135624,13 +135624,21 @@
         "judicial_uid": "86RS0002-01-2026-008181-38",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-5645/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
+        "decision_date": "01.12.2026",
+        "resolved_emitted": true,
+        "motivirovka_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
+        "motivirovka_date": "03.12.2026",
         "events": [
           {
             "date": "26.08.2026",
@@ -135703,10 +135711,7 @@
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "03.12.2026"
           }
-        ],
-        "decision_date": "01.12.2026",
-        "resolved_emitted": true,
-        "motivirovka_emitted": true
+        ]
       },
       "parent": {
         "id": "2-8281/2026",
@@ -135718,7 +135723,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-07"
+      "next_check_at": "2026-12-08",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-07",
+      "last_attempt_at": "2026-12-07T16:07:23"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9326/2026|2026-12-03": {
       "status": "waiting",
@@ -202866,11 +202874,11 @@
         "judicial_uid": "86RS0003-02-2026-000661-88",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-04",
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "material_number": "М-2-541/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -204022,13 +204030,13 @@
         "judicial_uid": "86RS0021-01-2026-001018-53",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-591/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "20.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -204104,7 +204112,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-11"
+      "next_check_at": "2026-12-14"
     },
     "hmray--hmao.sudrf.ru|1|2-3562/2026|20.11.2026": {
       "created_at": "2026-11-23",
@@ -204239,13 +204247,13 @@
         "judicial_uid": "86RS0002-01-2026-008810-91",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-6077/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "09.11.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -204331,7 +204339,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-11"
+      "next_check_at": "2026-12-14"
     },
     "vartovgor--hmao.sudrf.ru|1|2-8317/2026|16.11.2026": {
       "created_at": "2026-11-23",
@@ -204777,14 +204785,14 @@
         "judicial_uid": "86RS0002-01-2026-008164-89",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-5630/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "23.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -204861,7 +204869,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-11"
+      "next_check_at": "2026-12-14"
     },
     "surggor--hmao.sudrf.ru|1|9-1985/2026|": {
       "created_at": "2026-11-25",
@@ -205198,11 +205206,11 @@
         "judicial_uid": "86RS0003-02-2026-000579-43",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-04",
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "material_number": "М-2-472/2026",
         "accepted_pending_emit": false,
         "decision_date": "26.11.2026",
@@ -205288,7 +205296,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-11"
+      "next_check_at": "2026-12-14"
     },
     "surggor--hmao.sudrf.ru|1|2-11001/2026|26.11.2026": {
       "created_at": "2026-11-27",
@@ -209177,13 +209185,13 @@
         "judicial_uid": "86RS0002-01-2026-008181-38",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-04",
+        "last_checked_at": "2026-12-07",
         "material_number": "М-5645/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-04",
-        "act_absent_checked_at": "2026-12-04",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-04",
+        "fi_act_checked_at": "2026-12-07",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -209278,7 +209286,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-11"
+      "next_check_at": "2026-12-14"
     },
     "surggor--hmao.sudrf.ru|1|2-9276/2026|02.12.2026": {
       "created_at": "2026-12-04",
@@ -214413,7 +214421,7 @@
     "1": {
       "stage": "first_instance",
       "keys": {
-        "first_instance": "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=281186424&case_uid=ae4e01cf-b98e-4ccf-94f8-a62a1366f0cc&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
+        "first_instance": "first_instance|https://ugorsk--hmao.sudrf.ru/modules.php?case_id=285185569&case_uid=4a2f0803-dcdb-4684-a618-491a6ad5434a&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
         "cassation": "cassation|https://7kas.sudrf.ru/modules.php?case_id=18588929&case_uid=210a8cd0-a537-4c18-ac1a-eb305875f730&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
         "appeal": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27173613&case_uid=fdaf6063-d92d-4c06-9e2d-0e5050e271fb&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1"
       }
@@ -222158,10 +222166,1018 @@
       },
       "side_updates": {},
       "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "281293034|4f06d72a-4c67-4e59-a15d-b89af2c6eb2e",
+        "2-8052/2026",
+        "86RS0002-01-2026-007840-91"
+      ],
+      "before": "f749bfc7c3615b8d9752547854fb6f7a5c7550ca5241b8734c3236155c2a615c",
+      "previous_checked_at": "2026-11-30",
+      "previous_decision_date": "22.09.2026",
+      "block": {
+        "case_number": "2-8052/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Голубкина Т.В.",
+        "filing_date": "14.08.2026",
+        "status": "Решено",
+        "result": "Передано по подсудности, подведомственности",
+        "last_event": "Дело передано в экспедицию. 13:15. 22.11.2026",
+        "event_date": "23.11.2026",
+        "hearing_date": "22.09.2026",
+        "hearing_time": "12:20",
+        "link": "281293034|4f06d72a-4c67-4e59-a15d-b89af2c6eb2e",
+        "act_published": false,
+        "act_date": "",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "judicial_uid": "86RS0002-01-2026-007840-91",
+        "material_number": "М-5390/2026",
+        "accepted_pending_emit": false,
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "22.09.2026",
+        "writ_expected": false,
+        "termination_date": "22.09.2026",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "events": [
+          {
+            "date": "14.08.2026",
+            "time": "15:06",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 15:06. 14.08.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "14.08.2026"
+          },
+          {
+            "date": "14.08.2026",
+            "time": "15:46",
+            "text": "Передача материалов судье. 15:46. 14.08.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "14.08.2026"
+          },
+          {
+            "date": "19.08.2026",
+            "time": "12:01",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 12:01. Иск (заявление, жалоба) принят к производству. 20.08.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "20.08.2026"
+          },
+          {
+            "date": "19.08.2026",
+            "time": "12:11",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 12:11. 20.08.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "20.08.2026"
+          },
+          {
+            "date": "11.09.2026",
+            "time": "11:40",
+            "text": "Подготовка дела (собеседование). 11:40. 216. Вынесено определение о назначении предварительного судебного заседания. 20.08.2026",
+            "name": "Подготовка дела (собеседование)",
+            "place": "216",
+            "result_event": "Вынесено определение о назначении предварительного судебного заседания",
+            "posted_at": "20.08.2026"
+          },
+          {
+            "date": "11.09.2026",
+            "time": "12:10",
+            "text": "Вынесено определение о назначении предварительного судебного заседания. 12:10. 13.09.2026",
+            "name": "Вынесено определение о назначении предварительного судебного заседания",
+            "posted_at": "13.09.2026"
+          },
+          {
+            "date": "22.09.2026",
+            "time": "12:20",
+            "text": "Предварительное судебное заседание. 12:20. 216. Дело передано на рассмотрение другого суда. 13.09.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "216",
+            "result_event": "Дело передано на рассмотрение другого суда",
+            "posted_at": "13.09.2026"
+          },
+          {
+            "date": "17.11.2026",
+            "time": "16:09",
+            "text": "Дело сдано в отдел судебного делопроизводства. 16:09. 17.11.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "17.11.2026"
+          },
+          {
+            "date": "21.11.2026",
+            "time": "13:15",
+            "text": "Дело оформлено. 13:15. 22.11.2026",
+            "name": "Дело оформлено",
+            "posted_at": "22.11.2026"
+          },
+          {
+            "date": "23.11.2026",
+            "time": "13:15",
+            "text": "Дело передано в экспедицию. 13:15. 22.11.2026",
+            "name": "Дело передано в экспедицию",
+            "posted_at": "22.11.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "281717176|dc6766ef-1e02-4c24-b4e7-ab2670b867b0",
+        "2-8255/2026",
+        "86RS0002-01-2026-008164-89"
+      ],
+      "before": "46c7cf1f558b21053af5bbe20bd206297362d06af720dd713efd17500eff2b27",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "23.11.2026",
+      "block": {
+        "case_number": "2-8255/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Плотникова О.Л.",
+        "filing_date": "25.08.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 12:00. 309. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+        "event_date": "23.11.2026",
+        "hearing_date": "23.11.2026",
+        "hearing_time": "12:00",
+        "link": "281717176|dc6766ef-1e02-4c24-b4e7-ab2670b867b0",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0002-01-2026-008164-89",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-5630/2026",
+        "accepted_pending_emit": false,
+        "accepted_emitted": true,
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "decision_date": "23.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
+        "events": [
+          {
+            "date": "25.08.2026",
+            "time": "16:30",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 16:30. 25.08.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "25.08.2026"
+          },
+          {
+            "date": "25.08.2026",
+            "time": "17:01",
+            "text": "Передача материалов судье. 17:01. 25.08.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "25.08.2026"
+          },
+          {
+            "date": "28.08.2026",
+            "time": "16:42",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 16:42. Иск (заявление, жалоба) принят к производству. 28.08.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "28.08.2026"
+          },
+          {
+            "date": "28.08.2026",
+            "time": "16:43",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 16:43. 28.08.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "28.08.2026"
+          },
+          {
+            "date": "28.08.2026",
+            "time": "16:45",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 16:45. 01.09.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "01.09.2026"
+          },
+          {
+            "date": "06.11.2026",
+            "time": "09:30",
+            "text": "Предварительное судебное заседание. 09:30. 309. Назначено судебное заседание. 01.09.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "309",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "01.09.2026"
+          },
+          {
+            "date": "23.11.2026",
+            "time": "12:00",
+            "text": "Судебное заседание. 12:00. 309. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 06.11.2026",
+            "name": "Судебное заседание",
+            "place": "309",
+            "result_event": "Вынесено решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "06.11.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "281778391|48ff332e-b2c8-49b6-8319-580b066f52e5",
+        "2-8281/2026",
+        "86RS0002-01-2026-008181-38"
+      ],
+      "before": "50562ded9725c022e937cb1c8a2d5d1aa8af196cafa5ac9e91e54237a835dc68",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "01.12.2026",
+      "block": {
+        "case_number": "2-8281/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Школьников А.Е.",
+        "filing_date": "26.08.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Изготовлено мотивированное решение в окончательной форме. 09:25. 03.12.2026",
+        "event_date": "03.12.2026",
+        "hearing_date": "01.12.2026",
+        "hearing_time": "09:30",
+        "link": "281778391|48ff332e-b2c8-49b6-8319-580b066f52e5",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0002-01-2026-008181-38",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-5645/2026",
+        "accepted_pending_emit": false,
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "decision_date": "01.12.2026",
+        "resolved_emitted": true,
+        "motivirovka_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
+        "motivirovka_date": "03.12.2026",
+        "events": [
+          {
+            "date": "26.08.2026",
+            "time": "11:47",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 11:47. 27.08.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "27.08.2026"
+          },
+          {
+            "date": "26.08.2026",
+            "time": "12:39",
+            "text": "Передача материалов судье. 12:39. 27.08.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "27.08.2026"
+          },
+          {
+            "date": "01.09.2026",
+            "time": "10:50",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 10:50. Иск (заявление, жалоба) принят к производству. 01.09.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "01.09.2026"
+          },
+          {
+            "date": "01.09.2026",
+            "time": "10:51",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 10:51. 01.09.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "01.09.2026"
+          },
+          {
+            "date": "28.09.2026",
+            "time": "16:10",
+            "text": "Подготовка дела (собеседование). 16:10. 304. Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 01.09.2026",
+            "name": "Подготовка дела (собеседование)",
+            "place": "304",
+            "result_event": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "01.09.2026"
+          },
+          {
+            "date": "28.09.2026",
+            "time": "19:26",
+            "text": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК). 19:26. 28.09.2026",
+            "name": "Вынесено определение в порядке ст. 152 ч.3 ГПК РФ (о назначении срока проведения предв. суд. заседания выходящего за пределы установленных ГПК)",
+            "posted_at": "28.09.2026"
+          },
+          {
+            "date": "09.11.2026",
+            "time": "11:00",
+            "text": "Предварительное судебное заседание. 11:00. 304. Назначено судебное заседание. 28.09.2026",
+            "name": "Предварительное судебное заседание",
+            "place": "304",
+            "result_event": "Назначено судебное заседание",
+            "posted_at": "28.09.2026"
+          },
+          {
+            "date": "01.12.2026",
+            "time": "09:30",
+            "text": "Судебное заседание. 09:30. 304. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 09.11.2026",
+            "name": "Судебное заседание",
+            "place": "304",
+            "result_event": "Вынесено решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "09.11.2026"
+          },
+          {
+            "date": "03.12.2026",
+            "time": "09:25",
+            "text": "Изготовлено мотивированное решение в окончательной форме. 09:25. 03.12.2026",
+            "name": "Изготовлено мотивированное решение в окончательной форме",
+            "posted_at": "03.12.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "281953621|56e5a7cd-7e01-48bf-8225-bacb43c7e054",
+        "9-973/2026",
+        "86RS0002-01-2026-008357-92"
+      ],
+      "before": "1252adef67cd1fe0b7949c6dcbb00ff4e5c59a8f4d5d1bff6103a72f08b42a24",
+      "previous_checked_at": "2026-11-30",
+      "previous_decision_date": "28.09.2026",
+      "block": {
+        "case_number": "9-973/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Безносов А.В.",
+        "filing_date": "31.08.2026",
+        "status": "Решено",
+        "result": "Заявление ВОЗВРАЩЕНО заявителюНЕВЫПОЛНЕНИЕ УКАЗАНИЙ судьи",
+        "last_event": "Материалы возвращены в связи с истечением срока, данного для исправления недостатков. 15:15. 28.09.2026",
+        "event_date": "28.09.2026",
+        "hearing_date": "28.09.2026",
+        "hearing_time": "",
+        "link": "281953621|56e5a7cd-7e01-48bf-8225-bacb43c7e054",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0002-01-2026-008357-92",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-5756/2026",
+        "accepted_pending_emit": false,
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "28.09.2026",
+        "termination_date": "28.09.2026",
+        "writ_expected": false,
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "events": [
+          {
+            "date": "31.08.2026",
+            "time": "14:25",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 14:25. 31.08.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "31.08.2026"
+          },
+          {
+            "date": "31.08.2026",
+            "time": "17:09",
+            "text": "Передача материалов судье. 17:09. 31.08.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "31.08.2026"
+          },
+          {
+            "date": "01.09.2026",
+            "time": "17:00",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 17:00. Оставление иска (заявления, жалобы) без движения. 03.09.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Оставление иска (заявления, жалобы) без движения",
+            "posted_at": "03.09.2026"
+          },
+          {
+            "date": "28.09.2026",
+            "time": "15:15",
+            "text": "Материалы возвращены в связи с истечением срока, данного для исправления недостатков. 15:15. 28.09.2026",
+            "name": "Материалы возвращены в связи с истечением срока, данного для исправления недостатков",
+            "posted_at": "28.09.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "282615719|3e66f487-985d-47d6-8182-b5ce574b49be",
+        "2-8666/2026",
+        "86RS0002-01-2026-008810-91"
+      ],
+      "before": "c7711c8a8d01d99676e5d91bf85b40d8f4de913e2f403fd0c5ee3b6774836b87",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "09.11.2026",
+      "block": {
+        "case_number": "2-8666/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Голубкина Т.В.",
+        "filing_date": "10.09.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Изготовлено мотивированное решение в окончательной форме. 16:44. 22.11.2026",
+        "event_date": "20.11.2026",
+        "hearing_date": "09.11.2026",
+        "hearing_time": "15:00",
+        "link": "282615719|3e66f487-985d-47d6-8182-b5ce574b49be",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0002-01-2026-008810-91",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-6077/2026",
+        "accepted_pending_emit": false,
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "decision_date": "09.11.2026",
+        "resolved_emitted": true,
+        "motivirovka_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2026-12-22",
+        "writ_awaited_since": "2026-12-22",
+        "motivirovka_date": "20.11.2026",
+        "events": [
+          {
+            "date": "10.09.2026",
+            "time": "12:55",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 12:55. 10.09.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "10.09.2026"
+          },
+          {
+            "date": "10.09.2026",
+            "time": "16:40",
+            "text": "Передача материалов судье. 16:40. 10.09.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "10.09.2026"
+          },
+          {
+            "date": "15.09.2026",
+            "time": "12:00",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 12:00. Иск (заявление, жалоба) принят к производству. 15.09.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "15.09.2026"
+          },
+          {
+            "date": "15.09.2026",
+            "time": "12:10",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 12:10. 15.09.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "15.09.2026"
+          },
+          {
+            "date": "12.10.2026",
+            "time": "15:00",
+            "text": "Подготовка дела (собеседование). 15:00. 216. Вынесено определение о назначении дела к судебному разбирательству. 15.09.2026",
+            "name": "Подготовка дела (собеседование)",
+            "place": "216",
+            "result_event": "Вынесено определение о назначении дела к судебному разбирательству",
+            "posted_at": "15.09.2026"
+          },
+          {
+            "date": "12.10.2026",
+            "time": "15:10",
+            "text": "Вынесено определение о назначении дела к судебному разбирательству. 15:10. 16.10.2026",
+            "name": "Вынесено определение о назначении дела к судебному разбирательству",
+            "posted_at": "16.10.2026"
+          },
+          {
+            "date": "09.11.2026",
+            "time": "15:00",
+            "text": "Судебное заседание. 15:00. 316. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 16.10.2026",
+            "name": "Судебное заседание",
+            "place": "316",
+            "result_event": "Вынесено решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "16.10.2026"
+          },
+          {
+            "date": "20.11.2026",
+            "time": "16:44",
+            "text": "Изготовлено мотивированное решение в окончательной форме. 16:44. 22.11.2026",
+            "name": "Изготовлено мотивированное решение в окончательной форме",
+            "posted_at": "22.11.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "282617064|208a1b9a-5930-4656-9eb7-1fc7bdb8027a",
+        "2-8584/2026",
+        "86RS0002-01-2026-008808-97"
+      ],
+      "before": "236929129f0d2a6308b6f097c39abd82579b004c08f3e2ace0c2f98534b3031f",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "",
+      "block": {
+        "case_number": "2-8584/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Громовая О.Н.",
+        "filing_date": "10.09.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) ОСТАВЛЕН БЕЗ РАССМОТРЕНИЯВ отн. ответчика введена процедура реструктуризации долгов гражданина (127-ФЗ от 26.10.2002, абз.3 п.2 ст.213.11)",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 16:49. 17.11.2026",
+        "event_date": "17.11.2026",
+        "hearing_date": "",
+        "hearing_time": "",
+        "link": "282617064|208a1b9a-5930-4656-9eb7-1fc7bdb8027a",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0002-01-2026-008808-97",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-6076/2026",
+        "accepted_pending_emit": false,
+        "accepted_emitted": true,
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "writ_expected": false,
+        "decision_date": "",
+        "resolved_emitted": true,
+        "events": [
+          {
+            "date": "10.09.2026",
+            "time": "12:46",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 12:46. 10.09.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "10.09.2026"
+          },
+          {
+            "date": "10.09.2026",
+            "time": "16:40",
+            "text": "Передача материалов судье. 16:40. 10.09.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "10.09.2026"
+          },
+          {
+            "date": "11.09.2026",
+            "time": "16:24",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 16:24. Иск (заявление, жалоба) принят к производству. 11.09.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "11.09.2026"
+          },
+          {
+            "date": "11.09.2026",
+            "time": "16:25",
+            "text": "Переход к рассмотрению дела в порядке упрощенного производства. 16:25. Срок для предоставления доказательств и возражений до 05.10.2026\r\nСрок для предоставления дополнительных возражений до 27.10.2026. 11.09.2026",
+            "name": "Переход к рассмотрению дела в порядке упрощенного производства",
+            "note": "Срок для предоставления доказательств и возражений до 05.10.2026\r\nСрок для предоставления дополнительных возражений до 27.10.2026",
+            "posted_at": "11.09.2026"
+          },
+          {
+            "date": "09.11.2026",
+            "time": "15:57",
+            "text": "Принятие судебного постановления в порядке упрощенного производства. 15:57. Иск (заявление, жалоба) оставлены без рассмотрения. В отн. ответчика введена процедура реструктуризации долгов гражданина (127-ФЗ от 26.10.2002, абз.3 п.2 ст.213.11). 10.11.2026",
+            "name": "Принятие судебного постановления в порядке упрощенного производства",
+            "result_event": "Иск (заявление, жалоба) оставлены без рассмотрения",
+            "ground": "В отн. ответчика введена процедура реструктуризации долгов гражданина (127-ФЗ от 26.10.2002, абз.3 п.2 ст.213.11)",
+            "posted_at": "10.11.2026"
+          },
+          {
+            "date": "17.11.2026",
+            "time": "16:49",
+            "text": "Дело сдано в отдел судебного делопроизводства. 16:49. 17.11.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "17.11.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovgor--hmao.sudrf.ru",
+        "1",
+        "282927846|d0c1a730-b8ac-42ae-b4c8-b43ac0d7edd8",
+        "9-935/2026",
+        "86RS0002-01-2026-008931-19"
+      ],
+      "before": "1f93772105c23760ab8ed807b5d9957d036066977ec29f70e08eceba443ae15e",
+      "previous_checked_at": "2026-11-30",
+      "previous_decision_date": "",
+      "block": {
+        "case_number": "9-935/2026",
+        "court": "Нижневартовский городской суд",
+        "court_domain": "vartovgor--hmao.sudrf.ru",
+        "judge": "Безносов А.В.",
+        "filing_date": "15.09.2026",
+        "status": "Решено",
+        "result": "Заявление ВОЗВРАЩЕНО заявителюДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ",
+        "last_event": "Дело передано в экспедицию. 20:00. 21.09.2026",
+        "event_date": "17.09.2026",
+        "hearing_date": "",
+        "hearing_time": "",
+        "link": "282927846|d0c1a730-b8ac-42ae-b4c8-b43ac0d7edd8",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0002-01-2026-008931-19",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-6142/2026",
+        "accepted_pending_emit": false,
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "",
+        "writ_expected": false,
+        "termination_date": "17.09.2026",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "events": [
+          {
+            "date": "15.09.2026",
+            "time": "15:24",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 15:24. 15.09.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "15.09.2026"
+          },
+          {
+            "date": "15.09.2026",
+            "time": "17:16",
+            "text": "Передача материалов судье. 17:16. 15.09.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "15.09.2026"
+          },
+          {
+            "date": "17.09.2026",
+            "time": "12:15",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 12:15. Возвращение иска (заявления, жалобы) заявления. ДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ. 17.09.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Возвращение иска (заявления, жалобы) заявления",
+            "ground": "ДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ",
+            "posted_at": "17.09.2026"
+          },
+          {
+            "date": "17.09.2026",
+            "time": "20:00",
+            "text": "Дело передано в экспедицию. 20:00. 21.09.2026",
+            "name": "Дело передано в экспедицию",
+            "posted_at": "21.09.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovray--hmao.sudrf.ru",
+        "2",
+        "286610271|6b44f829-430f-41e8-8a2d-643160fc0e14",
+        "2-2-418/2026",
+        "86RS0003-02-2026-000579-43"
+      ],
+      "before": "827613125cc88299718cd384fe9d45a7cd14b82fbcfa95bee3de0db04ae2a963",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "26.11.2026",
+      "block": {
+        "case_number": "2-2-418/2026",
+        "court": "Нижневартовский районный суд (г. Покачи)",
+        "court_domain": "vartovray--hmao.sudrf.ru",
+        "judge": "Сак И.В.",
+        "filing_date": "15.10.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 09:10. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 09.11.2026",
+        "event_date": "26.11.2026",
+        "hearing_date": "26.11.2026",
+        "hearing_time": "09:10",
+        "link": "286610271|6b44f829-430f-41e8-8a2d-643160fc0e14",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0003-02-2026-000579-43",
+        "delo_id": 1540005,
+        "srv_num": 2,
+        "last_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "material_number": "М-2-472/2026",
+        "accepted_pending_emit": false,
+        "decision_date": "26.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
+        "events": [
+          {
+            "date": "15.10.2026",
+            "time": "12:53",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 12:53. 15.10.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "15.10.2026"
+          },
+          {
+            "date": "15.10.2026",
+            "time": "15:42",
+            "text": "Передача материалов судье. 15:42. 15.10.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "15.10.2026"
+          },
+          {
+            "date": "19.10.2026",
+            "time": "09:09",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 09:09. Иск (заявление, жалоба) принят к производству. 19.10.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "19.10.2026"
+          },
+          {
+            "date": "19.10.2026",
+            "time": "09:10",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 09:10. 19.10.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "19.10.2026"
+          },
+          {
+            "date": "29.10.2026",
+            "time": "10:30",
+            "text": "Подготовка дела (собеседование). 10:30. Вынесено определение о назначении дела к судебному разбирательству. 19.10.2026",
+            "name": "Подготовка дела (собеседование)",
+            "result_event": "Вынесено определение о назначении дела к судебному разбирательству",
+            "posted_at": "19.10.2026"
+          },
+          {
+            "date": "29.10.2026",
+            "time": "10:35",
+            "text": "Вынесено определение о назначении дела к судебному разбирательству. 10:35. 29.10.2026",
+            "name": "Вынесено определение о назначении дела к судебному разбирательству",
+            "posted_at": "29.10.2026"
+          },
+          {
+            "date": "09.11.2026",
+            "time": "14:10",
+            "text": "Судебное заседание. 14:10. Заседание отложено. неявка ОТВЕТЧИКА. 29.10.2026",
+            "name": "Судебное заседание",
+            "result_event": "Заседание отложено",
+            "ground": "неявка ОТВЕТЧИКА",
+            "posted_at": "29.10.2026"
+          },
+          {
+            "date": "26.11.2026",
+            "time": "09:10",
+            "text": "Судебное заседание. 09:10. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 09.11.2026",
+            "name": "Судебное заседание",
+            "result_event": "Вынесено решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "09.11.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "vartovray--hmao.sudrf.ru",
+        "2",
+        "289251763|41c28f83-bd97-4ed5-957f-87fe7b8b1cbe",
+        "9-2-136/2026",
+        "86RS0003-02-2026-000661-88"
+      ],
+      "before": "a9e076ab586086237b41e8933e9bdc41cc80efbed33b1c6a8415fabf3bdb6c4b",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "",
+      "block": {
+        "case_number": "9-2-136/2026",
+        "court": "Нижневартовский районный суд (г. Покачи)",
+        "court_domain": "vartovray--hmao.sudrf.ru",
+        "judge": "Устинова Н.М.",
+        "filing_date": "13.11.2026",
+        "status": "Решено",
+        "result": "Заявление ВОЗВРАЩЕНО заявителюДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ",
+        "last_event": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 14:08. Возвращение иска (заявления, жалобы) заявления. ДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ. 18.11.2026",
+        "event_date": "18.11.2026",
+        "hearing_date": "",
+        "hearing_time": "",
+        "link": "289251763|41c28f83-bd97-4ed5-957f-87fe7b8b1cbe",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0003-02-2026-000661-88",
+        "delo_id": 1540005,
+        "srv_num": 2,
+        "last_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "material_number": "М-2-541/2026",
+        "accepted_pending_emit": false,
+        "writ_watch_status": "closed",
+        "writ_watch_reason": "writ_not_required",
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "",
+        "termination_date": "18.11.2026",
+        "writ_expected": false,
+        "events": [
+          {
+            "date": "13.11.2026",
+            "time": "09:23",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 09:23. 13.11.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "13.11.2026"
+          },
+          {
+            "date": "13.11.2026",
+            "time": "14:15",
+            "text": "Передача материалов судье. 14:15. 13.11.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "13.11.2026"
+          },
+          {
+            "date": "18.11.2026",
+            "time": "14:08",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 14:08. Возвращение иска (заявления, жалобы) заявления. ДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ. 18.11.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Возвращение иска (заявления, жалобы) заявления",
+            "ground": "ДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ",
+            "posted_at": "18.11.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
+    },
+    {
+      "region": "hmao",
+      "stage": "first_instance",
+      "identity": [
+        "ugorsk--hmao.sudrf.ru",
+        "1",
+        "285185569|4a2f0803-dcdb-4684-a618-491a6ad5434a",
+        "2-720/2026",
+        "86RS0021-01-2026-001018-53"
+      ],
+      "before": "5d80cef20f2252cba00ffd1eebb3726d80357388ae070deb7cb2217777b9616a",
+      "previous_checked_at": "2026-12-04",
+      "previous_decision_date": "20.11.2026",
+      "block": {
+        "case_number": "2-720/2026",
+        "court": "Югорский районный суд",
+        "court_domain": "ugorsk--hmao.sudrf.ru",
+        "judge": "Байкина В.А.",
+        "filing_date": "25.09.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Судебное заседание. 08:30. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 27.10.2026",
+        "event_date": "20.11.2026",
+        "hearing_date": "20.11.2026",
+        "hearing_time": "08:30",
+        "link": "285185569|4a2f0803-dcdb-4684-a618-491a6ad5434a",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0021-01-2026-001018-53",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-07",
+        "material_number": "М-591/2026",
+        "accepted_pending_emit": false,
+        "writ_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-07",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-07",
+        "decision_date": "20.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-12",
+        "writ_awaited_since": "2027-01-12",
+        "default_judgment": true,
+        "events": [
+          {
+            "date": "25.09.2026",
+            "time": "13:55",
+            "text": "Регистрация иска (заявления, жалобы) в суде. 13:55. 25.09.2026",
+            "name": "Регистрация иска (заявления, жалобы) в суде",
+            "posted_at": "25.09.2026"
+          },
+          {
+            "date": "28.09.2026",
+            "time": "09:07",
+            "text": "Передача материалов судье. 09:07. 28.09.2026",
+            "name": "Передача материалов судье",
+            "posted_at": "28.09.2026"
+          },
+          {
+            "date": "02.10.2026",
+            "time": "17:59",
+            "text": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению. 17:59. Иск (заявление, жалоба) принят к производству. 05.10.2026",
+            "name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
+            "result_event": "Иск (заявление, жалоба) принят к производству",
+            "posted_at": "05.10.2026"
+          },
+          {
+            "date": "02.10.2026",
+            "time": "18:00",
+            "text": "Вынесено определение о подготовке дела к судебному разбирательству. 18:00. 05.10.2026",
+            "name": "Вынесено определение о подготовке дела к судебному разбирательству",
+            "posted_at": "05.10.2026"
+          },
+          {
+            "date": "20.10.2026",
+            "time": "09:30",
+            "text": "Подготовка дела (собеседование). 09:30. Вынесено определение о назначении дела к судебному разбирательству. 06.10.2026",
+            "name": "Подготовка дела (собеседование)",
+            "result_event": "Вынесено определение о назначении дела к судебному разбирательству",
+            "posted_at": "06.10.2026"
+          },
+          {
+            "date": "20.10.2026",
+            "time": "09:40",
+            "text": "Вынесено определение о назначении дела к судебному разбирательству. 09:40. 27.10.2026",
+            "name": "Вынесено определение о назначении дела к судебному разбирательству",
+            "posted_at": "27.10.2026"
+          },
+          {
+            "date": "20.11.2026",
+            "time": "08:30",
+            "text": "Судебное заседание. 08:30. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 27.10.2026",
+            "name": "Судебное заседание",
+            "result_event": "Вынесено заочное решение по делу",
+            "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+            "posted_at": "27.10.2026"
+          }
+        ]
+      },
+      "side_updates": {},
+      "changes": []
     }
   ],
   "pending_retry_context": {
-    "saved_at": "2026-12-07T12:25:48",
+    "saved_at": "2026-12-07T16:12:37",
     "new_cases": [],
     "changes": [],
     "cases": [
@@ -223319,6 +224335,6 @@
     "total_active_bank": 300,
     "cass_changes": [],
     "cass_discovered": [],
-    "issue_key": "retry:2026-12-07T12:25:48"
+    "issue_key": "retry:2026-12-07T16:12:37"
   }
 }
