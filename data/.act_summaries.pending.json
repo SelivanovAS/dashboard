@@ -5732,8 +5732,40 @@
     },
     "source_hash": "cd019956007bacbd9417bf696eaf3efe02a306f067a0a556764b6e1a212b5bb7",
     "created_at": "2026-12-07T03:05:11+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "ready",
+    "executor": "local",
+    "retry_after": "2026-12-08T03:45:21+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "cd019956007bacbd9417bf696eaf3efe02a306f067a0a556764b6e1a212b5bb7",
+      "raw_chars": 29013,
+      "prepared_chars": 29013,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16570598&case_uid=b003781c-2df3-4dad-bb51-a8fd012b5890&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-07T03:03:22+00:00",
+      "case_number": "8Г-17285/2026",
+      "stage": "cassation",
+      "judicial_uid": "86RS0004-01-2025-002362-10",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 57922,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "refusal_rechecked": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "fallback": false,
+    "cached": false,
+    "updated_at": "2026-12-07T03:45:21+00:00",
+    "summary": "Судебная коллегия отменила апелляционное определение и направила дело на новое рассмотрение, так как суды первой и апелляционной инстанций не назначили судебную экспертизу «сделкоспособности» заемщика по ст. 177 ГК РФ, а сослались на заключение экспертизы в уголовном деле, предметом которой была способность потерпевшей понимать действия в отношении себя, а не свою волю при заключении сделки. Без устранения этого процессуального нарушения и оценки психического состояния Клепацкой в момент подписания договоров выводы о действительности сделок и основаниях для взыскания являются преждевременными."
   }
 }
