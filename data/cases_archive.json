@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T07:47:42+05:00",
+  "updated_at": "2026-12-08T08:19:23+05:00",
   "cases": [
     {
       "id": "9-1012/2026",
@@ -25673,9 +25673,9 @@
           }
         ],
         "link": "13918479|3238afb0-926e-4993-8251-8dcdff2985df",
-        "last_checked_at": "2026-12-01",
+        "last_checked_at": "2026-12-08",
         "discovered_via_cassation": false,
-        "act_absent_checked_at": "2026-12-01"
+        "act_absent_checked_at": "2026-12-08"
       },
       "cassation_pending_since": "2026-08-10",
       "complaint_tracking": {
