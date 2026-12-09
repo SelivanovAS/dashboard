@@ -1,7 +1,6 @@
 {
   "version": 1,
   "track": "plaintiff_light",
-  "updated_at": "2026-12-08T16:07:52+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -10672,15 +10671,15 @@
         "judicial_uid": "86RS0002-01-2026-008667-35",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-02",
+        "last_checked_at": "2026-12-09",
         "material_number": "М-5980/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
         "writ_expected": false,
-        "writ_checked_at": "2026-12-02",
-        "act_absent_checked_at": "2026-12-02",
+        "writ_checked_at": "2026-12-09",
+        "act_absent_checked_at": "2026-12-09",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-02",
+        "fi_act_checked_at": "2026-12-09",
         "decision_date": "",
         "resolved_emitted": true
       },
@@ -14048,6 +14047,67 @@
         "announced": true
       },
       "archived_at": "2026-12-08"
+    },
+    {
+      "id": "2-958/2026",
+      "current_stage": "first_instance",
+      "plaintiff": "ПАО Сбербанк в лице филиала - Югорское отделение № 5940",
+      "defendant": "Выдай Вадим Владимирович",
+      "category": "Споры, связанные с имущественными правами → Иски о взыскании сумм по договору займа, кредитному договору",
+      "bank_role": "Истец",
+      "notes": "",
+      "first_instance": {
+        "case_number": "2-958/2026",
+        "court": "Мегионский городской суд",
+        "court_domain": "megion--hmao.sudrf.ru",
+        "judge": "Полякова Ирина Федоровна",
+        "filing_date": "17.06.2026",
+        "status": "Решено",
+        "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
+        "last_event": "Дело оформлено. 12:37. 24.11.2026",
+        "event_date": "24.11.2026",
+        "hearing_date": "19.10.2026",
+        "hearing_time": "10:00",
+        "link": "276948953|b08634f4-0c80-419a-99dc-0724203b1c51",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-08",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "86RS0010-01-2026-001032-12",
+        "writ_checked_at": "2026-12-08",
+        "act_absent_checked_at": "2026-12-08",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-08",
+        "decision_date": "19.10.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "complete",
+        "writ_watch_reason": "issued_observation_finished",
+        "legal_force_est": "2026-11-20",
+        "writ_awaited_since": "2026-11-20",
+        "motivirovka_date": "19.10.2026",
+        "legal_force_emitted": "2026-11-20",
+        "writs": [
+          {
+            "issue_date": "24.11.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0010#2-958/2026#1",
+            "recipient": "Районное отделение судебных приставов Центрального административного округа г. Тюмени",
+            "status": "Выдан"
+          }
+        ]
+      },
+      "appeal": null,
+      "track": "plaintiff_light",
+      "initial_bank_role": "Истец",
+      "import": {
+        "operator": "manual",
+        "at": "2026-07-30T23:34:12",
+        "source": "search_sweep",
+        "announced": true
+      },
+      "archived_at": "2026-12-09"
     }
-  ]
+  ],
+  "updated_at": "2026-12-09T07:34:43+05:00"
 }
