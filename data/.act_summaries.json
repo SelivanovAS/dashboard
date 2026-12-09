@@ -3566,5 +3566,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-07T03:45:33+00:00"
+  },
+  "0138d180d9d33fd7": {
+    "summary": "Кассационный суд подтвердил законность взыскания государственной пошлины с ответчиков в полном объёме, так как задолженность погашена добровольно только после возбуждения дела и уточнения исковых требований. Доводы о переплате по кредиту отклонены: расчёт банка признан верным, а контррасчёт не представлен, а требование о возврате средств требовало оформления встречного иска.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 33528,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "deac88a5c3ee0c3f5311478d689908bd0eddde73f7dc9039b3a1253c456c1c97",
+      "raw_chars": 15914,
+      "prepared_chars": 15914,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16570121&case_uid=abb5624f-9e98-43ad-b270-6bb9725ee78c&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-09T02:27:19+00:00",
+      "case_number": "8Г-17280/2026",
+      "stage": "cassation",
+      "judicial_uid": "86RS0004-01-2025-010983-46",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:45:29+00:00"
+  },
+  "f810a59bf0c693ec": {
+    "summary": "Кассационный суд отменил апелляционное определение, признав действия банка злоупотреблением правом: заемщик перевел всю запрошенную сумму с пометкой «погашение кредита», но банк не зачислил средства в счет досрочного погашения из-за нехватки средств, не уведомил клиента и более трёх лет продолжал начисление процентов. Суд первой инстанции верно применил разъяснения Пленума ВС РФ о невозможности отказа в зачислении частичных платежей и обоснованно признал договор исполненным на внесенную сумму, что апелляция необоснованно отвергла.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 46720,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "76628be9c435c0e88fd5520229b17fe377036296b97b5a1219967ea0549f8490",
+      "raw_chars": 23026,
+      "prepared_chars": 23026,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16581119&case_uid=e8e42760-c5d5-4bff-8b77-fb4bf8f8b11b&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-09T02:27:46+00:00",
+      "case_number": "8Г-17348/2026",
+      "stage": "cassation",
+      "judicial_uid": "86RS0007-01-2026-000033-64",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:45:41+00:00"
   }
 }
