@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-10T12:08:45+05:00",
+ "updated_at": "2026-12-10T16:06:31+05:00",
  "sources": {
   "fi:surggor--hmao.sudrf.ru": {
    "counts": [
@@ -556,24 +556,24 @@
   }
  },
  "last_run": {
-  "at": "2026-12-10T12:08:45",
+  "at": "2026-12-10T16:06:31",
   "alerts": [],
-  "requests_ok": 11,
+  "requests_ok": 7,
   "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 3,
-  "cards_planned": 16,
+  "cards_read": 0,
+  "cards_planned": 13,
   "cards_read_today": 401,
   "cards_planned_today": 409,
-  "daily_attempts": 5,
+  "daily_attempts": 6,
   "instances": {
    "first_instance": {
-    "read": 3,
-    "planned": 13,
+    "read": 0,
+    "planned": 10,
     "read_today": 342,
     "planned_today": 349
    },
@@ -591,27 +591,27 @@
    }
   },
   "latency": {
-   "n": 11,
-   "p50": 13.3,
-   "p90": 19.4,
-   "max": 27.9
+   "n": 7,
+   "p50": 3.6,
+   "p90": 14.4,
+   "max": 14.4
   },
   "failure_latency": {
    "identity_mismatch": {
     "n": 1,
-    "p50": 12.7,
-    "p90": 12.7,
-    "max": 12.7
+    "p50": 2.9,
+    "p90": 2.9,
+    "max": 2.9
    },
    "invalid_card_request": {
-    "n": 7,
-    "p50": 13.3,
-    "p90": 19.2,
-    "max": 19.2
+    "n": 6,
+    "p50": 3.6,
+    "p90": 14.4,
+    "max": 14.4
    }
   },
   "fail_kinds": {
-   "invalid_card_request": 7,
+   "invalid_card_request": 6,
    "identity_mismatch": 1
   },
   "breaker": {
@@ -647,7 +647,7 @@
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
    "fallback_used": false,
    "model_requests": [],
-   "at": "2026-12-10T12:05:12+05:00",
+   "at": "2026-12-10T16:05:09+05:00",
    "status": "skipped_retry_only",
    "max_attempts": 3,
    "attempts": [],
@@ -1217,9 +1217,9 @@
   "date": "2026-12-10",
   "region": "hmao",
   "waiting": 284,
-  "due": 4,
-  "planned": 4,
-  "read": 3,
+  "due": 1,
+  "planned": 1,
+  "read": 0,
   "unread": 1,
   "published": 0,
   "backfilled": 0,
@@ -2822,7 +2822,7 @@
     "key": "vartovray--hmao.sudrf.ru|1540005|1|9-182/2026|2026-11-18",
     "number": "9-182/2026",
     "next_check_at": "2026-12-04",
-    "reason": "invalid_card_request"
+    "reason": "daily_retry_limit"
    },
    {
     "key": "langepas--hmao.sudrf.ru|1540005|1|2-635/2026|2026-11-18",
@@ -2899,8 +2899,8 @@
    {
     "key": "vartovgor--hmao.sudrf.ru|1540005|1|2-7536/2026|2026-11-20",
     "number": "2-7536/2026",
-    "next_check_at": "2026-12-10",
-    "reason": "checked"
+    "next_check_at": "2026-12-11",
+    "reason": "scheduled"
    },
    {
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-11313/2026|2026-11-23",
@@ -3079,8 +3079,8 @@
    {
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-10105/2026|2026-11-30",
     "number": "2-10105/2026",
-    "next_check_at": "2026-12-10",
-    "reason": "checked"
+    "next_check_at": "2026-12-11",
+    "reason": "scheduled"
    },
    {
     "key": "vartovgor--hmao.sudrf.ru|1540005|1|2-7486/2026|2026-11-11",
@@ -3205,8 +3205,8 @@
    {
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-9326/2026|2026-12-03",
     "number": "2-9326/2026",
-    "next_check_at": "2026-12-10",
-    "reason": "checked"
+    "next_check_at": "2026-12-11",
+    "reason": "scheduled"
    },
    {
     "key": "surggor--hmao.sudrf.ru|1540005|1|2-9276/2026|2026-12-02",
@@ -5268,7 +5268,7 @@
    {
     "key": "vartovgor--hmao.sudrf.ru|1|2-7536/2026|20.11.2026",
     "number": "2-7536/2026",
-    "next_check_at": "2026-12-16",
+    "next_check_at": "2026-12-17",
     "reason": "scheduled"
    },
    {
@@ -5430,7 +5430,7 @@
    {
     "key": "surggor--hmao.sudrf.ru|1|2-10105/2026|30.11.2026",
     "number": "2-10105/2026",
-    "next_check_at": "2026-12-16",
+    "next_check_at": "2026-12-17",
     "reason": "scheduled"
    },
    {
@@ -7369,8 +7369,8 @@
  "card_refresh": {
   "date": "2026-12-10",
   "region": "hmao",
-  "planned": 7,
-  "read": 3,
+  "planned": 4,
+  "read": 0,
   "items": [
    {
     "key": "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=274502867&case_uid=39b9999f-ef05-43fe-8404-08706e7517f3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -7397,36 +7397,12 @@
     "reason": "daily_retry_limit"
    },
    {
-    "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=281303190&case_uid=347eaeea-1d02-4feb-8396-ab3b53d94759&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "checked"
-   },
-   {
-    "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=281765839&case_uid=84411991-a14c-454f-bd7d-886d1b122d3b&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "checked"
-   },
-   {
-    "key": "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=279167221&case_uid=2d204565-4233-4dee-98e4-c5fc5c35762b&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "checked"
-   },
-   {
     "key": "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=289380234&case_uid=e995f568-0994-4e2e-86a9-273b0c7338cd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
     "reasons": [
      "text_waiting"
     ],
-    "reason": "invalid_card_request"
+    "reason": "daily_retry_limit"
    }
   ],
   "instances": {
@@ -7439,8 +7415,8 @@
     "read": 0
    },
    "first_instance": {
-    "planned": 6,
-    "read": 3
+    "planned": 3,
+    "read": 0
    }
   },
   "unread": 4
@@ -8027,7 +8003,7 @@
    },
    "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=289380234&case_uid=e995f568-0994-4e2e-86a9-273b0c7338cd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "invalid_card_request"
+    "reason": "daily_retry_limit"
    }
   }
  }

@@ -4,8 +4,8 @@
   "smart_skip": true,
   "totals": {
     "total": 649,
-    "parsed": 3,
-    "skip": 644,
+    "parsed": 0,
+    "skip": 647,
     "failed": 2,
     "no_card": 0,
     "not_in_queue": 0,
@@ -5701,9 +5701,9 @@
       "last_checked_at": "2026-12-07"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -6277,9 +6277,9 @@
       "last_checked_at": "2026-11-24"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -8977,9 +8977,9 @@
       "last_checked_at": "2026-12-10"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -11695,5 +11695,5 @@
       "last_checked_at": "2026-12-10"
     }
   ],
-  "updated_at": "2026-12-10T12:08:46+05:00"
+  "updated_at": "2026-12-10T16:06:32+05:00"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T12:08:47+05:00",
+  "updated_at": "2026-12-10T16:06:33+05:00",
   "cases": [
     {
       "id": "33-8296/2026",
@@ -208759,9 +208759,11 @@
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
         "writ_watch_reason": "awaiting_writ",
-        "legal_force_est": "2027-01-12",
-        "writ_awaited_since": "2027-01-12",
+        "legal_force_est": "2027-01-19",
+        "writ_awaited_since": "2027-01-19",
         "default_judgment": true,
+        "motivirovka_emitted": true,
+        "motivirovka_date": "04.12.2026",
         "events": [
           {
             "date": "23.07.2026",
@@ -208835,8 +208837,7 @@
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "10.12.2026"
           }
-        ],
-        "motivirovka_emitted": true
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -221804,7 +221805,7 @@
     }
   ],
   "pending_retry_context": {
-    "saved_at": "2026-12-10T12:08:46",
+    "saved_at": "2026-12-10T16:06:33",
     "new_cases": [],
     "changes": [],
     "cases": [
@@ -223093,6 +223094,6 @@
     "total_active_bank": 300,
     "cass_changes": [],
     "cass_discovered": [],
-    "issue_key": "retry:2026-12-10T12:08:46"
+    "issue_key": "retry:2026-12-10T16:06:33"
   }
 }
