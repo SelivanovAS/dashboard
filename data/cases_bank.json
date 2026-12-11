@@ -26147,16 +26147,16 @@
         "link": "275894683|1dc48f8f-0101-4f82-8ae8-3157ee1bd813",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-10",
+        "last_checked_at": "2026-12-11",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005744-74",
         "material_number": "М-3955/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-10",
-        "act_absent_checked_at": "2026-12-10",
+        "writ_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-11",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-10",
+        "fi_act_checked_at": "2026-12-11",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -33716,5 +33716,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T08:44:57+05:00"
+  "updated_at": "2026-12-11T12:06:26+05:00"
 }
