@@ -3662,5 +3662,165 @@
       "status": "ready"
     },
     "generated_at": "2026-12-11T03:45:38+00:00"
+  },
+  "e86971d91229e487": {
+    "summary": "Суд апелляционной инстанции подтвердил отказ в иске, установив, что Денисенко И.А. не приняла наследство, так как выплаченные ей пенсионные накопления не входят в состав наследственного имущества и переходят к правопреемникам по пенсионному законодательству. Денежные остатки на счетах заемщика на дату обращения не могут быть признаны выморочным имуществом, поскольку образовались за счет постфактум поступивших средств и капитализации, а наличие автомобиля в собственности наследодателя и его переход в собственность РФ не доказаны.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 38596,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "3216cf136cddfb440efbfa5bb93ff3c521bca2b169f95434795e65a6fe9364f4",
+      "raw_chars": 18492,
+      "prepared_chars": 18492,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27063190&case_uid=a8cef75f-eb0b-4e39-9022-b3d26b16e269&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-14T01:24:53+00:00",
+      "case_number": "33-6834/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T04:09:57+00:00"
+  },
+  "5fe4480499ac04f2": {
+    "summary": "Судебная коллегия подтвердила законность обращения взыскания на земельный участок без отдельного требования о взыскании на расположенный на нем гараж, поскольку реализация имущества приставом должна осуществляться с соблюдением принципа единства судьбы участка и объекта недвижимости. Отсутствие у должника доказательств погашения значительной задолженности или наличия средств для её исполнения делает обращение взыскания на единственное имущество обоснованным и соразмерным.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 30207,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "3fb31c014192a47451120b1339397778cb0ca83268da6826b69241a17f6a0c28",
+      "raw_chars": 13745,
+      "prepared_chars": 13745,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26941806&case_uid=415a47c2-a61e-49ce-a739-2dca224a9c53&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-14T01:26:20+00:00",
+      "case_number": "33-6282/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T04:10:04+00:00"
+  },
+  "d5d1183ba20995dd": {
+    "summary": "Суд отказал в иске, так как истец не доказал наличие остатка основного долга после ДД.ММ.ГГГГ, на который начислялись проценты, а трехлетний срок исковой давности по требованиям за период с ДД.ММ.ГГГГ по ДД.ММ.ГГГГ истек до обращения в суд ДД.ММ.ГГГГ.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 37869,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "c038ad7466292ca5c944dac578e2261ec8e7285c031661e891e5703206c3c556",
+      "raw_chars": 18066,
+      "prepared_chars": 18066,
+      "source_url": "https://hmray--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=281988958&case_uid=533c9619-b56b-4a8e-9bf0-82ee709842f2&delo_id=1540005&new=0",
+      "court_domain": "hmray--hmao.sudrf.ru",
+      "received_at": "2026-12-14T02:46:59+00:00",
+      "case_number": "2-3371/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0001-01-2026-004799-52",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T04:10:46+00:00"
+  },
+  "a1f1844a33d7387d": {
+    "summary": "Суд установил, что кредитный договор и договор поручительства надлежащим образом заключены с использованием простой электронной подписи через систему СББОЛ, а принадлежность абонентского номера поручителю не оспорена. Банк исполнил обязательства по выдаче кредита, заемщик допустил просрочку платежей, представленный расчет задолженности арифметически верен и не оспорен ответчиками.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 49374,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "9330cfd7d9c768bc34aa4e9fb3b9a034a05bb4bcda8c061ddb66de14d9d85a5a",
+      "raw_chars": 24227,
+      "prepared_chars": 24227,
+      "source_url": "https://kogalym--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=235403638&case_uid=78464a20-adae-4375-9232-f550759d6ff6&delo_id=1540005&new=0",
+      "court_domain": "kogalym--hmao.sudrf.ru",
+      "received_at": "2026-12-14T01:56:28+00:00",
+      "case_number": "2-123/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0008-01-2025-000245-38",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T04:10:55+00:00"
+  },
+  "979177157f27d473": {
+    "summary": "Суд взыскал солидарно с заемщика и поручителя задолженность по двум кредитным договорам, так как ответчики не оспорили расчет банка и не предоставили доказательств погашения. Неустойку снизить отказал, признав её соразмерной нарушению, а на один из автомобилей взыскание не обратил, поскольку договором залога он не был передан залогодержателю.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 69654,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "f8e9fc3b09220f30665361f4cced81c105b178b3cb72bfa1182326763bcefb70",
+      "raw_chars": 35795,
+      "prepared_chars": 35795,
+      "source_url": "https://vartovgor--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=274358280&case_uid=21b0e810-f7a1-493a-9c06-27de297abcb1&delo_id=1540005&new=0",
+      "court_domain": "vartovgor--hmao.sudrf.ru",
+      "received_at": "2026-12-14T02:23:12+00:00",
+      "case_number": "2-6481/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0002-01-2026-005619-61",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T04:11:00+00:00"
   }
 }
