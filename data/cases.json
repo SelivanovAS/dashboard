@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:38:56+05:00",
+  "updated_at": "2026-12-14T09:07:46+05:00",
   "cases": [
     {
       "id": "М-11297/2026",
@@ -1339,11 +1339,11 @@
             "posted_at": "16.11.2026"
           }
         ],
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0007-01-2026-006448-25",
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-3087/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -102009,7 +102009,7 @@
         "link": "277584726|eed08362-a00a-4a5d-811c-ef7d327db4e4",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-13",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-463/2026",
@@ -102020,9 +102020,9 @@
         "writ_expected": false,
         "judicial_uid": "86RS0014-01-2026-000817-57",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-13",
-        "act_absent_checked_at": "2026-11-13",
-        "writ_checked_at": "2026-11-13",
+        "fi_act_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
         "termination_date": "06.08.2026",
         "events": [
           {
@@ -102066,10 +102066,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2027-01-13",
       "attempt_count": 1,
-      "attempt_day": "2026-11-13",
-      "last_attempt_at": "2026-11-13T06:37:30"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-6811/2026|2026-08-06": {
       "status": "complete",
@@ -111744,16 +111744,16 @@
         "judicial_uid": "86RS0007-01-2026-005179-49",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-07",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-2516/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "16.10.2026",
-        "act_absent_checked_at": "2026-12-07",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-07",
+        "fi_act_checked_at": "2026-12-14",
         "termination_date": "16.10.2026",
         "writ_expected": false,
         "events": [
@@ -111835,10 +111835,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-07",
+      "next_check_at": "2026-12-21",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-07T12:06:48"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "rdj--hmao.sudrf.ru|1540005|1|2-677/2026|2026-10-16": {
       "status": "waiting",
@@ -112228,16 +112228,16 @@
         "link": "279308971|610cbe45-9e65-41cd-824d-0165371899ac",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-07",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-4999/2026",
         "accepted_pending_emit": false,
         "judicial_uid": "86RS0002-01-2026-007238-54",
-        "writ_checked_at": "2026-12-07",
-        "act_absent_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-07",
+        "fi_act_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "09.10.2026",
@@ -112339,10 +112339,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-21",
       "attempt_count": 1,
-      "attempt_day": "2026-12-07",
-      "last_attempt_at": "2026-12-07T12:06:48"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-6538/2026|2026-10-15": {
       "status": "waiting",
@@ -125962,12 +125962,17 @@
         "srv_num": 1,
         "material_number": "М-7220/2026",
         "accepted_pending_emit": false,
-        "last_checked_at": "2026-11-11",
+        "last_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "",
         "writ_expected": false,
         "judicial_uid": "86RS0004-01-2026-015795-79",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-14",
+        "termination_date": "12.08.2026",
         "events": [
           {
             "date": "10.08.2026",
@@ -125999,12 +126004,7 @@
             "name": "Дело передано в экспедицию",
             "posted_at": "27.08.2026"
           }
-        ],
-        "writ_checked_at": "2026-11-11",
-        "act_absent_checked_at": "2026-11-11",
-        "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-11",
-        "termination_date": "12.08.2026"
+        ]
       },
       "parent": {
         "id": "9-1424/2026",
@@ -126041,10 +126041,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Отказ в принятии иска (заявления, жалобы)"
       },
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2027-01-12",
       "attempt_count": 1,
-      "attempt_day": "2026-11-11",
-      "last_attempt_at": "2026-11-11T16:05:18"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surgray--hmao.sudrf.ru|1540005|1|9-350/2026|2026-08-03": {
       "status": "waiting",
@@ -126065,7 +126065,7 @@
         "link": "279298971|e521b7c7-b139-49a2-866f-ec1d7835aa3d",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0005-01-2026-002663-40",
@@ -126075,6 +126075,11 @@
         "resolved_emitted": true,
         "decision_date": "",
         "writ_expected": false,
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-14",
+        "termination_date": "03.08.2026",
         "events": [
           {
             "date": "27.07.2026",
@@ -126106,12 +126111,7 @@
             "name": "Дело передано в экспедицию",
             "posted_at": "28.08.2026"
           }
-        ],
-        "writ_checked_at": "2026-11-11",
-        "act_absent_checked_at": "2026-11-11",
-        "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-11",
-        "termination_date": "03.08.2026"
+        ]
       },
       "parent": {
         "id": "9-350/2026",
@@ -126148,10 +126148,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2027-01-14",
       "attempt_count": 1,
-      "attempt_day": "2026-11-11",
-      "last_attempt_at": "2026-11-11T16:05:18"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "oktb--hmao.sudrf.ru|1540005|1|9-171/2026|2026-07-09": {
       "status": "waiting",
@@ -126537,11 +126537,11 @@
         "judicial_uid": "86RS0007-01-2026-005706-20",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-07",
-        "writ_checked_at": "2026-12-07",
-        "act_absent_checked_at": "2026-12-07",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-07",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-2764/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -126612,10 +126612,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-21",
       "attempt_count": 1,
-      "attempt_day": "2026-12-07",
-      "last_attempt_at": "2026-12-07T12:06:48"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8594/2026|2026-10-06": {
       "status": "waiting",
@@ -128996,11 +128996,11 @@
             "posted_at": "16.11.2026"
           }
         ],
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0007-01-2026-006448-25",
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-3087/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -129018,10 +129018,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-5607/2026|2026-11-16": {
       "status": "waiting",
@@ -131396,14 +131396,14 @@
         "judicial_uid": "86RS0007-01-2026-006440-49",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-3079/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
         "accepted_emitted": true,
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "19.11.2026",
@@ -131467,10 +131467,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surgray--hmao.sudrf.ru|1540005|1|2-2565/2026|2026-11-17": {
       "status": "waiting",
@@ -131494,11 +131494,11 @@
         "judicial_uid": "86RS0004-01-2026-011761-56",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "17.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -131550,10 +131550,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "bel--hmao.sudrf.ru|1540005|1|2-518/2026|2026-11-18": {
       "status": "complete",
@@ -131714,13 +131714,13 @@
         "judicial_uid": "86RS0021-01-2026-001018-53",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-591/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "20.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -131794,10 +131794,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3562/2026|2026-11-20": {
       "status": "waiting",
@@ -132060,14 +132060,14 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0002-01-2026-007742-94",
         "material_number": "М-5334/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -132152,10 +132152,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-7536/2026|2026-11-20": {
       "status": "waiting",
@@ -132169,21 +132169,21 @@
         "filing_date": "23.07.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Изготовлено мотивированное решение в окончательной форме. 12:09. 10.12.2026",
-        "event_date": "04.12.2026",
+        "last_event": "Отправка копии заочного решения ответчику (истцу). 15:30. 11.12.2026",
+        "event_date": "11.12.2026",
         "hearing_date": "20.11.2026",
         "hearing_time": "11:15",
         "link": "279167221|2d204565-4233-4dee-98e4-c5fc5c35762b",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-007180-34",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "20.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -132265,6 +132265,13 @@
             "text": "Изготовлено мотивированное решение в окончательной форме. 12:09. 10.12.2026",
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "10.12.2026"
+          },
+          {
+            "date": "11.12.2026",
+            "time": "15:30",
+            "text": "Отправка копии заочного решения ответчику (истцу). 15:30. 11.12.2026",
+            "name": "Отправка копии заочного решения ответчику (истцу)",
+            "posted_at": "11.12.2026"
           }
         ]
       },
@@ -132278,10 +132285,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10891/2026|2026-11-18": {
       "status": "complete",
@@ -132441,11 +132448,11 @@
         "judicial_uid": "86RS0004-01-2026-020464-40",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9389/2026",
         "accepted_pending_emit": false,
         "decision_date": "23.11.2026",
@@ -132522,10 +132529,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-15",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "pth--hmao.sudrf.ru|1540005|1|2-795/2026|2026-11-17": {
       "status": "waiting",
@@ -133020,7 +133027,7 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-5093/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -133041,10 +133048,10 @@
             "status": "Выдан"
           }
         ],
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "24.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -133128,10 +133135,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surgray--hmao.sudrf.ru|1540005|1|9-472/2026|2026-11-19": {
       "status": "waiting",
@@ -133155,11 +133162,11 @@
         "judicial_uid": "86RS0005-01-2026-004265-84",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-2518/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -133237,10 +133244,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3938/2026|2026-11-24": {
       "status": "waiting",
@@ -133494,11 +133501,11 @@
         "judicial_uid": "86RS0004-01-2026-019776-67",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9125/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -133560,10 +133567,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10519/2026|2026-11-25": {
       "status": "waiting",
@@ -133587,11 +133594,11 @@
         "judicial_uid": "72RS0025-01-2025-004966-68",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "25.11.2026",
@@ -133657,10 +133664,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-15",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "pth--hmao.sudrf.ru|1540005|1|2-845/2026|2026-11-24": {
       "status": "complete",
@@ -134027,7 +134034,7 @@
         "filing_date": "02.09.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Судебное заседание. 08:56. Зал судебного заседания 402. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 26.11.2026",
+        "last_event": "Изготовлено мотивированное решение в окончательной форме. 17:35. 11.12.2026",
         "event_date": "19.11.2026",
         "hearing_date": "19.11.2026",
         "hearing_time": "08:56",
@@ -134037,13 +134044,13 @@
         "judicial_uid": "86RS0004-01-2026-017192-59",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7892/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "19.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -134106,8 +134113,16 @@
             "result_event": "Вынесено заочное решение по делу",
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "26.11.2026"
+          },
+          {
+            "date": "19.11.2026",
+            "time": "17:35",
+            "text": "Изготовлено мотивированное решение в окончательной форме. 17:35. 11.12.2026",
+            "name": "Изготовлено мотивированное решение в окончательной форме",
+            "posted_at": "11.12.2026"
           }
-        ]
+        ],
+        "motivirovka_emitted": true
       },
       "parent": {
         "id": "2-10325/2026",
@@ -134119,10 +134134,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-15",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-8988/2026|2026-11-23": {
       "status": "waiting",
@@ -134145,12 +134160,12 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0004-01-2026-004411-87",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "23.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -134210,10 +134225,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-15",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9246/2026|2026-11-25": {
       "status": "waiting",
@@ -134507,14 +134522,14 @@
         "link": "278695856|3d12861a-719c-44ed-8104-7e5885d9083a",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-07",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "23RS0011-01-2026-001632-25",
-        "writ_checked_at": "2026-12-07",
-        "act_absent_checked_at": "2026-12-07",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-07",
+        "fi_act_checked_at": "2026-12-14",
         "writ_expected": false,
         "decision_date": "29.10.2026",
         "resolved_emitted": true,
@@ -134578,10 +134593,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-21",
       "attempt_count": 1,
-      "attempt_day": "2026-12-07",
-      "last_attempt_at": "2026-12-07T12:06:48"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-6230/2026|2026-11-24": {
       "status": "complete",
@@ -135252,11 +135267,11 @@
         "judicial_uid": "86RS0004-01-2026-020380-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9329/2026",
         "accepted_pending_emit": false,
         "decision_date": "25.11.2026",
@@ -135333,10 +135348,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3629/2026|2026-11-24": {
       "status": "waiting",
@@ -135571,16 +135586,16 @@
         "link": "275894683|1dc48f8f-0101-4f82-8ae8-3157ee1bd813",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005744-74",
         "material_number": "М-3955/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -135673,10 +135688,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_count": 2,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T12:06:00"
+      "next_check_at": "2026-12-15",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-7673/2026|2026-11-27": {
       "status": "waiting",
@@ -135808,11 +135823,11 @@
         "judicial_uid": "86RS0004-01-2026-022480-06",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-10345/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -135890,10 +135905,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-15",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "megion--hmao.sudrf.ru|1540005|1|2-1234/2026|2026-11-26": {
       "status": "waiting",
@@ -136169,13 +136184,13 @@
         "judicial_uid": "86RS0004-01-2026-016742-51",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7680/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "30.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -136250,10 +136265,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-7486/2026|2026-11-11": {
       "status": "waiting",
@@ -137117,11 +137132,11 @@
         "judicial_uid": "86RS0004-01-2026-020541-03",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9417/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -137196,10 +137211,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10855/2026|2026-11-27": {
       "status": "waiting",
@@ -137223,13 +137238,13 @@
         "judicial_uid": "86RS0004-01-2026-019385-76",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8985/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -137305,10 +137320,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|9-2052/2026|2026-11-23": {
       "status": "waiting",
@@ -137332,11 +137347,11 @@
         "judicial_uid": "86RS0004-01-2026-019359-57",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-8959/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -137386,10 +137401,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9480/2026|2026-10-19": {
       "status": "waiting",
@@ -137532,16 +137547,16 @@
         "link": "279230017|53eb636b-e0e9-410c-86fe-4b7c48972832",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-4970/2026",
         "accepted_pending_emit": false,
         "judicial_uid": "86RS0002-01-2026-007195-86",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -137626,10 +137641,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "megion--hmao.sudrf.ru|1540005|1|2-1323/2026|2026-11-30": {
       "status": "waiting",
@@ -137750,13 +137765,13 @@
         "judicial_uid": "86RS0004-01-2026-016741-54",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7679/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -137831,10 +137846,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "kogalym--hmao.sudrf.ru|1540005|1|2-699/2026|2026-12-01": {
       "status": "waiting",
@@ -138266,13 +138281,13 @@
         "judicial_uid": "86RS0004-01-2026-018930-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8733/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "post_decision_hearing_emitted": "13.12.2026",
         "decision_date": "13.12.2026",
         "resolved_emitted": false,
@@ -138346,10 +138361,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10529/2026|2026-12-01": {
       "status": "waiting",
@@ -138373,13 +138388,13 @@
         "judicial_uid": "86RS0004-01-2026-018923-07",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8727/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "01.12.2026",
@@ -138450,10 +138465,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10454/2026|2026-11-26": {
       "status": "complete",
@@ -138570,11 +138585,11 @@
         "judicial_uid": "86RS0007-01-2026-001578-85",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "26.11.2026",
         "resolved_emitted": true,
         "writ_expected": false,
@@ -138651,10 +138666,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8281/2026|2026-12-01": {
       "status": "waiting",
@@ -138803,14 +138818,14 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0004-01-2026-006575-94",
         "material_number": "М-7340/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "03.12.2026",
         "resolved_emitted": true,
         "writ_expected": false,
@@ -138893,10 +138908,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-15",
+      "attempt_day": "2026-12-14",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9276/2026|2026-12-02": {
       "status": "waiting",
@@ -138919,15 +138934,15 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0004-01-2026-015632-83",
         "material_number": "М-7080/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -139012,10 +139027,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-7797/2026|2026-12-03": {
       "status": "waiting",
@@ -139040,12 +139055,12 @@
         "srv_num": 1,
         "material_number": "М-5200/2026",
         "accepted_pending_emit": false,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0002-01-2026-007558-64",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "03.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -139129,10 +139144,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "ugorsk--hmao.sudrf.ru|1540005|1|2-391/2022|2022-06-17": {
       "status": "expired",
@@ -139996,14 +140011,14 @@
         "link": "278786903|8c1e639a-0849-44d1-95c7-0f20327afc65",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-006964-03",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "30.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -140078,10 +140093,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-11048/2026|2026-12-01": {
       "status": "waiting",
@@ -140095,8 +140110,8 @@
         "filing_date": "09.10.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Принятие судебного постановления в порядке упрощенного производства. 17:05. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 13.10.2026",
-        "event_date": "01.12.2026",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 11:19. 11.12.2026",
+        "event_date": "11.12.2026",
         "hearing_date": "",
         "hearing_time": "",
         "link": "286342864|aa81d454-2a1a-4126-8961-8209bced89ed",
@@ -140105,14 +140120,14 @@
         "judicial_uid": "86RS0004-01-2026-019977-46",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-9274/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
         "accepted_emitted": true,
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "writs": [
           {
             "issue_date": "10.10.2026",
@@ -140173,6 +140188,13 @@
             "result_event": "Вынесено решение по делу",
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "13.10.2026"
+          },
+          {
+            "date": "11.12.2026",
+            "time": "11:19",
+            "text": "Дело сдано в отдел судебного делопроизводства. 11:19. 11.12.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "11.12.2026"
           }
         ]
       },
@@ -140186,10 +140208,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10116/2026|2026-12-02": {
       "status": "waiting",
@@ -140213,13 +140235,13 @@
         "judicial_uid": "86RS0004-01-2026-018046-19",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8298/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -140295,10 +140317,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-8967/2026|2026-12-02": {
       "status": "waiting",
@@ -140321,12 +140343,12 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "74RS0030-01-2026-002208-89",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -140419,10 +140441,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "uganskray--hmao.sudrf.ru|1540005|1|2-3279/2026|2026-12-04": {
       "status": "waiting",
@@ -140446,14 +140468,14 @@
         "judicial_uid": "86RS0007-01-2026-005661-58",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-2739/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "04.12.2026",
@@ -140526,10 +140548,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10115/2026|2026-12-07": {
       "status": "waiting",
@@ -140553,10 +140575,10 @@
         "judicial_uid": "86RS0004-01-2026-016791-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7710/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
         "writs": [
           {
             "issue_date": "02.09.2026",
@@ -140587,9 +140609,9 @@
             "status": "Выдан"
           }
         ],
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "07.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -140674,10 +140696,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9462/2026|2026-12-02": {
       "status": "waiting",
@@ -140701,13 +140723,13 @@
         "judicial_uid": "86RS0004-01-2026-016299-22",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7437/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -140783,10 +140805,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovray--hmao.sudrf.ru|1540005|2|2-2-400/2026|2026-12-07": {
       "status": "waiting",
@@ -140916,11 +140938,11 @@
         "judicial_uid": "86RS0007-01-2026-001468-27",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "04.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -141005,10 +141027,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10539/2026|2026-12-01": {
       "status": "waiting",
@@ -141032,14 +141054,14 @@
         "judicial_uid": "86RS0004-01-2026-017766-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8232/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -141124,10 +141146,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "kogalym--hmao.sudrf.ru|1540005|1|2-1157/2026|2026-12-03": {
       "status": "waiting",
@@ -142129,14 +142151,14 @@
         "link": "272996758|bceb2b7f-35bf-4779-967c-a3c227e62f32",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005438-22",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "08.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -142222,10 +142244,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14",
+      "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-4501/2026|2026-11-10": {
       "status": "waiting",
@@ -142246,14 +142268,20 @@
         "link": "267659356|93560450-6bb0-40b8-bb60-26127ec9f902",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-10",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-002301-24",
-        "writ_checked_at": "2026-12-10",
-        "act_absent_checked_at": "2026-12-10",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-10",
+        "fi_act_checked_at": "2026-12-14",
+        "decision_date": "10.11.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2026-12-25",
+        "writ_awaited_since": "2026-12-25",
         "events": [
           {
             "date": "10.03.2026",
@@ -142348,9 +142376,7 @@
             "ground": "СТОРОНЫ ЗАКЛЮЧИЛИ МИРОВОЕ СОГЛАШЕНИЕ и оно утверждено судом",
             "posted_at": "09.11.2026"
           }
-        ],
-        "decision_date": "10.11.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-4501/2026",
@@ -142362,7 +142388,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14"
+      "next_check_at": "2026-12-21",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "megion--hmao.sudrf.ru|1540005|1|2-1155/2026|2026-12-10": {
       "status": "waiting",
@@ -142611,13 +142640,20 @@
         "judicial_uid": "86RS0007-01-2026-005892-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-2834/2026",
         "accepted_pending_emit": false,
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
         "events": [
           {
             "date": "14.10.2026",
@@ -142674,9 +142710,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "19.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-3414/2026",
@@ -142688,7 +142722,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14"
+      "next_check_at": "2026-12-15",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10960/2026|2026-12-10": {
       "status": "waiting",
@@ -142712,13 +142749,19 @@
         "judicial_uid": "86RS0004-01-2026-019525-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9051/2026",
         "accepted_pending_emit": false,
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
         "events": [
           {
             "date": "02.10.2026",
@@ -142801,9 +142844,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "26.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-10960/2026",
@@ -142815,7 +142856,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14"
+      "next_check_at": "2026-12-15",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-6736/2026|2026-12-10": {
       "status": "waiting",
@@ -142836,14 +142880,17 @@
         "link": "277261081|f656ca7c-7b22-4b59-a51f-18af5a91bb17",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "74RS0007-01-2026-000058-95",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_expected": false,
         "events": [
           {
             "date": "23.06.2026",
@@ -142902,9 +142949,7 @@
             "ground": "ОТКАЗАНО в удовлетворении иска (заявлении, жалобы)",
             "posted_at": "29.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-6736/2026",
@@ -142916,7 +142961,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-14"
+      "next_check_at": "2026-12-15",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-14",
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|9-1212/2026|2026-12-07": {
       "status": "waiting",
@@ -166715,9 +166763,9 @@
       },
       "long_wait": false,
       "next_check_at": "2026-12-04",
-      "attempt_count": 1,
+      "attempt_count": 2,
       "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T07:59:03"
+      "last_attempt_at": "2026-12-14T08:48:41"
     },
     "surgray--hmao.sudrf.ru|1|2-2009/2026|18.09.2026": {
       "created_at": "2026-10-07",
@@ -199548,11 +199596,11 @@
         "judicial_uid": "86RS0007-01-2026-005706-20",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-07",
-        "writ_checked_at": "2026-12-07",
-        "act_absent_checked_at": "2026-12-07",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-07",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-2764/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -211296,11 +211344,11 @@
         "judicial_uid": "86RS0005-01-2026-004265-84",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-2518/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -211546,11 +211594,11 @@
         "judicial_uid": "86RS0004-01-2026-011761-56",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "17.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -211604,7 +211652,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "bel--hmao.sudrf.ru|1|2-518/2026|18.11.2026": {
       "created_at": "2026-11-23",
@@ -211759,13 +211807,13 @@
         "judicial_uid": "86RS0021-01-2026-001018-53",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-591/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "20.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -211841,7 +211889,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "hmray--hmao.sudrf.ru|1|2-3562/2026|20.11.2026": {
       "created_at": "2026-11-23",
@@ -212095,14 +212143,14 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0002-01-2026-007742-94",
         "material_number": "М-5334/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -212189,7 +212237,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "vartovgor--hmao.sudrf.ru|1|2-7536/2026|20.11.2026": {
       "created_at": "2026-11-23",
@@ -212201,21 +212249,21 @@
         "filing_date": "23.07.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Изготовлено мотивированное решение в окончательной форме. 12:09. 10.12.2026",
-        "event_date": "04.12.2026",
+        "last_event": "Отправка копии заочного решения ответчику (истцу). 15:30. 11.12.2026",
+        "event_date": "11.12.2026",
         "hearing_date": "20.11.2026",
         "hearing_time": "11:15",
         "link": "279167221|2d204565-4233-4dee-98e4-c5fc5c35762b",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-007180-34",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "20.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -212297,6 +212345,13 @@
             "text": "Изготовлено мотивированное решение в окончательной форме. 12:09. 10.12.2026",
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "10.12.2026"
+          },
+          {
+            "date": "11.12.2026",
+            "time": "15:30",
+            "text": "Отправка копии заочного решения ответчику (истцу). 15:30. 11.12.2026",
+            "name": "Отправка копии заочного решения ответчику (истцу)",
+            "posted_at": "11.12.2026"
           }
         ]
       },
@@ -212312,7 +212367,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-11313/2026|23.11.2026": {
       "created_at": "2026-11-24",
@@ -212334,11 +212389,11 @@
         "judicial_uid": "86RS0004-01-2026-020464-40",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9389/2026",
         "accepted_pending_emit": false,
         "decision_date": "23.11.2026",
@@ -212417,7 +212472,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "pth--hmao.sudrf.ru|1|2-795/2026|17.11.2026": {
       "created_at": "2026-11-24",
@@ -212669,11 +212724,11 @@
         "judicial_uid": "86RS0004-01-2026-022480-06",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-10345/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -212749,7 +212804,7 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-5093/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -212770,10 +212825,10 @@
             "status": "Выдан"
           }
         ],
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "24.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -212859,7 +212914,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "hmray--hmao.sudrf.ru|1|2-3938/2026|24.11.2026": {
       "created_at": "2026-11-27",
@@ -213105,11 +213160,11 @@
         "judicial_uid": "86RS0004-01-2026-019776-67",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9125/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -213173,7 +213228,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "pth--hmao.sudrf.ru|1|2-845/2026|24.11.2026": {
       "created_at": "2026-11-27",
@@ -213528,7 +213583,7 @@
         "filing_date": "02.09.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Судебное заседание. 08:56. Зал судебного заседания 402. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 26.11.2026",
+        "last_event": "Изготовлено мотивированное решение в окончательной форме. 17:35. 11.12.2026",
         "event_date": "19.11.2026",
         "hearing_date": "19.11.2026",
         "hearing_time": "08:56",
@@ -213538,13 +213593,13 @@
         "judicial_uid": "86RS0004-01-2026-017192-59",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7892/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "19.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -213607,8 +213662,16 @@
             "result_event": "Вынесено заочное решение по делу",
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "26.11.2026"
+          },
+          {
+            "date": "19.11.2026",
+            "time": "17:35",
+            "text": "Изготовлено мотивированное решение в окончательной форме. 17:35. 11.12.2026",
+            "name": "Изготовлено мотивированное решение в окончательной форме",
+            "posted_at": "11.12.2026"
           }
-        ]
+        ],
+        "motivirovka_emitted": true
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -213622,7 +213685,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-8988/2026|23.11.2026": {
       "created_at": "2026-11-27",
@@ -213643,12 +213706,12 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0004-01-2026-004411-87",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "23.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -213710,7 +213773,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-9246/2026|25.11.2026": {
       "created_at": "2026-11-27",
@@ -214629,11 +214692,11 @@
         "judicial_uid": "86RS0004-01-2026-020380-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9329/2026",
         "accepted_pending_emit": false,
         "decision_date": "25.11.2026",
@@ -214712,7 +214775,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "hmray--hmao.sudrf.ru|1|2-3629/2026|24.11.2026": {
       "created_at": "2026-11-30",
@@ -214939,16 +215002,16 @@
         "link": "275894683|1dc48f8f-0101-4f82-8ae8-3157ee1bd813",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005744-74",
         "material_number": "М-3955/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -215043,7 +215106,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-7673/2026|27.11.2026": {
       "created_at": "2026-11-30",
@@ -215415,13 +215478,13 @@
         "judicial_uid": "86RS0004-01-2026-016742-51",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7680/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "30.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -215498,7 +215561,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "vartovgor--hmao.sudrf.ru|1|2-7486/2026|11.11.2026": {
       "created_at": "2026-12-01",
@@ -216208,13 +216271,13 @@
         "judicial_uid": "86RS0004-01-2026-019385-76",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8985/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -216292,7 +216355,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-9480/2026|19.10.2026": {
       "created_at": "2026-12-02",
@@ -216431,16 +216494,16 @@
         "link": "279230017|53eb636b-e0e9-410c-86fe-4b7c48972832",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-4970/2026",
         "accepted_pending_emit": false,
         "judicial_uid": "86RS0002-01-2026-007195-86",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -216527,7 +216590,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "bel--hmao.sudrf.ru|1|2-355/2026|": {
       "created_at": "2026-12-03",
@@ -216590,13 +216653,13 @@
         "judicial_uid": "86RS0004-01-2026-016741-54",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7679/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -216673,7 +216736,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "pth--hmao.sudrf.ru|1|2-902/2026|03.12.2026": {
       "created_at": "2026-12-04",
@@ -216935,13 +216998,13 @@
         "judicial_uid": "86RS0004-01-2026-018930-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8733/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "post_decision_hearing_emitted": "13.12.2026",
         "decision_date": "13.12.2026",
         "resolved_emitted": false,
@@ -217161,15 +217224,15 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0004-01-2026-015632-83",
         "material_number": "М-7080/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -217256,7 +217319,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "vartovgor--hmao.sudrf.ru|1|2-7797/2026|03.12.2026": {
       "created_at": "2026-12-04",
@@ -217279,12 +217342,12 @@
         "srv_num": 1,
         "material_number": "М-5200/2026",
         "accepted_pending_emit": false,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "86RS0002-01-2026-007558-64",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "03.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -217370,7 +217433,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "ugorsk--hmao.sudrf.ru|1|2-391/2022|17.06.2022": {
       "created_at": "2026-12-07",
@@ -218216,14 +218279,14 @@
         "link": "278786903|8c1e639a-0849-44d1-95c7-0f20327afc65",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-006964-03",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "30.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -218300,7 +218363,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-11048/2026|01.12.2026": {
       "created_at": "2026-12-07",
@@ -218312,8 +218375,8 @@
         "filing_date": "09.10.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Принятие судебного постановления в порядке упрощенного производства. 17:05. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 13.10.2026",
-        "event_date": "01.12.2026",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 11:19. 11.12.2026",
+        "event_date": "11.12.2026",
         "hearing_date": "",
         "hearing_time": "",
         "link": "286342864|aa81d454-2a1a-4126-8961-8209bced89ed",
@@ -218322,14 +218385,14 @@
         "judicial_uid": "86RS0004-01-2026-019977-46",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-9274/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
         "accepted_emitted": true,
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "writs": [
           {
             "issue_date": "10.10.2026",
@@ -218390,6 +218453,13 @@
             "result_event": "Вынесено решение по делу",
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "13.10.2026"
+          },
+          {
+            "date": "11.12.2026",
+            "time": "11:19",
+            "text": "Дело сдано в отдел судебного делопроизводства. 11:19. 11.12.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "11.12.2026"
           }
         ]
       },
@@ -218405,7 +218475,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-10116/2026|02.12.2026": {
       "created_at": "2026-12-07",
@@ -218427,13 +218497,13 @@
         "judicial_uid": "86RS0004-01-2026-018046-19",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8298/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -218511,7 +218581,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-8967/2026|02.12.2026": {
       "created_at": "2026-12-07",
@@ -218532,12 +218602,12 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "judicial_uid": "74RS0030-01-2026-002208-89",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -218632,7 +218702,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "vartovgor--hmao.sudrf.ru|1|9-1212/2026|": {
       "created_at": "2026-12-08",
@@ -218728,10 +218798,10 @@
         "judicial_uid": "86RS0004-01-2026-016791-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7710/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
         "writs": [
           {
             "issue_date": "02.09.2026",
@@ -218762,9 +218832,9 @@
             "status": "Выдан"
           }
         ],
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "07.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -218851,7 +218921,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-9462/2026|02.12.2026": {
       "created_at": "2026-12-08",
@@ -218873,13 +218943,13 @@
         "judicial_uid": "86RS0004-01-2026-016299-22",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-7437/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -218957,7 +219027,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "vartovray--hmao.sudrf.ru|2|2-2-400/2026|07.12.2026": {
       "created_at": "2026-12-09",
@@ -219082,11 +219152,11 @@
         "judicial_uid": "86RS0007-01-2026-001468-27",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "04.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -219173,7 +219243,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-10539/2026|01.12.2026": {
       "created_at": "2026-12-09",
@@ -219195,14 +219265,14 @@
         "judicial_uid": "86RS0004-01-2026-017766-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "material_number": "М-8232/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -219289,7 +219359,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "kogalym--hmao.sudrf.ru|1|2-1157/2026|03.12.2026": {
       "created_at": "2026-12-09",
@@ -220015,14 +220085,14 @@
         "link": "272996758|bceb2b7f-35bf-4779-967c-a3c227e62f32",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005438-22",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "08.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -220110,7 +220180,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "vartovgor--hmao.sudrf.ru|1|2-4501/2026|10.11.2026": {
       "created_at": "2026-12-10",
@@ -220129,14 +220199,14 @@
         "link": "267659356|93560450-6bb0-40b8-bb60-26127ec9f902",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-10",
+        "last_checked_at": "2026-12-14",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-002301-24",
-        "writ_checked_at": "2026-12-10",
-        "act_absent_checked_at": "2026-12-10",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-10",
+        "fi_act_checked_at": "2026-12-14",
         "decision_date": "10.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -220251,7 +220321,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-17"
+      "next_check_at": "2026-12-21"
     },
     "nyagan--hmao.sudrf.ru|1|2-1322/2026|10.12.2026": {
       "created_at": "2026-12-11",
@@ -220385,11 +220455,11 @@
         "judicial_uid": "86RS0007-01-2026-005892-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-2834/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -220469,7 +220539,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "surggor--hmao.sudrf.ru|1|2-10960/2026|10.12.2026": {
       "created_at": "2026-12-11",
@@ -220491,11 +220561,11 @@
         "judicial_uid": "86RS0004-01-2026-019525-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-14",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-14",
         "material_number": "М-9051/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -220600,7 +220670,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-21"
     },
     "rdj--hmao.sudrf.ru|1|9-197/2026|": {
       "created_at": "2026-12-14",
@@ -221838,6 +221908,13 @@
         "fi_act_checked_at": "2026-12-14",
         "material_number": "М-3526/2026",
         "accepted_pending_emit": false,
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
         "events": [
           {
             "date": "29.10.2026",
@@ -221892,11 +221969,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "26.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -225402,13 +225475,13 @@
     "0": {
       "stage": "first_instance",
       "keys": {
-        "first_instance": "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=274502867&case_uid=39b9999f-ef05-43fe-8404-08706e7517f3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1"
+        "first_instance": "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=274499963&case_uid=b2100ac2-6cab-4d74-9dc1-6019bbb2ecb8&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1"
       }
     },
     "1": {
       "stage": "first_instance",
       "keys": {
-        "first_instance": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=280249663&case_uid=45a58c54-9cf1-4097-9b81-db8a499d8946&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
+        "first_instance": "first_instance|https://vartovgor--hmao.sudrf.ru/modules.php?case_id=281186424&case_uid=ae4e01cf-b98e-4ccf-94f8-a62a1366f0cc&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
         "cassation": "cassation|https://7kas.sudrf.ru/modules.php?case_id=18588929&case_uid=210a8cd0-a537-4c18-ac1a-eb305875f730&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
         "appeal": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27160173&case_uid=5c4019cd-481e-4c41-b9ae-2e229b58401f&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1"
       }
