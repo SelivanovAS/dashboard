@@ -1433,6 +1433,7 @@ async function loadCases(url,opts){
   }
 }
 function refreshData(){
+  loadLastDigest();
   loadCases(MAIN_JSON_URL);
   reloadBankDataset();
 }
@@ -5625,7 +5626,7 @@ function settingsOpenSync() {
 }
 window.settingsOpenSync = settingsOpenSync;
 
-// «Обновить данные»: та же пара загрузок, что у прежней кнопки шапки.
+// Ручное обновление картотеки и дайджеста без ожидания следующего входа.
 function settingsRefreshData() {
   closeSettingsSheet();
   refreshData();
@@ -6838,6 +6839,7 @@ async function setupPushNotifications(reg) {
 // Возврат сети: сбросить метку «офлайн» и тихо подтянуть свежий снимок.
 // Уход в офлайн — только перерисовать подпись в шапке.
 window.addEventListener('online',()=>{
+  loadLastDigest();
   _dataFromCache=false;
   try{renderMeta();}catch(_){}
   if(allCases.length)loadCases(MAIN_JSON_URL,{quiet:true});
@@ -6873,8 +6875,10 @@ document.addEventListener('visibilitychange',()=>{
 const AUTO_REFRESH_MIN_MS=10*60*1000;
 let _lastDataLoadAt=0;
 document.addEventListener('visibilitychange',()=>{
-  if(document.visibilityState!=='visible')return;
-  if(!allCases.length||navigator.onLine===false)return;
+  if(document.visibilityState!=='visible'||navigator.onLine===false)return;
+  // У дайджеста своя дата проверки. Обновление картотеки не заменяет её.
+  refreshDigestIfDue();
+  if(!allCases.length)return;
   if(Date.now()-_lastDataLoadAt<AUTO_REFRESH_MIN_MS)return;
   if(uiBusyForRefresh())return;
   _lastDataLoadAt=Date.now();
@@ -6938,13 +6942,17 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.addEventListener('message', (event) => {
     const data = event.data || {};
     if (data.type === 'open-digest') {
-      // Если дайджест ещё не успел загрузиться (currentDigestGeneratedAt пуст)
-      // — ставим флаг, и loadLastDigest сам покажет beacon в конце.
-      if (!digestLoaded) { pendingShowBeacon = true; return; }
-      showDigestBeacon();
+      // Фокус существующего окна не запускает DOMContentLoaded.
+      pendingShowBeacon = true;
+      loadLastDigest();
       return;
     }
-    if (data.type === 'data-updated') onDataUpdated(data.url);
+    if (data.type === 'data-updated') {
+      if (data.url === new URL('./data/last_digest.json', location.href).href) {
+        // После медленного ответа SW уже записал свежую копию. Без второго запроса.
+        readJsonFromCache('./data/last_digest.json').then(applyLastDigest);
+      } else onDataUpdated(data.url);
+    }
   });
 }
 
@@ -6961,6 +6969,8 @@ const DIGEST_LAST_SEEN_KEY = lsKey('digest_last_seen_at');
 // generated_at уже показанного дайджеста — для записи в localStorage в момент показа.
 let currentDigestGeneratedAt = null;
 let digestLoaded = false;
+let _digestRequest = null;
+let _lastDigestCheckAt = 0;
 // Флаг: SW прислал postMessage, но дайджест ещё не загрузился.
 let pendingShowBeacon = false;
 // Кэш общего HTML и контекста дайджеста. Заполняется в loadLastDigest и
@@ -7112,17 +7122,45 @@ function formatDigestDate(iso) {
   return { full: `${day}.${month}.${year}`, short: `${day}.${month}`, time: `${hh}:${mm}` };
 }
 
-async function loadLastDigest() {
+function refreshDigestIfDue() {
+  if (navigator.onLine !== false && Date.now() - _lastDigestCheckAt >= AUTO_REFRESH_MIN_MS) {
+    loadLastDigest();
+  }
+}
+
+// Нажатие на уведомление и возврат из фона часто приходят одновременно.
+function loadLastDigest() {
+  if (!_digestRequest) {
+    _digestRequest = fetchWithTimeout('./data/last_digest.json', FETCH_TIMEOUT_MS)
+      .then(r => r.json())
+      .then(applyLastDigest)
+      .catch(e => console.warn('Не удалось загрузить дайджест:', e))
+      .finally(() => {
+        _digestRequest = null;
+        // Повторный клик по push должен открыть и уже знакомый выпуск.
+        if (pendingShowBeacon && digestLoaded) {
+          pendingShowBeacon = false;
+          showDigestBeacon();
+        }
+      });
+  }
+  return _digestRequest;
+}
+
+async function applyLastDigest(data) {
   const block = document.getElementById('digest-block');
   const body = document.getElementById('digest-body');
-  if (!block || !body) return;
+  if (!block || !body || typeof data?.html !== 'string' || !data.html.trim()
+      || typeof data.generated_at !== 'string') return;
+  const titleDate = formatDigestDate(data.generated_at);
+  if (!titleDate) return;
+  // Время внутри дня у VPS и резервного исполнителя бывает в разных поясах.
+  // Старый офлайн-снимок не должен вытеснить выпуск за более поздний день.
+  if (digestLoaded && data.generated_at.slice(0, 10) < currentDigestGeneratedAt.slice(0, 10)) return;
+  _lastDigestCheckAt = Date.now();
+  if (data.generated_at === currentDigestGeneratedAt) return;
+  const firstLoad = !digestLoaded;
   try {
-    // fetchWithTimeout кидает и на !r.ok — для этого try/catch это тот же
-    // «дайджеста нет», что и прежний `if (!r.ok) return`. Голый fetch офлайн
-    // висел до сетевого таймаута ОС.
-    const r = await fetchWithTimeout('./data/last_digest.json', FETCH_TIMEOUT_MS);
-    const data = await r.json();
-    if (!data || !data.html) return;
     // Кэшируем общий HTML — переключение «Общий ⇄ Мой» больше не требует
     // повторного fetch и переживает любое количество переключений.
     _digestGeneralHtml = sanitizeDigestHtml(data.html);
@@ -7130,19 +7168,16 @@ async function loadLastDigest() {
     // (либо стартовый ?mine=1 / сохранённый выбор, либо при первом клике).
     _digestContext = null;
 
-    _digestTitleDate = formatDigestDate(data.generated_at);
+    _digestTitleDate = titleDate;
     renderDigestTitle();
     document.getElementById('digest-meta').textContent = data.summary || '';
     block.hidden = false;
-    currentDigestGeneratedAt = data.generated_at || null;
+    currentDigestGeneratedAt = data.generated_at;
     digestLoaded = true;
 
-    // Стартовый режим совпадает с верхним разделом. ?mine=1 уже обработан
-    // init(), но учитываем его и здесь на случай иной очередности событий.
-    const urlMine = new URL(window.location.href);
-    const initialMode=(urlMine.searchParams.get('mine')==='1'||filterMineActive)
-      ?'mine':'general';
-    await setDigestView(initialMode);
+    // init() учитывает ?mine=1. При повторном чтении важен текущий выбор.
+    await setDigestView(filterMineActive ? 'mine' : 'general');
+    if (currentDigestGeneratedAt !== data.generated_at) return;
     refreshDigestModeVisibility();
 
     // Делегированный клик по номерам дел внутри #digest-body.
@@ -7160,7 +7195,8 @@ async function loadLastDigest() {
     try { lastSeen = localStorage.getItem(DIGEST_LAST_SEEN_KEY); } catch (e) {}
     const isFreshDigest = currentDigestGeneratedAt && lastSeen !== currentDigestGeneratedAt;
 
-    if (fromPush || pendingShowBeacon || isFreshDigest) {
+    const canShow = firstLoad || block.classList.contains('beacon') || !uiBusyForRefresh();
+    if (fromPush || pendingShowBeacon || (isFreshDigest && canShow)) {
       pendingShowBeacon = false;
       showDigestBeacon();
       if (fromPush) {
@@ -7171,7 +7207,8 @@ async function loadLastDigest() {
       return;
     }
 
-    // Иначе — восстанавливаем сохранённое состояние. Дефолт зависит от ширины:
+    if (!firstLoad) return;
+    // Восстанавливаем сохранённое состояние. Дефолт зависит от ширины:
     // на десктопе (≥1024px) дайджест открыт, чтобы главный контент не прятался
     // за лишний клик; на мобиле свёрнут — там KPI и список важнее, а TL;DR
     // строка под шапкой и так показывает summary.
@@ -7455,10 +7492,14 @@ async function setDigestView(mode) {
       // чтобы переключение не выглядело зависанием. innerHTML ниже
       // перезапишется результатом buildMineHtml.
       body.innerHTML = '<div class="digest-loading"><span class="digest-spinner"></span>Собираю мои дела…</div>';
+      const stamp = currentDigestGeneratedAt;
+      let context = null;
       try {
         const r = await fetchWithTimeout('./data/last_digest_context.json', FETCH_TIMEOUT_MS);
-        _digestContext = await r.json();
+        context = await r.json();
       } catch (_) {}
+      if (stamp !== currentDigestGeneratedAt || _digestViewMode !== next) return;
+      _digestContext = context;
     }
     const built = buildMineHtml(_digestGeneralHtml || '', _digestContext);
     if (built.fallbackNote) {
@@ -7646,7 +7687,7 @@ function toggleDigest() {
   const block = document.getElementById('digest-block');
   if (!block) return;
   if (block.classList.contains('expanded')) collapseDigest();
-  else expandDigest();
+  else { expandDigest(); refreshDigestIfDue(); }
 }
 
 function expandDigest(opts = {}) {
@@ -7716,3 +7757,6 @@ function beaconEscHandler(e) {
 window.toggleDigest = toggleDigest;
 window.closeDigestBeacon = closeDigestBeacon;
 window.addEventListener('DOMContentLoaded', loadLastDigest);
+window.addEventListener('pageshow', event => {
+  if (event.persisted) refreshDigestIfDue();
+});
