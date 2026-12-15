@@ -326,6 +326,13 @@ ENV_KEYS = {
 }
 
 
+def valid_tyumen_captcha_list(value):
+    """Проверка формата без импорта кода клона. Сам парсер сверяет список с реестром."""
+    domains = value.split(',') if value else []
+    return (len(domains) == len(set(domains))
+            and all(re.fullmatch(r'[a-z0-9]+--tum\.sudrf\.ru', d) for d in domains))
+
+
 def systemd_version():
     value = run(['systemctl', '--version']).stdout
     match = re.match(r'^systemd ([0-9]+)(?:\s|$)', value)
@@ -528,7 +535,8 @@ def validate_narrow_routing(root, region):
             # OCR flags and credentials remain confined to their own territory.
             captcha_keys = {
                 'hmao': {'HMAO_APPEAL_CAPTCHA_ENABLED', 'CLOUDRU_API_KEY', 'OPENROUTER_API_KEY', 'OPENROUTER_PROXY_URL'},
-                'tyumen': {'TYUMEN_FI_CAPTCHA_ENABLED', 'OPENROUTER_API_KEY', 'OPENROUTER_PROXY_URL'},
+                'tyumen': {'TYUMEN_FI_CAPTCHA_ENABLED', 'TYUMEN_FI_CAPTCHA_COURTS',
+                           'OPENROUTER_API_KEY', 'OPENROUTER_PROXY_URL'},
             }
             allowed_keys = ENV_KEYS | captcha_keys.get(code, set())
             if not sep or key not in allowed_keys or (key == 'REGION' and value != code):
@@ -537,6 +545,8 @@ def validate_narrow_routing(root, region):
                 raise InstallError('Некорректный маршрут OpenRouter; значения скрыты')
             if key in {'HMAO_APPEAL_CAPTCHA_ENABLED', 'TYUMEN_FI_CAPTCHA_ENABLED'} and value not in ('0', '1'):
                 raise InstallError('Некорректный флаг капчи; значение скрыто')
+            if key == 'TYUMEN_FI_CAPTCHA_COURTS' and not valid_tyumen_captcha_list(value):
+                raise InstallError('Некорректный список судов Тюмени. Значение скрыто')
             if key in {'CLOUDRU_API_KEY', 'OPENROUTER_API_KEY'} and (not value or any(char.isspace() or ord(char) < 32 or ord(char) == 127 for char in value)):
                 raise InstallError('Некорректный ключ провайдера; значение скрыто')
     if (root / REPOSITORIES[region] / 'REGION').read_text().strip() != region:

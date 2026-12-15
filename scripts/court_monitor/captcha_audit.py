@@ -7,17 +7,17 @@ from pathlib import Path
 import tempfile
 from zoneinfo import ZoneInfo
 
+from court_monitor.regions.tyumen import FIRST_INSTANCE_COURTS as TYUMEN_FIRST_INSTANCE
+
 PRIMARY_PROVIDER = 'openrouter'
 FALLBACK_PROVIDER = 'openrouter'
 PROVIDER_LABELS = {'openrouter': 'OpenRouter', 'cloudru': 'Cloud.ru'}
 MODEL = 'qwen/qwen3-vl-30b-a3b-instruct'
 FALLBACK_MODEL = 'nvidia/nemotron-3.5-super-vl:free'
 DOMAIN = 'oblsud--hmao.sudrf.ru'
-TYUMEN_COURTS = {
-    'leninsky--tum.sudrf.ru': 'Ленинский районный суд г. Тюмени',
-    'kalininsky--tum.sudrf.ru': 'Калининский районный суд г. Тюмени',
-    'tobolskygor--tum.sudrf.ru': 'Тобольский городской суд',
-}
+# Справочник для проверки домена и подписей отчёта, включая прежние поиски.
+# Разрешение на новый поиск проверяет appeal_captcha.enabled_for.
+TYUMEN_COURTS = {c.domain: c.name for c in TYUMEN_FIRST_INSTANCE}
 MAX_ATTEMPTS = 3
 # Дата исторического тарифа — резерв для старых записей аудита.
 TARIFF_DATE = '2026-10-10'

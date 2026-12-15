@@ -47,7 +47,8 @@ ENV_KEYS = {"DASHBOARD_URL", "BANK_TRACK", "BANK_AUTO_INTAKE", "BANK_INTAKE_DRY_
             "BANK_INTAKE_MAX_PER_RUN", "BANK_INTAKE_MAX_CARDS_PER_COURT", "BANK_INTAKE_DIGEST_FOLD",
             "BANK_FORCE_DIGEST_FOLD", "DIGEST_PARTIES_MAX_LEN", "DIGEST_PARTIES_KEEP", "REGION"}
 HMAO_ENV_KEYS = {"HMAO_APPEAL_CAPTCHA_ENABLED", "CLOUDRU_API_KEY", "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
-TYUMEN_ENV_KEYS = {"TYUMEN_FI_CAPTCHA_ENABLED", "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
+TYUMEN_ENV_KEYS = {"TYUMEN_FI_CAPTCHA_ENABLED", "TYUMEN_FI_CAPTCHA_COURTS",
+                   "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
 
 
 class HostError(RuntimeError):
@@ -405,6 +406,8 @@ class HostHooks:
                     raise HostError("Invalid OpenRouter route; values suppressed")
                 if key in {"HMAO_APPEAL_CAPTCHA_ENABLED", "TYUMEN_FI_CAPTCHA_ENABLED"} and value not in ("0", "1"):
                     raise HostError("Invalid CAPTCHA flag; values suppressed")
+                if key == "TYUMEN_FI_CAPTCHA_COURTS" and not installer.valid_tyumen_captcha_list(value):
+                    raise HostError("Invalid Tyumen court list; values suppressed")
                 if key in {"CLOUDRU_API_KEY", "OPENROUTER_API_KEY"} and (not value or any(char.isspace() or ord(char) < 32 or ord(char) == 127 for char in value)):
                     raise HostError("Invalid provider credential; values suppressed")
         config_files = {}

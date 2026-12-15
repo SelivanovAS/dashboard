@@ -1,4 +1,4 @@
-"""Ограниченное распознавание капчи ХМАО и трёх судов Тюмени. Выключено по умолчанию.
+"""Распознавание капчи апелляции ХМАО и выбранных судов первой инстанции Тюмени.
 
 На попытку одна новая картинка и одна отправка кода. При отказе основной
 модели включается резерв до конца поиска; ошибки резерва прекращают поиск.
@@ -6,7 +6,9 @@
 import base64
 import binascii
 from dataclasses import dataclass
+from functools import lru_cache
 from html.parser import HTMLParser
+import logging
 import os
 import math
 import re
@@ -17,6 +19,7 @@ import requests
 
 from court_monitor import config, captcha_audit as audit, host_throttle, netutil, telemetry, openrouter_transport
 from court_monitor import github_captcha
+from court_monitor.regions.tyumen import FI_CAPTCHA_DEFAULT_DOMAINS
 from court_monitor.parsing import (parse_search_page, parse_first_instance_search,
                                    is_no_data_page, detect_captcha_challenge)
 
@@ -66,14 +69,34 @@ def _scope_for(court):
     return None
 
 
+@lru_cache(maxsize=1)
+def _tyumen_selection(raw):
+    """Без настройки сохраняем прежние суды. Явный список заменяет их целиком."""
+    if raw is None:
+        return FI_CAPTCHA_DEFAULT_DOMAINS
+    if not raw:
+        return frozenset()
+    domains = raw.split(',')
+    selected = frozenset(domains)
+    if len(domains) != len(selected) or not selected.issubset(audit.TYUMEN_COURTS):
+        logging.getLogger(__name__).warning(
+            'Некорректный TYUMEN_FI_CAPTCHA_COURTS. Распознавание в Тюмени отключено.')
+        return frozenset()
+    return selected
+
+
 def enabled_for(court):
     scope = _scope_for(court)
     if scope is None:
         return False
     flag = 'HMAO_APPEAL_CAPTCHA_ENABLED' if scope.region == 'hmao' else 'TYUMEN_FI_CAPTCHA_ENABLED'
     kind = 'appeal' if scope.region == 'hmao' else 'first_instance'
-    return (os.environ.get(flag) == '1' and config.REGION == scope.region
-            and court.enabled and court.source == 'sudrf' and court.court_type == kind
+    if config.REGION != scope.region or os.environ.get(flag) != '1':
+        return False
+    if scope.region == 'tyumen' and scope.domain not in _tyumen_selection(
+            os.environ.get('TYUMEN_FI_CAPTCHA_COURTS')):
+        return False
+    return (court.enabled and court.source == 'sudrf' and court.court_type == kind
             and court.delo_id == scope.delo_id and court.srv_num == 1
             and court._delo_table == scope.table and court._name_field == scope.name_field
             and court._new_param == scope.new)

@@ -1,4 +1,4 @@
-"""Три независимых поиска: территория, лимиты, оба трека и отчёт без сети."""
+"""Выбор судов Тюмени, независимые лимиты, оба трека и отчёт без сети."""
 import ast
 from copy import deepcopy
 from dataclasses import replace
@@ -16,7 +16,10 @@ from court_monitor.regions import get_region
 from .test_appeal_captcha_pilot import env as transport_env, response, model, FORM, EMPTY
 
 
-COURTS = tuple(c for c in get_region('tyumen').first_instance_courts if c.domain in audit.TYUMEN_COURTS)
+ALL_COURTS = get_region('tyumen').first_instance_courts
+ORIGINAL = {'leninsky--tum.sudrf.ru', 'kalininsky--tum.sudrf.ru', 'tobolskygor--tum.sudrf.ru'}
+COURTS = tuple(c for c in ALL_COURTS if c.domain in ORIGINAL)
+OTHER = tuple(c for c in ALL_COURTS if c.domain not in ORIGINAL)
 FI_FORM = (FORM.replace('value="5"', 'value="1540005"').replace('g2_case', 'g1_case')
            .replace('name="new" value="1540005"', 'name="new" value="0"')
            .replace('action="modules.php"', 'action=""'))
@@ -33,6 +36,7 @@ RESULT = ('<table><tr><th>№ дела</th><th>Дата поступления</
 def env(transport_env, monkeypatch):
     monkeypatch.setattr(config, 'REGION', 'tyumen')
     monkeypatch.setenv('TYUMEN_FI_CAPTCHA_ENABLED', '1')
+    monkeypatch.delenv('TYUMEN_FI_CAPTCHA_COURTS', raising=False)
     return transport_env
 
 
@@ -67,8 +71,18 @@ def test_tyumen_needs_its_own_explicit_flag(env, monkeypatch, flag):
     assert not any(pilot.enabled_for(c) for c in COURTS)
 
 
-@pytest.mark.parametrize('court', COURTS, ids=lambda c: c.domain)
-def test_each_court_preserves_session_and_first_instance_parameters(env, court):
+def test_unselected_courts_never_contact_court_or_model(env):
+    assert len(ALL_COURTS) == 24 and len(OTHER) == 21
+    for c in OTHER:
+        p = pilot.Pilot(court=c)
+        assert p.search(c) is None and not p.used
+    assert not env.calls and not env.sessions
+
+
+@pytest.mark.parametrize('court', ALL_COURTS, ids=lambda c: c.domain)
+def test_each_court_preserves_session_and_first_instance_parameters(env, court, monkeypatch):
+    monkeypatch.setenv('TYUMEN_FI_CAPTCHA_COURTS', court.domain)
+    assert [c for c in ALL_COURTS if pilot.enabled_for(c)] == [court]
     attempt(env)
     p = pilot.Pilot(court=court)
     assert p.search(court) == RESULT
@@ -83,6 +97,7 @@ def test_each_court_preserves_session_and_first_instance_parameters(env, court):
         'G1_PARTS__NAMESS': 'Сбербанк', 'captcha': '00444'}
     assert p.value['accepted'] and p.value['rows'] == 2
     assert p.value['court'] == court.domain and p.value['region'] == 'tyumen'
+    assert audit.court_label(p.value) == court.name
     stored = json.loads((env.path / ('fi_captcha_' + court.domain + '_last_search.json')).read_text())
     assert stored['status'] == 'accepted'
     assert '00444' not in json.dumps(stored) and 'private-' not in json.dumps(stored)
@@ -174,9 +189,21 @@ def test_main_search_feeds_both_tracks_and_deduplicates_court(env):
     assert len(env.calls) == 3
 
 
-@pytest.mark.parametrize('enabled', [True, False])
-def test_main_selects_exactly_three_courts_only_when_enabled(env, monkeypatch, enabled):
-    monkeypatch.setenv('TYUMEN_FI_CAPTCHA_ENABLED', '1' if enabled else '0')
+@pytest.mark.parametrize('flag,selection,expected', [
+    ('1', None, COURTS), ('0', None, ()),
+    ('1', ','.join(c.domain for c in ALL_COURTS), ALL_COURTS),
+    ('1', ','.join(c.domain for c in (*COURTS, OTHER[0])),
+     tuple(c for c in ALL_COURTS if c in COURTS or c == OTHER[0])),
+    ('0', OTHER[0].domain, ()), ('1', '', ()), ('1', '*', ()),
+    ('1', COURTS[0].domain + ',unknown--tum.sudrf.ru', ()),
+    ('1', COURTS[0].domain + ',oblsud--tum.sudrf.ru', ()),
+    ('1', COURTS[0].domain + ',oblsud--hmao.sudrf.ru', ()),
+    ('1', COURTS[0].domain + ',' + COURTS[0].domain, ()),
+])
+def test_main_selects_only_allowed_courts(env, monkeypatch, flag, selection, expected):
+    monkeypatch.setenv('TYUMEN_FI_CAPTCHA_ENABLED', flag)
+    if selection is not None:
+        monkeypatch.setenv('TYUMEN_FI_CAPTCHA_COURTS', selection)
     tree = ast.parse(Path(inspect.getfile(runs)).read_text())
     main = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'main_json')
     names = {'fi_captcha_last', 'fi_captcha_pilots', 'enabled_courts'}
@@ -186,7 +213,8 @@ def test_main_selects_exactly_three_courts_only_when_enabled(env, monkeypatch, e
     state = dict(vars(runs), FIRST_INSTANCE_COURTS=get_region('tyumen').first_instance_courts,
                  load_parse_health=lambda: {}, courts_for_search=lambda: [])
     exec(compile(ast.Module(body=statements, type_ignores=[]), '<fi selection>', 'exec'), state)
-    assert state['enabled_courts'] == (list(COURTS) if enabled else [])
+    assert state['enabled_courts'] == list(expected)
+    assert set(state['fi_captcha_pilots']) == {c.domain for c in expected}
     assert not env.calls
 
 
@@ -224,7 +252,7 @@ def test_three_reports_survive_same_timestamp_and_skip_without_mixing_courts(env
         p.save_snapshot(health)
     journal = audit.read_day(config.PARSE_TELEMETRY_FILE, first_instance=True)
     assert len(journal['searches']) == 3
-    assert set(health['fi_captcha_last_search']) == set(audit.TYUMEN_COURTS)
+    assert set(health['fi_captcha_last_search']) == ORIGINAL
     for p, c in zip(pilots, COURTS):
         later = pilot.Pilot(p.value, court=c)
         later.skip('skipped_today')
@@ -237,7 +265,7 @@ def test_three_reports_survive_same_timestamp_and_skip_without_mixing_courts(env
     Path(config.PARSE_HEALTH_PATH).write_text(json.dumps(health))
     snapshot = report.parser_snapshot(stamp[:10])
     assert len(snapshot['fi_captcha']) == 3
-    assert not any(x['domain'] in audit.TYUMEN_COURTS for x in snapshot['manual_sources'])
+    assert {x['domain'] for x in snapshot['manual_sources']} == {c.domain for c in OTHER}
     value = {'region': 'tyumen', 'date': stamp[:10], 'parser': snapshot}
     for compact in (True, False):
         rendered = report.render(value, compact=compact)
