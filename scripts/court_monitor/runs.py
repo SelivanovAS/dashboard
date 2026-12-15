@@ -2901,17 +2901,21 @@ def reclassify_named_appellants_is_bank(cases: list[dict]) -> int:
     return fixed_cases
 
 
-def fetch_cassation_search(court, health_key: str, successful_today: set[str]):
+def fetch_cassation_search(court, health_key: str, successful_today: set[str], *, pilot=None):
     """Закрытый поиск не мешает отдельной фазе перечитки известных карточек.
     Пропуск не становится HTTP-ошибкой/нулевой выдачей в журнале здоровья."""
-    if not court.enabled or court.search_disabled or court.search_gated:
+    if not court.enabled or (not pilot and (court.search_disabled or court.search_gated)):
         log.info("Кассация %s: автопоиск выключен; новые дела — через дамп выдачи", court.domain)
         return "", "", True
     if health_key in successful_today:
+        if pilot:
+            pilot.skip('skipped_today')
         log.info("Кассация %s: поиск уже удался сегодня", court.domain)
         return "", "", True
     polite_delay()
     url = court.search_url()
+    if pilot:
+        return pilot.search(court), url, False
     return fetch_page(url, context=f"поиск {court.domain}"), url, False
 
 
@@ -3573,10 +3577,9 @@ def main_json():
     log.info("=" * 60)
 
     tech_report.begin('main_json')
-    captcha_pilot = (appeal_captcha.Pilot(load_parse_health().get('appeal_captcha_last_search'))
-                     if any(appeal_captcha.enabled_for(c) for c in APPEAL_COURTS) else None)
-    if captcha_pilot:
-        tech_report.update(appeal_captcha=captcha_pilot.value)
+    captcha_searches = appeal_captcha.Searches(load_parse_health())
+    if captcha_searches.pilots:
+        tech_report.update(**captcha_searches.snapshot())
 
     # Smart-skip нерабочих дней РФ (включается при автозапуске через
     # Worker — он передаёт SKIP_NON_WORKING_DAYS=1 / --smart-skip).
@@ -3859,12 +3862,21 @@ def main_json():
         # слот её не запрашивает. Флаг гейтит и ветку отказа ниже: пропуск
         # НЕ пишет health_obs[...] = None и не кормит предохранитель.
         hmao_results = []
+        cass_pilot = captcha_searches.get(CASSATION_COURT)
         if retry_only:
+            if cass_pilot:
+                cass_pilot.skip('skipped_retry_only')
             cass_search_html, cass_search_url, cass_search_skipped = "", "", True
         else:
             cass_search_html, cass_search_url, cass_search_skipped = fetch_cassation_search(
-                CASSATION_COURT, _ck_total, search_skip_keys,
+                CASSATION_COURT, _ck_total, search_skip_keys, pilot=cass_pilot,
             )
+        if cass_pilot:
+            tech_report.update(**captcha_searches.snapshot())
+            if not cass_search_html and not cass_search_skipped:
+                # Отказ поиска не относится к доступности карточек КСОЮ.
+                health_obs[_ck_total] = None
+                cass_search_skipped = True
         if not cass_search_html and not cass_search_skipped:
             _cass_fail_kind = str(
                 config.FETCH_DIAG.get("kind") or "request_error"
@@ -3912,17 +3924,18 @@ def main_json():
                 )
             else:
                 _cass_marks = {}
-            mark_last_fetch_semantic(
-                _search_semantic_kind(
-                    len(cass_search_results),
-                    captcha=cass_search_captcha,
-                    outage=cass_search_outage,
-                ),
-                cass_search_url,
-                context="поиск 7kas",
-                rows=len(cass_search_results),
-                **_cass_marks,
-            )
+            if not cass_pilot:
+                mark_last_fetch_semantic(
+                    _search_semantic_kind(
+                        len(cass_search_results),
+                        captcha=cass_search_captcha,
+                        outage=cass_search_outage,
+                    ),
+                    cass_search_url,
+                    context="поиск 7kas",
+                    rows=len(cass_search_results),
+                    **_cass_marks,
+                )
             # «Наши» строки выдачи = сматчились с FI-реестром активного региона
             # (fi_court_config ставит parse_cassation_search_page через
             # match_hmao_first_instance — легаси-имя, матчер регион-зависимый).
@@ -4175,12 +4188,15 @@ def main_json():
         pres_stats = {}
         pres_t0 = time.perf_counter()
         try:
+            pres_pilot = captcha_searches.get(presidium)
             pres_finds = collect_presidium_finds(
                 presidium, cases,
                 archived_cases + cold_archived_cases + bank_archived_cases,
                 search_skip_keys, health_obs, health_labels, health_captcha, pres_stats,
-                queue_data=data, retry_only=retry_only,
+                queue_data=data, retry_only=retry_only, pilot=pres_pilot,
             )
+            if pres_pilot:
+                tech_report.update(**captcha_searches.snapshot())
             if pres_finds:
                 archived_before_pres = len(archived_cases)
                 cases, pres_changes, pres_discovered = link_cassation_cases(
@@ -4504,7 +4520,7 @@ def main_json():
     appeal_search_gated_now: set[str] = set()
 
     for _ap_i, _ap_court in enumerate(APPEAL_COURTS, 1):
-        _ap_pilot = captcha_pilot if appeal_captcha.enabled_for(_ap_court) else None
+        _ap_pilot = captcha_searches.get(_ap_court)
         if _ap_pilot:
             # Вспомогательный дослинк не запускает второй поиск за капчей.
             appeal_search_gated_now.add(_ap_court.domain)
@@ -4514,7 +4530,7 @@ def main_json():
             appeal_search_gated_now.add(_ap_court.domain)
             if _ap_pilot:
                 _ap_pilot.skip('skipped_retry_only')
-                tech_report.update(appeal_captcha=_ap_pilot.value)
+                tech_report.update(**captcha_searches.snapshot())
             continue
         _ap_tag = f"[{_ap_i}/{len(APPEAL_COURTS)}] " if len(APPEAL_COURTS) > 1 else ""
         hk = _appeal_health_key(_ap_court)
@@ -4537,7 +4553,7 @@ def main_json():
         if hk in search_skip_keys:
             if _ap_pilot:
                 _ap_pilot.skip('skipped_today')
-                tech_report.update(appeal_captcha=_ap_pilot.value)
+                tech_report.update(**captcha_searches.snapshot())
             log.info(
                 f"Поиск апелляции {_ap_tag}({shorten_court_name(_ap_court.name)}): "
                 f"пропущен — удался ранее сегодня (дочитка слота)"
@@ -4550,9 +4566,9 @@ def main_json():
         )
         if _ap_pilot:
             search_html = _ap_pilot.search(_ap_court)
-            tech_report.update(appeal_captcha=_ap_pilot.value)
+            tech_report.update(**captcha_searches.snapshot())
             health_labels[hk] = f"Апелляция ({_ap_court.name})"
-            log.info("Капча апелляции ХМАО: %s; попыток %s/3; причина %s",
+            log.info("Капча апелляции %s: %s; попыток %s/3; причина %s", _ap_court.name,
                      _ap_pilot.value['status'], len(_ap_pilot.value['attempts']),
                      _ap_pilot.value.get('reason', '—'))
             if not search_html:
@@ -4762,9 +4778,11 @@ def main_json():
     # персистим, но в дайджест/push не отдаём, дальше split_archived_json
     # отправит их в архив этим же прогоном.
     fi_discovered_resolved: list[dict] = []
-    # Автопоиск — только по судам без капчи (search_gated=True исключаются:
-    # их дела заводит импортёр, карточки мониторятся ниже через fi_court_map).
+    # Закрытые суды подключаются только узким разрешением капчи своего региона.
+    # Ручной импорт и вспомогательные поиски сохраняют прежние ограничения.
     enabled_courts = courts_for_search()
+    enabled_courts += [c for c in FIRST_INSTANCE_COURTS
+                      if captcha_searches.get(c) and c not in enabled_courts]
     log_phase(5, 9, f"Поиск новых дел: {len(enabled_courts)} судов 1-й инстанции")
 
     # Индекс существующих cases по id — нужен для промоушена М-записей
@@ -4827,12 +4845,18 @@ def main_json():
     for court_idx, court in enumerate(intake_courts, 1):
         court_tag = f"[{court_idx}/{len(intake_courts)}]"
         health_key = fi_health_key(court)
+        _fi_pilot = captcha_searches.get(court)
+        if _fi_pilot and _fi_pilot.used:
+            continue
         # Дочитка поисков: выдача суда сегодня уже отдала строки — повторный
         # слот её не запрашивает. Гейт стоит ДО polite_delay (как пре-чеки
         # предохранителя): пропуск не тратит ни каденс, ни HTTP. Вместе с
         # поиском пропускается discovery, но сохранённые кандидаты исков
         # банка дочитываются независимо от сегодняшнего успеха выдачи.
         if retry_only or court in queue_only_courts or health_key in search_skip_keys:
+            if _fi_pilot:
+                _fi_pilot.skip('skipped_retry_only' if retry_only else 'skipped_today')
+                tech_report.update(**captcha_searches.snapshot())
             if court in enabled_courts:
                 fi_search_skipped_today += 1
             log.debug(
@@ -4848,7 +4872,19 @@ def main_json():
         _t_court = time.perf_counter()
         _fi_search_url = court.search_url()
         _fi_search_context = shorten_court_name(court.name)
-        search_html = fetch_page(_fi_search_url, context=_fi_search_context)
+        if _fi_pilot:
+            search_html = _fi_pilot.search(court)
+            tech_report.update(**captcha_searches.snapshot())
+            log.info("Капча %s: %s; попыток %s/3; причина %s", court.name,
+                     _fi_pilot.value['status'], len(_fi_pilot.value['attempts']),
+                     _fi_pilot.value.get('reason', '—'))
+            if not search_html:
+                # Отказ OCR не запрещает чтение известных карточек этого суда.
+                health_obs[health_key] = None
+                consume_bank_candidates(court, [], court_tag)
+                continue
+        else:
+            search_html = fetch_page(_fi_search_url, context=_fi_search_context)
         if not search_html:
             _fi_fail_kind = str(
                 config.FETCH_DIAG.get("kind") or "request_error"
@@ -4917,17 +4953,18 @@ def main_json():
             )
         else:
             _fi_marks = {}
-        mark_last_fetch_semantic(
-            _search_semantic_kind(
-                len(all_rows),
-                captcha=_fi_search_captcha,
-                outage=_fi_search_outage,
-            ),
-            _fi_search_url,
-            context=_fi_search_context,
-            rows=len(all_rows),
-            **_fi_marks,
-        )
+        if not _fi_pilot:
+            mark_last_fetch_semantic(
+                _search_semantic_kind(
+                    len(all_rows),
+                    captcha=_fi_search_captcha,
+                    outage=_fi_search_outage,
+                ),
+                _fi_search_url,
+                context=_fi_search_context,
+                rows=len(all_rows),
+                **_fi_marks,
+            )
         fi_results_by_court.append((court, fi_results))
 
         # Промоушен материала → 2-XXX до фильтра new_fi. Идём по ВСЕМ ролям:
@@ -6034,8 +6071,7 @@ def main_json():
             "run_deadline_seconds": config.RUN_DEADLINE_SECONDS,
             "run_deadline_reached": run_deadline_reached(),
         }
-        if captcha_pilot:
-            captcha_pilot.save_snapshot(health_state)
+        captcha_searches.save(health_state)
         tech_report.accumulate_card_day(health_state, card_report, today.isoformat(),
                                        read_keys=card_refresh.read_keys(),
                                        attempt_count=int(_daily_telemetry.get('attempt_count') or 1))

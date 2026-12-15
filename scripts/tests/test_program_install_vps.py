@@ -800,3 +800,38 @@ def test_narrow_openrouter_route_is_pinned(monkeypatch, tmp_path, value, accepte
         with pytest.raises(m.InstallError):
             m.remote_preflight(fx.document, root=fx.root)
     assert_no_timer_mutation(fx.calls)
+
+
+@pytest.mark.parametrize('region,line,accepted', [
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_ENABLED=1', True),
+    ('hmao', 'CAPTCHA_COURTS=hmao:appeal:oblsud--hmao.sudrf.ru', True),
+    ('tyumen', 'CAPTCHA_COURTS=hmao:appeal:oblsud--hmao.sudrf.ru', False),
+    ('tyumen', 'CAPTCHA_COURTS=', True),
+    ('bashkortostan', 'CAPTCHA_COURTS=bashkortostan:cassation:6kas.sudrf.ru\nOPENROUTER_API_KEY=synthetic', True),
+    ('sverdlovsk_yanao', 'CAPTCHA_COURTS=*', False),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_ENABLED=0', True),
+    ('hmao', 'TYUMEN_FI_CAPTCHA_ENABLED=1', False),
+    ('bashkortostan', 'TYUMEN_FI_CAPTCHA_ENABLED=1', False),
+    ('sverdlovsk_yanao', 'TYUMEN_FI_CAPTCHA_ENABLED=1', False),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_ENABLED=hidden-value', False),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_COURTS=centralny--tum.sudrf.ru,leninsky--tum.sudrf.ru', True),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_COURTS=', True),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_COURTS=*', False),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_COURTS=leninsky--tum.sudrf.ru,hidden-value', False),
+    ('tyumen', 'TYUMEN_FI_CAPTCHA_COURTS=leninsky--tum.sudrf.ru,leninsky--tum.sudrf.ru', False),
+    ('hmao', 'TYUMEN_FI_CAPTCHA_COURTS=centralny--tum.sudrf.ru', False),
+    ('tyumen', 'OPENROUTER_API_KEY=synthetic-credential', True),
+    ('tyumen', "OPENROUTER_API_KEY='hidden-value with space'", False),
+    ('tyumen', 'OPENROUTER_PROXY_URL=http://127.0.0.1:18129', True),
+    ('tyumen', 'OPENROUTER_PROXY_URL=http://example.invalid:18129', False),
+])
+def test_narrow_tyumen_ocr_environment_is_isolated(monkeypatch, tmp_path, region, line, accepted):
+    fx = setup_narrow(monkeypatch, tmp_path)
+    (fx.config / ('env.' + region)).write_text(line + '\n')
+    if accepted:
+        assert m.remote_preflight(fx.document, root=fx.root)['mode'] == 'narrow'
+    else:
+        with pytest.raises(m.InstallError) as error:
+            m.remote_preflight(fx.document, root=fx.root)
+        assert 'hidden-value' not in str(error.value)
+    assert_no_timer_mutation(fx.calls)

@@ -17,7 +17,7 @@ import tempfile
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-from court_monitor import config, captcha_audit
+from court_monitor import config, captcha_audit, captcha_scope
 
 REGIONS = {'hmao': 'ХМАО', 'sverdlovsk_yanao': 'Свердловская область и ЯНАО',
            'bashkortostan': 'Башкортостан', 'tyumen': 'Тюменская область'}
@@ -188,16 +188,23 @@ def parser_snapshot(date):
         for court in courts:
             if court.search_gated or court.search_disabled:
                 manual.append({'name': court.name, 'stage': stage, 'domain': court.domain,
-                               'delo_id': court.delo_id, 'status': 'freshness_not_checked'})
-    day_captcha = health.get('appeal_captcha_day') or {}
-    captcha = captcha_audit.day_summary(
-        [*(day_captcha.get('searches') or []), health.get('appeal_captcha_last_search'), lr.get('appeal_captcha')],
-        config.REGION, date) or captcha_audit.scoped(lr.get('appeal_captcha'), config.REGION, date)
-    if captcha:
-        result['appeal_captcha'] = captcha
-        if captcha.get('accepted'):
-            manual = [x for x in manual if not (
-                x['domain'] == captcha_audit.DOMAIN and x['delo_id'] == 5)]
+                               'delo_id': court.delo_id, 'srv_num': court.srv_num, 'status': 'freshness_not_checked'})
+    for scope in captcha_scope.registry(config.REGION):
+        previous = scope.read(health, '_day')
+        current = scope.read(lr)
+        last = scope.read(health, '_last_search')
+        if not (previous or current or last):
+            continue
+        value = captcha_audit.day_summary(
+            [*(previous.get('searches') or []), last, current],
+            config.REGION, date, scope=scope) or captcha_audit.scoped(
+                current, config.REGION, date, scope=scope)
+        if value:
+            scope.put(result, value)
+            if value.get('accepted'):
+                manual = [x for x in manual if not (
+                    x['domain'] == scope.domain and x['delo_id'] == scope.delo_id
+                    and x['srv_num'] == scope.srv_num)]
     result['manual_sources'] = manual
     if read is None or planned is None:
         result['status'] = 'unconfirmed'
@@ -527,12 +534,13 @@ def render_brief(value):
         lines.extend(e(x) for x in problems)
 
     lines.append('\n<b>Капча и пересказы</b>')
-    captcha = captcha_audit.scoped(parser.get('appeal_captcha') or value.get('appeal_captcha'),
-                                   value.get('region'), value.get('date'))
-    if captcha:
+    captchas = _captcha_reports(value)
+    for captcha in captchas:
         period = 'за день' if captcha.get('scope') == 'day' else 'последний поиск'
         outcome = captcha_audit.LABELS.get(captcha.get('status'), 'результат не подтверждён')
-        lines.append(e(f'Капча ({period}): {outcome}.'))
+        label = ('Капча' if captcha_scope.recorded(captcha).bucket == 'appeal_captcha' and len(captchas) == 1
+                 else 'Капча · ' + captcha_audit.court_label(captcha))
+        lines.append(e(f'{label} ({period}): {outcome}.'))
         if captcha.get('executor') == 'github':
             lines.append(e('Распознавание: GitHub Actions. Ожидание исполнителя — '
                            f'{captcha.get("github_wait_seconds", 0):.1f} с.'))
@@ -542,7 +550,7 @@ def render_brief(value):
         lines.append(e(f'Модель капчи: {model}.' + (f' Строк в выдаче — {captcha["rows"]}.' if captcha.get('rows') is not None else '')))
         if captcha_audit.detail(captcha):
             lines.append(e('Причина: ' + captcha_audit.detail(captcha) + '.'))
-    elif value.get('region') == 'hmao':
+    if not captchas and value.get('region') == 'hmao':
         lines.append('Капча: результат за этот день не подтверждён.')
     models = summary_lines(value.get('summaries') or [])
     lines.extend(e(x) for x in models) if models else lines.append('Новых пересказов в этом выпуске не зафиксировано.')
@@ -552,14 +560,27 @@ def render_brief(value):
     return '\n'.join(lines)
 
 
+def _captcha_reports(value):
+    parser = value.get('parser') or {}
+    region, date = value.get('region'), value.get('date')
+    result = []
+    if region not in REGIONS:
+        return result
+    for scope in captcha_scope.registry(region):
+        item = captcha_audit.scoped(scope.read(parser) or scope.read(value),
+                                    region, date, scope=scope)
+        if item:
+            result.append(item)
+    return result
+
+
 def render(value, *, compact=True):
     """Telegram HTML; все динамические поля экранируются до разметки."""
     if compact:
         return render_brief(value)
     e = lambda x: escape(str(x), quote=True)
     parser = value.get('parser') or {}
-    captcha = captcha_audit.scoped(parser.get('appeal_captcha') or value.get('appeal_captcha'),
-                                   value.get('region'), value.get('date'))
+    captchas = _captcha_reports(value)
     publication = value.get('publication') or {}
     digest = value.get('digest') or {}
     push = value.get('push') or {}
@@ -580,7 +601,7 @@ def render(value, *, compact=True):
     failed = failed or digest.get('status') != 'ready' or push.get('status') in ('failed', 'failure')
     failed = failed or group.get('status') in ('failed', 'partial', 'not_configured')
     failed = failed or 'failed' in publication.values() or push.get('status') == 'not_configured'
-    partial = partial or bool(captcha_audit.action(captcha))
+    partial = partial or any(captcha_audit.action(c) for c in captchas)
     icon = '🚨' if failed else '⚠️' if partial or push.get('failed') else '✅'
     region = REGIONS.get(value.get('region'), value.get('region', '?'))
     lines = [f'{icon} <b>{e(region)} · Технический отчёт · {e(value.get("date", "?"))}</b>']
@@ -591,7 +612,7 @@ def render(value, *, compact=True):
         lines.append(f'Завершение: {e(value["finished_at"][11:16])} (Екатеринбург).')
     if parser.get('at'):
         lines.append(f'Снимок парсинга: {e(str(parser["at"]).replace("T", " "))}.')
-    if captcha:
+    for captcha in captchas:
         lines.append('')
         lines.extend(e(x) for x in captcha_audit.lines(captcha))
     read, planned = parser.get('read'), parser.get('planned')
@@ -708,8 +729,7 @@ def render(value, *, compact=True):
         if count or unplanned:
             actions.append(f'проверить реквизиты/источники {label}: требуют проверки — {count}; '
                            f'не удалось назначить чтение — {unplanned} (группы могут пересекаться)')
-    if captcha_audit.action(captcha):
-        actions.append(captcha_audit.action(captcha))
+    actions.extend(captcha_audit.action(c) for c in captchas if captcha_audit.action(c))
     if parser.get('status') == 'unconfirmed':
         actions.append('проверить запуск парсинга')
     if any(x['status'] == 'captcha' for x in bad_sources):

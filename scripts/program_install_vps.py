@@ -326,6 +326,43 @@ ENV_KEYS = {
 }
 
 
+def valid_tyumen_captcha_list(value):
+    """Проверка формата без импорта кода клона. Сам парсер сверяет список с реестром."""
+    domains = value.split(',') if value else []
+    return (len(domains) == len(set(domains))
+            and all(re.fullmatch(r'[a-z0-9]+--tum\.sudrf\.ru', d) for d in domains))
+
+
+def valid_captcha_list(region, value):
+    """Проверка синтаксиса до запуска. Состав судов проверяет реестр парсера."""
+    if not value:
+        return True
+    entries = value.split(',')
+    if len(set(entries)) != len(entries):
+        return False
+    group = re.escape(region) + r':(first_instance|appeal|cassation|presidium):[a-z0-9-]+\.sudrf\.ru'
+    for entry in entries:
+        if entry.startswith('-'):
+            if not re.fullmatch(group + r':[1-9][0-9]*', entry[1:]) or entry[1:].rsplit(':', 1)[0] not in entries:
+                return False
+        elif not re.fullmatch(group, entry):
+            return False
+    return True
+
+
+def captcha_env_keys(region, lines):
+    keys = {'CAPTCHA_COURTS'}
+    if region == 'hmao':
+        keys.update({'HMAO_APPEAL_CAPTCHA_ENABLED', 'CLOUDRU_API_KEY'})
+    if region == 'tyumen':
+        keys.update({'TYUMEN_FI_CAPTCHA_ENABLED', 'TYUMEN_FI_CAPTCHA_COURTS'})
+    # Новый регион получает собственные реквизиты только при явно заданном списке.
+    if region in ('hmao', 'tyumen') or any(
+            re.match(r'^\s*(?:export\s+)?CAPTCHA_COURTS=', line) for line in lines):
+        keys.update({'OPENROUTER_API_KEY', 'OPENROUTER_PROXY_URL'})
+    return keys
+
+
 def systemd_version():
     value = run(['systemctl', '--version']).stdout
     match = re.match(r'^systemd ([0-9]+)(?:\s|$)', value)
@@ -508,7 +545,10 @@ def validate_narrow_routing(root, region):
             continue
         if env_file.is_symlink() or not env_file.is_file():
             raise InstallError('Необычный файл окружения территории ' + code)
-        for line in env_file.read_text().splitlines():
+        lines = env_file.read_text().splitlines()
+        allowed_keys = ENV_KEYS | captcha_env_keys(code, lines)
+        selection_seen = False
+        for line in lines:
             stripped = line.strip()
             if not stripped or stripped.startswith('#'):
                 continue
@@ -525,16 +565,20 @@ def validate_narrow_routing(root, region):
             if len(parts) != 1:
                 raise InstallError('Окружение требует ручной проверки: ' + code)
             key, sep, value = parts[0].partition('=')
-            # The installed HMAO-only pilot adds no routing or execution override.
-            allowed_keys = ENV_KEYS | ({'HMAO_APPEAL_CAPTCHA_ENABLED', 'CLOUDRU_API_KEY', 'OPENROUTER_API_KEY', 'OPENROUTER_PROXY_URL'} if code == 'hmao' else set())
+            if key == 'CAPTCHA_COURTS':
+                if selection_seen or not valid_captcha_list(code, value):
+                    raise InstallError('Некорректный список судов. Значение скрыто')
+                selection_seen = True
             if not sep or key not in allowed_keys or (key == 'REGION' and value != code):
                 raise InstallError('Неожиданное окружение территории ' + code + '; значения скрыты')
             if key == 'OPENROUTER_PROXY_URL' and value != 'http://127.0.0.1:18129':
                 raise InstallError('Некорректный маршрут OpenRouter; значения скрыты')
-            if key == 'HMAO_APPEAL_CAPTCHA_ENABLED' and value not in ('0', '1'):
-                raise InstallError('Некорректный флаг пилота ХМАО; значение скрыто')
+            if key in {'HMAO_APPEAL_CAPTCHA_ENABLED', 'TYUMEN_FI_CAPTCHA_ENABLED'} and value not in ('0', '1'):
+                raise InstallError('Некорректный флаг капчи; значение скрыто')
+            if key == 'TYUMEN_FI_CAPTCHA_COURTS' and not valid_tyumen_captcha_list(value):
+                raise InstallError('Некорректный список судов Тюмени. Значение скрыто')
             if key in {'CLOUDRU_API_KEY', 'OPENROUTER_API_KEY'} and (not value or any(char.isspace() or ord(char) < 32 or ord(char) == 127 for char in value)):
-                raise InstallError('Некорректный ключ провайдера ХМАО; значение скрыто')
+                raise InstallError('Некорректный ключ провайдера; значение скрыто')
     if (root / REPOSITORIES[region] / 'REGION').read_text().strip() != region:
         raise InstallError('Не подтверждён фактический регион VPS')
 

@@ -45,6 +45,7 @@ def model(answer='00444', **changes):
 
 @pytest.fixture
 def env(monkeypatch, tmp_path):
+    monkeypatch.delenv('CAPTCHA_COURTS', raising=False)
     monkeypatch.setenv('HMAO_APPEAL_CAPTCHA_ENABLED', '1')
     monkeypatch.setenv('CLOUDRU_API_KEY', 'private-test-key')
     monkeypatch.setenv('OPENROUTER_API_KEY', 'private-openrouter-key')
@@ -454,7 +455,10 @@ def run_search_loop(p, *, retry=False, skip=False):
     main = next(n for n in source.body if isinstance(n, ast.FunctionDef) and n.name == 'main_json')
     loop = next(n for n in main.body if isinstance(n, ast.For) and ast.unparse(n.target) == '(_ap_i, _ap_court)')
     seen = []
-    env = dict(vars(runs), APPEAL_COURTS=[COURT, COURT], captcha_pilot=p, retry_only=retry,
+    searches = pilot.Searches({})
+    if p:
+        searches.pilots = {p.scope.key: p}
+    env = dict(vars(runs), APPEAL_COURTS=[COURT, COURT], captcha_searches=searches, retry_only=retry,
                appeal_search_gated_now=set(), health_obs={}, health_labels={}, health_captcha={},
                search_skip_keys={runs._appeal_health_key(COURT)} if skip else set(),
                csv_existing=[], csv_active_count=0, appeal_new_cases_csv=[], appeal_fi_numbers={},
