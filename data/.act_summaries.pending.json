@@ -6305,8 +6305,40 @@
     },
     "source_hash": "bc052e073f21a998c76efcb085d8375c0fe8e5c826774cd981494013eecae815",
     "created_at": "2026-12-15T02:57:22+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "ready",
+    "executor": "local",
+    "retry_after": "2026-12-16T03:45:40+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "bc052e073f21a998c76efcb085d8375c0fe8e5c826774cd981494013eecae815",
+      "raw_chars": 25360,
+      "prepared_chars": 25360,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26805815&case_uid=8126a11e-4bbd-4ea5-bd00-6a01b425a7db&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-15T02:39:46+00:00",
+      "case_number": "33-5494/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 50812,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "refusal_rechecked": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "fallback": false,
+    "cached": false,
+    "updated_at": "2026-12-15T03:45:40+00:00",
+    "summary": "Апелляционный суд признал недоказанным существенное заблуждение поручителя, так как договор подписан лично Е.И. в «Сбербанк Онлайн» после авторизации по её логину, паролю и СМС-коду, а факты внесения заемщиком платежей и отсутствие в уголовном деле данных о причастности сотрудников банка к угрозам не подтверждают версию о принуждении. Несоответствие показаний поручителя в гражданском и уголовном процессах, а также отсутствие ссылок на незнание условий договора исключают основания для признания сделки недействительной по ст. 178 ГК РФ."
   }
 }
