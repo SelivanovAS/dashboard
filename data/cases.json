@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T07:57:21+05:00",
+  "updated_at": "2026-12-15T08:34:52+05:00",
   "cases": [
     {
       "id": "М-11297/2026",
@@ -1358,11 +1358,11 @@
             "posted_at": "16.11.2026"
           }
         ],
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0007-01-2026-006448-25",
-        "act_absent_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-3087/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -28671,13 +28671,13 @@
         "judicial_uid": "86RS0004-01-2026-016307-95",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-7445/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-08",
+        "writ_checked_at": "2026-12-15",
         "act_absent_checked_at": "2026-11-18",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-08",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "19.10.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -28808,7 +28808,7 @@
         "link": "27342125|b24dedc4-6665-4eb3-a641-60e0a8c15993",
         "act_published": false,
         "act_date": "",
-        "appellant": "",
+        "appellant": "Истец",
         "events": [
           {
             "date": "11.12.2026",
@@ -28820,7 +28820,9 @@
         ],
         "judicial_uid": "86RS0004-01-2026-016307-95",
         "last_checked_at": "2026-12-15",
-        "act_absent_checked_at": "2026-12-15"
+        "act_absent_checked_at": "2026-12-15",
+        "appellant_is_bank": true,
+        "appellant_status": "Истец"
       },
       "initial_bank_role": "Истец",
       "import": {
@@ -72201,7 +72203,7 @@
         "judicial_uid": "86RS0007-01-2026-004611-07",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2283/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -72209,10 +72211,10 @@
         "decision_date": "28.09.2026",
         "termination_date": "28.09.2026",
         "writ_expected": false,
-        "writ_checked_at": "2026-12-08",
-        "act_absent_checked_at": "2026-12-08",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-08",
+        "fi_act_checked_at": "2026-12-15",
         "events": [
           {
             "date": "24.08.2026",
@@ -72255,10 +72257,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-22",
       "attempt_count": 1,
-      "attempt_day": "2026-12-08",
-      "last_attempt_at": "2026-12-08T12:07:06"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "rdj--hmao.sudrf.ru|1540005|1|2-656/2026|2026-10-02": {
       "status": "waiting",
@@ -73074,7 +73076,7 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0007-01-2026-000511-85",
         "result_date": "",
         "resolved_emitted": true,
@@ -73082,10 +73084,10 @@
         "decision_date": "23.09.2026",
         "termination_date": "23.09.2026",
         "writ_expected": false,
-        "writ_checked_at": "2026-12-08",
-        "act_absent_checked_at": "2026-12-08",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-08",
+        "fi_act_checked_at": "2026-12-15",
         "events": [
           {
             "date": "05.08.2026",
@@ -73167,10 +73169,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_count": 2,
-      "attempt_day": "2026-12-08",
-      "last_attempt_at": "2026-12-08T16:07:29"
+      "next_check_at": "2026-12-22",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-8970/2026|2026-09-30": {
       "status": "waiting",
@@ -101609,9 +101611,9 @@
       },
       "policy_version": 2,
       "next_check_at": "2026-12-11",
-      "attempt_count": 2,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T16:08:49"
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "berezovo--hmao.sudrf.ru|1540005|1|2-223/2026|2026-07-31": {
       "status": "waiting",
@@ -121698,13 +121700,13 @@
         "judicial_uid": "86RS0004-01-2026-016307-95",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-7445/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-08",
+        "writ_checked_at": "2026-12-15",
         "act_absent_checked_at": "2026-11-18",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-08",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "19.10.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -121829,10 +121831,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_count": 1,
+      "next_check_at": "2026-12-22",
+      "attempt_count": 2,
       "attempt_day": "2026-12-15",
-      "last_attempt_at": "2026-12-15T07:38:20"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surgray--hmao.sudrf.ru|1540005|1|2-687/2026|2026-11-06": {
       "status": "waiting",
@@ -122724,13 +122726,13 @@
         "judicial_uid": "86RS0007-01-2026-005013-62",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-09",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2459/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-09",
-        "act_absent_checked_at": "2026-12-09",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-09",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "09.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -122828,10 +122830,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-22",
       "attempt_count": 1,
-      "attempt_day": "2026-12-09",
-      "last_attempt_at": "2026-12-09T07:25:12"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9731/2026|2026-10-28": {
       "status": "waiting",
@@ -123709,8 +123711,8 @@
         "filing_date": "01.10.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Изготовлено мотивированное решение в окончательной форме. 15:02. 07.12.2026",
-        "event_date": "24.11.2026",
+        "last_event": "Отправка копии заочного решения ответчику (истцу). 09:28. 11.12.2026",
+        "event_date": "11.12.2026",
         "hearing_date": "10.11.2026",
         "hearing_time": "11:00",
         "link": "285874335|3ef992c3-e976-4015-b030-6f32e3b77ffd",
@@ -123719,11 +123721,11 @@
         "judicial_uid": "86RS0004-01-2026-019407-10",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-10",
-        "writ_checked_at": "2026-12-10",
-        "act_absent_checked_at": "2026-12-10",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-10",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9007/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.11.2026",
@@ -123797,6 +123799,13 @@
             "text": "Изготовлено мотивированное решение в окончательной форме. 15:02. 07.12.2026",
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "07.12.2026"
+          },
+          {
+            "date": "11.12.2026",
+            "time": "09:28",
+            "text": "Отправка копии заочного решения ответчику (истцу). 09:28. 11.12.2026",
+            "name": "Отправка копии заочного решения ответчику (истцу)",
+            "posted_at": "11.12.2026"
           }
         ]
       },
@@ -123810,10 +123819,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_day": "2026-12-10",
+      "next_check_at": "2026-12-22",
+      "attempt_day": "2026-12-15",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-10T08:21:38"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "langepas--hmao.sudrf.ru|1540005|1|2-664/2026|2026-11-10": {
       "status": "complete",
@@ -128543,13 +128552,13 @@
         "judicial_uid": "86RS0007-01-2026-005662-55",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2740/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "13.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -128625,10 +128634,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-22",
       "attempt_count": 1,
-      "attempt_day": "2026-12-11",
-      "last_attempt_at": "2026-12-11T08:18:06"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "megion--hmao.sudrf.ru|1540005|1|2-1199/2026|2026-11-13": {
       "status": "waiting",
@@ -129366,11 +129375,11 @@
             "posted_at": "16.11.2026"
           }
         ],
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0007-01-2026-006448-25",
-        "act_absent_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-3087/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -129388,10 +129397,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-5607/2026|2026-11-16": {
       "status": "waiting",
@@ -129645,8 +129654,8 @@
         "filing_date": "17.09.2026",
         "status": "Решено",
         "result": "Передано по подсудности, подведомственности",
-        "last_event": "Судебное заседание. 10:00. Зал судебного заседания 505. Дело передано на рассмотрение другого суда. 22.10.2026",
-        "event_date": "13.11.2026",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 15:05. 14.12.2026",
+        "event_date": "14.12.2026",
         "hearing_date": "13.11.2026",
         "hearing_time": "10:00",
         "link": "283178101|a85baa42-e6c0-4003-ab48-6b5ebac2403f",
@@ -129655,13 +129664,13 @@
         "judicial_uid": "86RS0004-01-2026-018384-72",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8478/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "13.11.2026",
@@ -129721,6 +129730,13 @@
             "place": "Зал судебного заседания 505",
             "result_event": "Дело передано на рассмотрение другого суда",
             "posted_at": "22.10.2026"
+          },
+          {
+            "date": "14.12.2026",
+            "time": "15:05",
+            "text": "Дело сдано в отдел судебного делопроизводства. 15:05. 14.12.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "14.12.2026"
           }
         ]
       },
@@ -129734,10 +129750,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-22",
+      "attempt_day": "2026-12-15",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10122/2026|2026-11-13": {
       "status": "waiting",
@@ -129870,13 +129886,13 @@
         "judicial_uid": "86RS0004-01-2026-018043-28",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8295/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "13.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -129951,10 +129967,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_day": "2026-12-11",
+      "next_check_at": "2026-12-22",
+      "attempt_day": "2026-12-15",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-11T07:23:40"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8584/2026|2026-11-09": {
       "status": "waiting",
@@ -130550,14 +130566,14 @@
             "status": "Выдан"
           }
         ],
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0004-01-2026-012228-13",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -130632,10 +130648,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_day": "2026-12-15",
-      "attempt_count": 1,
-      "last_attempt_at": "2026-12-15T07:38:20"
+      "attempt_count": 2,
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovray--hmao.sudrf.ru|1540005|1|9-182/2026|2026-11-18": {
       "status": "waiting",
@@ -130714,9 +130730,9 @@
       },
       "policy_version": 2,
       "next_check_at": "2026-12-04",
-      "attempt_count": 2,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T16:08:49"
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "langepas--hmao.sudrf.ru|1540005|1|2-635/2026|2026-11-18": {
       "status": "waiting",
@@ -131766,14 +131782,14 @@
         "judicial_uid": "86RS0007-01-2026-006440-49",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-3079/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
         "accepted_emitted": true,
-        "act_absent_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "19.11.2026",
@@ -131837,10 +131853,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surgray--hmao.sudrf.ru|1540005|1|2-2565/2026|2026-11-17": {
       "status": "waiting",
@@ -131864,11 +131880,11 @@
         "judicial_uid": "86RS0004-01-2026-011761-56",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "17.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -131920,10 +131936,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "bel--hmao.sudrf.ru|1540005|1|2-518/2026|2026-11-18": {
       "status": "complete",
@@ -132166,8 +132182,8 @@
       "policy_version": 2,
       "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3562/2026|2026-11-20": {
       "status": "waiting",
@@ -132430,14 +132446,14 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0002-01-2026-007742-94",
         "material_number": "М-5334/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -132522,10 +132538,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-7536/2026|2026-11-20": {
       "status": "waiting",
@@ -132657,8 +132673,8 @@
       "policy_version": 2,
       "next_check_at": "2026-12-15",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10891/2026|2026-11-18": {
       "status": "complete",
@@ -132818,11 +132834,11 @@
         "judicial_uid": "86RS0004-01-2026-020464-40",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9389/2026",
         "accepted_pending_emit": false,
         "decision_date": "23.11.2026",
@@ -132899,10 +132915,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_day": "2026-12-14",
+      "next_check_at": "2026-12-16",
+      "attempt_day": "2026-12-15",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "pth--hmao.sudrf.ru|1540005|1|2-795/2026|2026-11-17": {
       "status": "waiting",
@@ -133044,14 +133060,14 @@
         "judicial_uid": "86RS0002-01-2026-008164-89",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-5630/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "23.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -133135,10 +133151,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T12:08:01"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovray--hmao.sudrf.ru|1540005|2|9-2-136/2026|2026-11-18": {
       "status": "waiting",
@@ -133162,11 +133178,11 @@
         "judicial_uid": "86RS0003-02-2026-000661-88",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2-541/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -133244,10 +133260,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T12:08:01"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surgray--hmao.sudrf.ru|1540005|1|2-2336/2026|2026-11-24": {
       "status": "waiting",
@@ -133397,7 +133413,7 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-5093/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -133418,10 +133434,10 @@
             "status": "Выдан"
           }
         ],
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "24.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -133505,10 +133521,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surgray--hmao.sudrf.ru|1540005|1|9-472/2026|2026-11-19": {
       "status": "waiting",
@@ -133532,11 +133548,11 @@
         "judicial_uid": "86RS0005-01-2026-004265-84",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2518/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -133614,10 +133630,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3938/2026|2026-11-24": {
       "status": "waiting",
@@ -133868,8 +133884,8 @@
         "filing_date": "06.10.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Принятие судебного постановления в порядке упрощенного производства. 12:25. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 12.10.2026",
-        "event_date": "26.11.2026",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 10:08. 14.12.2026",
+        "event_date": "14.12.2026",
         "hearing_date": "",
         "hearing_time": "",
         "link": "286154230|18e3023f-0f0b-4587-a8f1-a1dd60191540",
@@ -133878,11 +133894,11 @@
         "judicial_uid": "86RS0004-01-2026-019776-67",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9125/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -133931,6 +133947,13 @@
             "result_event": "Вынесено решение по делу",
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "12.10.2026"
+          },
+          {
+            "date": "14.12.2026",
+            "time": "10:08",
+            "text": "Дело сдано в отдел судебного делопроизводства. 10:08. 14.12.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "14.12.2026"
           }
         ]
       },
@@ -133944,10 +133967,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10519/2026|2026-11-25": {
       "status": "waiting",
@@ -133971,11 +133994,11 @@
         "judicial_uid": "72RS0025-01-2025-004966-68",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "25.11.2026",
@@ -134041,10 +134064,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_day": "2026-12-14",
+      "next_check_at": "2026-12-16",
+      "attempt_day": "2026-12-15",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "pth--hmao.sudrf.ru|1540005|1|2-845/2026|2026-11-24": {
       "status": "complete",
@@ -135645,11 +135668,11 @@
         "judicial_uid": "86RS0004-01-2026-020380-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9329/2026",
         "accepted_pending_emit": false,
         "decision_date": "25.11.2026",
@@ -135726,10 +135749,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-3629/2026|2026-11-24": {
       "status": "waiting",
@@ -135964,16 +135987,16 @@
         "link": "275894683|1dc48f8f-0101-4f82-8ae8-3157ee1bd813",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005744-74",
         "material_number": "М-3955/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -136066,10 +136089,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-7673/2026|2026-11-27": {
       "status": "waiting",
@@ -136201,11 +136224,11 @@
         "judicial_uid": "86RS0004-01-2026-022480-06",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-10345/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -136283,10 +136306,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-15",
-      "attempt_day": "2026-12-14",
+      "next_check_at": "2026-12-16",
+      "attempt_day": "2026-12-15",
       "attempt_count": 1,
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "megion--hmao.sudrf.ru|1540005|1|2-1234/2026|2026-11-26": {
       "status": "waiting",
@@ -137518,11 +137541,11 @@
         "judicial_uid": "86RS0004-01-2026-020541-03",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9417/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -137597,10 +137620,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10855/2026|2026-11-27": {
       "status": "waiting",
@@ -137624,13 +137647,13 @@
         "judicial_uid": "86RS0004-01-2026-019385-76",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8985/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -137706,10 +137729,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|9-2052/2026|2026-11-23": {
       "status": "waiting",
@@ -137733,11 +137756,11 @@
         "judicial_uid": "86RS0004-01-2026-019359-57",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-8959/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -137787,10 +137810,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9480/2026|2026-10-19": {
       "status": "waiting",
@@ -137933,16 +137956,16 @@
         "link": "279230017|53eb636b-e0e9-410c-86fe-4b7c48972832",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-4970/2026",
         "accepted_pending_emit": false,
         "judicial_uid": "86RS0002-01-2026-007195-86",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -138027,10 +138050,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "megion--hmao.sudrf.ru|1540005|1|2-1323/2026|2026-11-30": {
       "status": "waiting",
@@ -138259,11 +138282,11 @@
         "judicial_uid": "86RS0008-01-2026-000129-14",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "01.12.2026",
@@ -138394,10 +138417,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_count": 1,
+      "next_check_at": "2026-12-16",
+      "attempt_count": 2,
       "attempt_day": "2026-12-15",
-      "last_attempt_at": "2026-12-15T07:38:20"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "pth--hmao.sudrf.ru|1540005|1|2-902/2026|2026-12-03": {
       "status": "complete",
@@ -138437,6 +138460,12 @@
         "writ_awaited_since": "2027-01-19",
         "default_judgment": true,
         "motivirovka_date": "03.12.2026",
+        "act_detected_at": "2026-12-15",
+        "act_notification_kind": "new_publication",
+        "act_text": "ЗАОЧНОЕ РЕШЕНИЕ\n\nИменем Российской Федерации\n\n03.12.2026 город Пыть-Ях\n\nПыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в составе председательствующего судьи Котельникова А.У., при секретаре Тимощенко И.А., рассмотрев в открытом судебном заседании гражданское дело по исковому заявлению ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество,\n\nу с т а н о в и л :\n\nПАО «Сбербанк России» обратилось в суд с вышеуказанным иском, обосновывая требования тем, что 27.11.2023 между Банком и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого заемщику предоставлен кредит в размере 4 000 000,00 руб. под 17,1 % годовых сроком на 360 месяцев. Кредит предоставлен на приобретение квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, В обеспечение исполнения обязательств по кредитному договору приобретенная квартира передана Банку в залог. Согласно условиям кредитного договора погашение кредита осуществляется ежемесячными аннуитетными платежами, одновременно с которыми заемщик обязана уплачивать проценты за пользование кредитом. За несвоевременное внесение ежемесячного платежа в счет погашения основного долга и уплаты процентов предусмотрено начисление неустойки. Обязательства заемщика считаются исполненными после возврата всей суммы кредита, уплаты процентов, неустойки и возмещения расходов, связанных со взысканием задолженности. Банк свои обязательства по кредитному договору исполнил, предоставив заемщику предусмотренную договором сумму кредита, однако Баташова З.М. принятые на себя обязательства надлежащим образом не исполняла, неоднократно нарушала установленные сроки внесения платежей в счет погашения основного долга и процентов за пользование кредитом, в результате чего образовалась просроченная задолженность. В связи с допущенной просрочкой Банк направил ответчику требования о досрочном возврате всей суммы кредита, уплате начисленных процентов и неустойки, а также о расторжении кредитного договора, которые оставлены без исполнения. Задолженность по кредитному договору за период с 27.02.2026 по 17.09.2026 составляет 5 413 422,66 руб., в том числе просроченный основной долг - 3 989 629,04 руб., просроченные проценты - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nСсылаясь на существенное нарушение ответчиком условий кредитного договора, ПАО «Сбербанк России» с учетом заявления об исправлении описок, допущенных в просительной части искового заявления, поступившего в суд 23.10.2026, просит расторгнуть кредитный договор № 73660997 от 27.11.2023, взыскать с Баташовой З.М. задолженность в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб.\n\nКроме того, истец просит взыскать с Баташовой З.М. проценты по ставке 17,1 % годовых, начисляемые на остаток задолженности по основному долгу в размере 3 989 629,04 руб., начиная с 18.09.2026 до дня вступления решения суда о расторжении кредитного договора в законную силу, а также обратить взыскание на заложенную квартиру, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, установив начальную продажную цену имущества в размере 3 308 800,00 руб.\n\nНа основании ст. 233 и ч. 4 ст. 167 Гражданского процессуального кодекса Российской Федерации дело рассмотрено в порядке заочного производства в отсутствие сторон, извещенных о месте и времени судебного разбирательства в установленном порядке.\n\nИсследовав материалы дела, суд приходит к следующим выводам.\n\nИз положений ст. 309, 310 Гражданского кодекса Российской Федерации следует, что обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства и требованиями закона, односторонний отказ от исполнения обязательства не допускается.\n\nПункт 1 статьи 810 Гражданского кодекса Российской Федерации предусматривает обязанность заемщика возвратить полученную сумму займа в срок и порядке, которые предусмотрены договором займа.\n\nСогласно пункту 1 статьи 809, пункта 1 статьи 819 Гражданского кодекса Российской Федерации займодавец имеет право на получение с заемщика процентов на сумму займа в размере и в порядке, определенных договором.\n\nПункт 2 статьи 811 Гражданского кодекса Российской Федерации разрешает заимодавцу в случае нарушения заемщиком срока установленного для возврата очередной части займа потребовать досрочного возврата всей оставшейся суммы займа с причитающимися процентами.\n\nВ судебном заседании установлено, что 27.11.2023 между ПАО «Сбербанк России» и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого Банк обязался предоставить кредит на приобретение готового жилья, а заемщик обязалась возвратить полученные денежные средства и уплатить проценты за пользование ими (л.д. 36-39).\n\nВ соответствии с п. 1 кредитного договора сумма кредита составила 4 000 000,00 руб. Согласно п. 2 кредитного договора договор вступает в силу с даты его подписания сторонами и действует до полного исполнения ими принятых обязательств, при этом срок возврата кредита установлен по истечении 360 месяцев с даты его фактического предоставления.\n\nВ соответствии с п. 4 кредитного договора процентная ставка за пользование кредитом установлена в размере 17,1 % годовых. При расторжении (прекращении действия) договора об обслуживании пакета услуг «Домклик Плюс» либо отсутствии платы за его обслуживание предусмотрена возможность увеличения процентной ставки на один процентный пункт.\n\nСогласно п. 7 кредитного договора погашение задолженности осуществляется посредством внесения 360 ежемесячных аннуитетных платежей. Платежной датой определено 27-е число каждого месяца, начиная с 27.12.2023.\n\nВ силу п. 9 кредитного договора погашение кредита осуществляется в соответствии с Общими условиями кредитования путем перечисления денежных средств со счета заемщика или третьего лица, открытого у Банка.\n\nПунктом 13 кредитного договора предусмотрено, что за несвоевременное перечисление платежа в счет погашения кредита и (или) уплаты процентов за пользование кредитом заемщик уплачивает неустойку в размере 15 % годовых, начисляемую на сумму просроченного платежа за период со дня, следующего за установленной договором датой исполнения обязательства, по день погашения просроченной задолженности включительно. За несвоевременное страхование (возобновление страхования) заложенного имущества предусмотрено начисление неустойки в размере половины установленной договором процентной ставки на остаток задолженности по кредиту за соответствующий период нарушения обязательства.\n\nВ соответствии с п. 12 кредитного договора кредит предоставлен для приобретения квартиры, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, и оплаты иных неотделимых улучшений.\n\nСогласно представленным истцом документам общая площадь квартиры составляет 48 кв. м, кадастровый номер объекта недвижимости 86:15:0101012:1412.\n\nВ силу п. 11 кредитного договора в обеспечение своевременного и полного исполнения обязательств заемщик обязалась предоставить Банку в залог объект недвижимости, указанный в п. 12 кредитного договора. Залоговая стоимость объекта недвижимости определяется в размере 90 % его стоимости, установленной в соответствии с отчетом об оценке либо допустимой стоимостью объекта недвижимости, рассчитанной Банком.\n\nПАО «Сбербанк России» принятые на себя обязательства исполнило в полном объеме, предоставив Баташовой З.М. кредит в размере 4 000 000,00 руб., что подтверждается заявлением заемщика на зачисление кредита от 27.11.2023, справкой о зачислении кредитных денежных средств и сведениями о движении задолженности по кредитному договору. Денежные средства зачислены на счет заемщика 27.11.2023, кредиту присвоен ссудный счет\n\nКак следует из представленного Банком расчета задолженности, 25.06.2024 Баташовой З.М. предоставлены ипотечные каникулы, в связи с чем условия исполнения обязательств по кредитному договору изменены.\n\n11.08.2025 между сторонами заключено дополнительное соглашение № 1 к кредитному договору, которым определен размер задолженности на дату реструктуризации в сумме 4 654 912,07 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 632 933,51 руб., признанная заемщиком неустойка - 32 349,52 руб. (л.д. 24-26).\n\nУказанным соглашением заемщику предоставлены отсрочка погашения основного долга с 27.08.2025 по 27.01.2026 и отсрочка погашения начисляемых процентов с 12.08.2025 по 27.01.2026 с установлением минимального ежемесячного платежа в размере 10 % от суммы начисленных процентов на дату платежа. Согласно согласованному сторонами графику платежей от 11.08.2025 начиная с 27.02.2026 размер ежемесячного платежа составляет 62 659,14 руб.\n\nИз истории погашений по кредитному договору следует, что Баташовой З.М. внесены денежные средства в общей сумме 624 955,75 руб., из которых 10 370,96 руб. направлено на погашение основного долга, 591 663,91 руб. - на уплату процентов, 22 920,88 руб. - на погашение неустойки. Последний платеж в размере 7 103,88 руб. произведен 11.02.2026.\n\nНачиная с 27.02.2026 ответчик предусмотренные графиком платежи не вносила, вследствие чего образовалась просроченная задолженность.\n\nВ связи с нарушением заемщиком условий кредитного договора Банком выставлены требования от 03.08.2026 о досрочном возврате всей оставшейся суммы кредита, уплате процентов и неустойки в срок не позднее 02.09.2026, содержащие также предложение о расторжении кредитного договора.\n\nСогласно представленному Банком расчету задолженность по кредитному договору по состоянию на 17.09.2026 составляет 5 413 422,66 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nПроверяя представленный истцом расчет, суд установил, что остаток основного долга составляет 4 000 000,00 руб. - 10 370,96 руб. = 3 989 629,04 руб. и соответствует размеру основного долга, согласованному сторонами при реструктуризации задолженности.\n\nСогласно приложению № 3 к расчету задолженности размер процентов, вынесенных на просрочку с учетом операций по реструктуризации, составляет 1 978 155,89 руб., сумма погашений и иных операций, уменьшающих задолженность составляет 606 586,81 руб. Остаток задолженности по процентам составляет 1 371 569,08 руб. (л.д. 33-34).\n\nСовокупный остаток задолженности по неустойкам, отраженный в приложениях № 2, 3, 5 и 6 к расчету задолженности, составляет 532,49 руб. + 17 869,43 руб. + 1 978,42 руб. + 31 844,20 руб. = 52 224,54 руб.\n\nТаким образом, общий размер задолженности составляет 3 989 629,04 руб. + 1 371 569,08 руб. + 52 224,54 руб. = 5 413 422,66 руб.\n\nУчитывая размер неисполненного обязательства, характер и продолжительность допущенных ответчиком нарушений, суд не усматривает явной несоразмерности начисленной неустойки последствиям нарушения обязательства и оснований для ее уменьшения в соответствии со статьей 333 Гражданского кодекса Российской Федерации.\n\nУстановив факт надлежащего исполнения Банком обязательств по предоставлению кредита и систематического нарушения Баташовой З.М. сроков возврата кредита и уплаты процентов, суд приходит к выводу о наличии оснований для досрочного взыскания с ответчика задолженности по кредитному договору № 73660997 от 27.11.2023 в установленном судом размере.\n\nПо смыслу пункта 2 статьи 450 Гражданского кодекса Российской Федерации существенное нарушение договора одной из сторон является основанием для его расторжения по решению суда по требованию другой стороны.\n\nДлительное неисполнение Баташовой З.М. обязательств по возврату кредита и уплате процентов, в том числе после предоставления ипотечных каникул и реструктуризации задолженности, лишило Банк возможности получать причитающиеся ему денежные средства в согласованные сторонами сроки. Допущенное ответчиком нарушение условий кредитного договора суд признает существенным.\n\nПри установленных обстоятельствах требование Банка о расторжении кредитного договора № 73660997 от 27.11.2023 подлежит удовлетворению.\n\nПо смыслу пункта 1 статьи 809, пункта 1 статьи 819 и пункта 3 статьи 453 Гражданского кодекса Российской Федерации до вступления в законную силу решения суда о расторжении кредитного договора обязанность заемщика по уплате процентов за пользование кредитом сохраняется в соответствии с действующими условиями договора.\n\nПоскольку обязательства по возврату кредита ответчиком не исполнены, требование Банка о взыскании процентов за пользование кредитом по ставке 17,1 % годовых, начисляемых на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно, подлежит удовлетворению.\n\nРазрешая требование об обращении взыскания на заложенное имущество, суд исходит из следующего.\n\nСогласно пункту 1 статьи 348 Гражданского кодекса Российской Федерации взыскание на заложенное имущество для удовлетворения требований залогодержателя может быть обращено в случае неисполнения или ненадлежащего исполнения должником обеспеченного залогом обязательства.\n\nВ соответствии с пунктом 1 статьи 77 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» жилое помещение, приобретенное либо построенное полностью или частично с использованием кредитных средств банка или иной кредитной организации либо средств целевого займа, предоставленного другим юридическим лицом на приобретение или строительство указанного жилого помещения, находится в залоге с момента государственной регистрации ипотеки в Едином государственном реестре недвижимости.\n\nИз выписки из Единого государственного реестра недвижимости от 04.08.2026 № КУВИ-001/2026-104544681 следует, что Баташова З.М. является собственником квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, Право собственности ответчика и ипотека в силу закона в пользу ПАО «Сбербанк России» зарегистрированы 28.11.2023 (л.д. 66-69).\n\nВ силу пункта 5 статьи 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», если договором об ипотеке не предусмотрено иное, обращение взыскания на имущество, заложенное для обеспечения обязательства, исполняемого периодическими платежами, допускается при систематическом нарушении сроков их внесения, то есть при нарушении сроков внесения платежей более чем три раза в течение 12 месяцев, предшествующих дате обращения в суд или дате направления уведомления об обращении взыскания на заложенное имущество во внесудебном порядке, даже при условии, что каждая просрочка незначительна.\n\nСудом установлено, что в течение двенадцати месяцев, предшествовавших обращению Банка в суд, Баташова З.М. более трех раз нарушила сроки внесения ежемесячных платежей. Продолжительность просрочки превышает три месяца, размер задолженности превышает рыночную стоимость заложенного имущества.\n\nУказанные обстоятельства исключают признание допущенного нарушения крайне незначительным, а требований залогодержателя - явно несоразмерными стоимости заложенного имущества. Основания для отказа в обращении взыскания на заложенное имущество, предусмотренные статьей 348 Гражданского кодекса Российской Федерации и статьей 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», отсутствуют.\n\nЗапреты на совершение регистрационных действий в отношении квартиры, установленные судебными приставами-исполнителями после государственной регистрации ипотеки в пользу Банка, не прекращают ипотеку и не препятствуют обращению взыскания на заложенное имущество.\n\nПри таких обстоятельствах требование Банка об обращении взыскания на принадлежащую Баташовой З.М. квартиру подлежит удовлетворению с определением в соответствии с пунктом 1 статьи 56 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» способа ее реализации путем продажи с публичных торгов.\n\nПо смыслу подпункта 4 пункта 2 статьи 54 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» при определении начальной продажной цены заложенного имущества на основании отчета оценщика она устанавливается в размере 80 % рыночной стоимости имущества.\n\nСогласно заключению ООО «Мобильный оценщик» № 2-260622-3131506 от 22.06.2026 рыночная стоимость заложенной квартиры составляет 4 136 000,00 руб. (л.д. 54-57). Заключение содержит характеристики объекта оценки, сведения об объектах-аналогах и примененных корректировках. Доказательств иной рыночной стоимости имущества суду не представлено.\n\nТаким образом, начальная продажная цена заложенной квартиры подлежит установлению в размере 3 308 800,00 руб. (4 136 000,00 руб. * 80 %).\n\nВ соответствии с частью 1 статьи 98 Гражданского процессуального кодекса Российской Федерации с Баташовой З.М. в пользу ПАО «Сбербанк России» подлежат взысканию расходы по уплате государственной пошлины, подтвержденные платежным поручением № 182232 от 01.10.2026 (л.д. 13).\n\nНа основании изложенного, руководствуясь статьями 194 - 199, 235 Гражданского процессуального кодекса Российской Федерации, суд\n\nр е ш и л :\n\nисковые требования ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество удовлетворить.\n\nРасторгнуть кредитный договор № 73660997 от 27.11.2023, заключенный между ПАО «Сбербанк России» и Баташовой Заремой Махмудовной.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» задолженность по кредитному договору № 73660997 от 27.11.2023 за период с 27.02.2026 по 17.09.2026 в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб., всего взыскать 5 515 316,66 руб.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» проценты за пользование кредитом по ставке 17,1 % годовых, начисляемые на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно.\n\nОбратить взыскание на принадлежащее Баташовой Зареме Махмудовне на праве собственности заложенное недвижимое имущество - квартиру общей площадью 48 кв. м, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, определив способ реализации заложенного имущества путем продажи с публичных торгов и установив начальную продажную цену в размере 3 308 800,00 руб.\n\nОтветчик вправе подать в Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры заявление об отмене заочного решения суда в течение семи дней со дня вручения ей копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в суд Ханты-Мансийского автономного округа – Югры через Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении заявления об отмене заочного решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешен судом, заочное решение суда может быть обжаловано в апелляционном порядке в течение одного месяца по истечении срока подачи ответчиком заявления об отмене этого решения суда, а в случае, если такое заявление подано, – в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nПредседательствующий подпись А.У. Котельников\n\nКопия верна:\n\nПредседательствующий А.У. Котельников\n\nОригинал решения находится в Пыть-Яхском городском суде\n\nв гражданском деле № 2-902/2026.\n\nРешение не вступило в законную силу.",
+        "act_received_at": "2026-12-15T02:48:50+00:00",
+        "act_source_url": "https://pth--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=286882118&case_uid=aa855591-9c1d-4d62-9eb4-749e3c19efbe&delo_id=1540005&new=0",
+        "act_decision_date": "03.12.2026",
         "events": [
           {
             "date": "19.10.2026",
@@ -138512,13 +138541,7 @@
             "name": "Дело сдано в отдел судебного делопроизводства",
             "posted_at": "04.12.2026"
           }
-        ],
-        "act_detected_at": "2026-12-15",
-        "act_notification_kind": "new_publication",
-        "act_text": "ЗАОЧНОЕ РЕШЕНИЕ\n\nИменем Российской Федерации\n\n03.12.2026 город Пыть-Ях\n\nПыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в составе председательствующего судьи Котельникова А.У., при секретаре Тимощенко И.А., рассмотрев в открытом судебном заседании гражданское дело по исковому заявлению ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество,\n\nу с т а н о в и л :\n\nПАО «Сбербанк России» обратилось в суд с вышеуказанным иском, обосновывая требования тем, что 27.11.2023 между Банком и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого заемщику предоставлен кредит в размере 4 000 000,00 руб. под 17,1 % годовых сроком на 360 месяцев. Кредит предоставлен на приобретение квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, В обеспечение исполнения обязательств по кредитному договору приобретенная квартира передана Банку в залог. Согласно условиям кредитного договора погашение кредита осуществляется ежемесячными аннуитетными платежами, одновременно с которыми заемщик обязана уплачивать проценты за пользование кредитом. За несвоевременное внесение ежемесячного платежа в счет погашения основного долга и уплаты процентов предусмотрено начисление неустойки. Обязательства заемщика считаются исполненными после возврата всей суммы кредита, уплаты процентов, неустойки и возмещения расходов, связанных со взысканием задолженности. Банк свои обязательства по кредитному договору исполнил, предоставив заемщику предусмотренную договором сумму кредита, однако Баташова З.М. принятые на себя обязательства надлежащим образом не исполняла, неоднократно нарушала установленные сроки внесения платежей в счет погашения основного долга и процентов за пользование кредитом, в результате чего образовалась просроченная задолженность. В связи с допущенной просрочкой Банк направил ответчику требования о досрочном возврате всей суммы кредита, уплате начисленных процентов и неустойки, а также о расторжении кредитного договора, которые оставлены без исполнения. Задолженность по кредитному договору за период с 27.02.2026 по 17.09.2026 составляет 5 413 422,66 руб., в том числе просроченный основной долг - 3 989 629,04 руб., просроченные проценты - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nСсылаясь на существенное нарушение ответчиком условий кредитного договора, ПАО «Сбербанк России» с учетом заявления об исправлении описок, допущенных в просительной части искового заявления, поступившего в суд 23.10.2026, просит расторгнуть кредитный договор № 73660997 от 27.11.2023, взыскать с Баташовой З.М. задолженность в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб.\n\nКроме того, истец просит взыскать с Баташовой З.М. проценты по ставке 17,1 % годовых, начисляемые на остаток задолженности по основному долгу в размере 3 989 629,04 руб., начиная с 18.09.2026 до дня вступления решения суда о расторжении кредитного договора в законную силу, а также обратить взыскание на заложенную квартиру, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, установив начальную продажную цену имущества в размере 3 308 800,00 руб.\n\nНа основании ст. 233 и ч. 4 ст. 167 Гражданского процессуального кодекса Российской Федерации дело рассмотрено в порядке заочного производства в отсутствие сторон, извещенных о месте и времени судебного разбирательства в установленном порядке.\n\nИсследовав материалы дела, суд приходит к следующим выводам.\n\nИз положений ст. 309, 310 Гражданского кодекса Российской Федерации следует, что обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства и требованиями закона, односторонний отказ от исполнения обязательства не допускается.\n\nПункт 1 статьи 810 Гражданского кодекса Российской Федерации предусматривает обязанность заемщика возвратить полученную сумму займа в срок и порядке, которые предусмотрены договором займа.\n\nСогласно пункту 1 статьи 809, пункта 1 статьи 819 Гражданского кодекса Российской Федерации займодавец имеет право на получение с заемщика процентов на сумму займа в размере и в порядке, определенных договором.\n\nПункт 2 статьи 811 Гражданского кодекса Российской Федерации разрешает заимодавцу в случае нарушения заемщиком срока установленного для возврата очередной части займа потребовать досрочного возврата всей оставшейся суммы займа с причитающимися процентами.\n\nВ судебном заседании установлено, что 27.11.2023 между ПАО «Сбербанк России» и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого Банк обязался предоставить кредит на приобретение готового жилья, а заемщик обязалась возвратить полученные денежные средства и уплатить проценты за пользование ими (л.д. 36-39).\n\nВ соответствии с п. 1 кредитного договора сумма кредита составила 4 000 000,00 руб. Согласно п. 2 кредитного договора договор вступает в силу с даты его подписания сторонами и действует до полного исполнения ими принятых обязательств, при этом срок возврата кредита установлен по истечении 360 месяцев с даты его фактического предоставления.\n\nВ соответствии с п. 4 кредитного договора процентная ставка за пользование кредитом установлена в размере 17,1 % годовых. При расторжении (прекращении действия) договора об обслуживании пакета услуг «Домклик Плюс» либо отсутствии платы за его обслуживание предусмотрена возможность увеличения процентной ставки на один процентный пункт.\n\nСогласно п. 7 кредитного договора погашение задолженности осуществляется посредством внесения 360 ежемесячных аннуитетных платежей. Платежной датой определено 27-е число каждого месяца, начиная с 27.12.2023.\n\nВ силу п. 9 кредитного договора погашение кредита осуществляется в соответствии с Общими условиями кредитования путем перечисления денежных средств со счета заемщика или третьего лица, открытого у Банка.\n\nПунктом 13 кредитного договора предусмотрено, что за несвоевременное перечисление платежа в счет погашения кредита и (или) уплаты процентов за пользование кредитом заемщик уплачивает неустойку в размере 15 % годовых, начисляемую на сумму просроченного платежа за период со дня, следующего за установленной договором датой исполнения обязательства, по день погашения просроченной задолженности включительно. За несвоевременное страхование (возобновление страхования) заложенного имущества предусмотрено начисление неустойки в размере половины установленной договором процентной ставки на остаток задолженности по кредиту за соответствующий период нарушения обязательства.\n\nВ соответствии с п. 12 кредитного договора кредит предоставлен для приобретения квартиры, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, и оплаты иных неотделимых улучшений.\n\nСогласно представленным истцом документам общая площадь квартиры составляет 48 кв. м, кадастровый номер объекта недвижимости 86:15:0101012:1412.\n\nВ силу п. 11 кредитного договора в обеспечение своевременного и полного исполнения обязательств заемщик обязалась предоставить Банку в залог объект недвижимости, указанный в п. 12 кредитного договора. Залоговая стоимость объекта недвижимости определяется в размере 90 % его стоимости, установленной в соответствии с отчетом об оценке либо допустимой стоимостью объекта недвижимости, рассчитанной Банком.\n\nПАО «Сбербанк России» принятые на себя обязательства исполнило в полном объеме, предоставив Баташовой З.М. кредит в размере 4 000 000,00 руб., что подтверждается заявлением заемщика на зачисление кредита от 27.11.2023, справкой о зачислении кредитных денежных средств и сведениями о движении задолженности по кредитному договору. Денежные средства зачислены на счет заемщика 27.11.2023, кредиту присвоен ссудный счет\n\nКак следует из представленного Банком расчета задолженности, 25.06.2024 Баташовой З.М. предоставлены ипотечные каникулы, в связи с чем условия исполнения обязательств по кредитному договору изменены.\n\n11.08.2025 между сторонами заключено дополнительное соглашение № 1 к кредитному договору, которым определен размер задолженности на дату реструктуризации в сумме 4 654 912,07 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 632 933,51 руб., признанная заемщиком неустойка - 32 349,52 руб. (л.д. 24-26).\n\nУказанным соглашением заемщику предоставлены отсрочка погашения основного долга с 27.08.2025 по 27.01.2026 и отсрочка погашения начисляемых процентов с 12.08.2025 по 27.01.2026 с установлением минимального ежемесячного платежа в размере 10 % от суммы начисленных процентов на дату платежа. Согласно согласованному сторонами графику платежей от 11.08.2025 начиная с 27.02.2026 размер ежемесячного платежа составляет 62 659,14 руб.\n\nИз истории погашений по кредитному договору следует, что Баташовой З.М. внесены денежные средства в общей сумме 624 955,75 руб., из которых 10 370,96 руб. направлено на погашение основного долга, 591 663,91 руб. - на уплату процентов, 22 920,88 руб. - на погашение неустойки. Последний платеж в размере 7 103,88 руб. произведен 11.02.2026.\n\nНачиная с 27.02.2026 ответчик предусмотренные графиком платежи не вносила, вследствие чего образовалась просроченная задолженность.\n\nВ связи с нарушением заемщиком условий кредитного договора Банком выставлены требования от 03.08.2026 о досрочном возврате всей оставшейся суммы кредита, уплате процентов и неустойки в срок не позднее 02.09.2026, содержащие также предложение о расторжении кредитного договора.\n\nСогласно представленному Банком расчету задолженность по кредитному договору по состоянию на 17.09.2026 составляет 5 413 422,66 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nПроверяя представленный истцом расчет, суд установил, что остаток основного долга составляет 4 000 000,00 руб. - 10 370,96 руб. = 3 989 629,04 руб. и соответствует размеру основного долга, согласованному сторонами при реструктуризации задолженности.\n\nСогласно приложению № 3 к расчету задолженности размер процентов, вынесенных на просрочку с учетом операций по реструктуризации, составляет 1 978 155,89 руб., сумма погашений и иных операций, уменьшающих задолженность составляет 606 586,81 руб. Остаток задолженности по процентам составляет 1 371 569,08 руб. (л.д. 33-34).\n\nСовокупный остаток задолженности по неустойкам, отраженный в приложениях № 2, 3, 5 и 6 к расчету задолженности, составляет 532,49 руб. + 17 869,43 руб. + 1 978,42 руб. + 31 844,20 руб. = 52 224,54 руб.\n\nТаким образом, общий размер задолженности составляет 3 989 629,04 руб. + 1 371 569,08 руб. + 52 224,54 руб. = 5 413 422,66 руб.\n\nУчитывая размер неисполненного обязательства, характер и продолжительность допущенных ответчиком нарушений, суд не усматривает явной несоразмерности начисленной неустойки последствиям нарушения обязательства и оснований для ее уменьшения в соответствии со статьей 333 Гражданского кодекса Российской Федерации.\n\nУстановив факт надлежащего исполнения Банком обязательств по предоставлению кредита и систематического нарушения Баташовой З.М. сроков возврата кредита и уплаты процентов, суд приходит к выводу о наличии оснований для досрочного взыскания с ответчика задолженности по кредитному договору № 73660997 от 27.11.2023 в установленном судом размере.\n\nПо смыслу пункта 2 статьи 450 Гражданского кодекса Российской Федерации существенное нарушение договора одной из сторон является основанием для его расторжения по решению суда по требованию другой стороны.\n\nДлительное неисполнение Баташовой З.М. обязательств по возврату кредита и уплате процентов, в том числе после предоставления ипотечных каникул и реструктуризации задолженности, лишило Банк возможности получать причитающиеся ему денежные средства в согласованные сторонами сроки. Допущенное ответчиком нарушение условий кредитного договора суд признает существенным.\n\nПри установленных обстоятельствах требование Банка о расторжении кредитного договора № 73660997 от 27.11.2023 подлежит удовлетворению.\n\nПо смыслу пункта 1 статьи 809, пункта 1 статьи 819 и пункта 3 статьи 453 Гражданского кодекса Российской Федерации до вступления в законную силу решения суда о расторжении кредитного договора обязанность заемщика по уплате процентов за пользование кредитом сохраняется в соответствии с действующими условиями договора.\n\nПоскольку обязательства по возврату кредита ответчиком не исполнены, требование Банка о взыскании процентов за пользование кредитом по ставке 17,1 % годовых, начисляемых на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно, подлежит удовлетворению.\n\nРазрешая требование об обращении взыскания на заложенное имущество, суд исходит из следующего.\n\nСогласно пункту 1 статьи 348 Гражданского кодекса Российской Федерации взыскание на заложенное имущество для удовлетворения требований залогодержателя может быть обращено в случае неисполнения или ненадлежащего исполнения должником обеспеченного залогом обязательства.\n\nВ соответствии с пунктом 1 статьи 77 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» жилое помещение, приобретенное либо построенное полностью или частично с использованием кредитных средств банка или иной кредитной организации либо средств целевого займа, предоставленного другим юридическим лицом на приобретение или строительство указанного жилого помещения, находится в залоге с момента государственной регистрации ипотеки в Едином государственном реестре недвижимости.\n\nИз выписки из Единого государственного реестра недвижимости от 04.08.2026 № КУВИ-001/2026-104544681 следует, что Баташова З.М. является собственником квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, Право собственности ответчика и ипотека в силу закона в пользу ПАО «Сбербанк России» зарегистрированы 28.11.2023 (л.д. 66-69).\n\nВ силу пункта 5 статьи 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», если договором об ипотеке не предусмотрено иное, обращение взыскания на имущество, заложенное для обеспечения обязательства, исполняемого периодическими платежами, допускается при систематическом нарушении сроков их внесения, то есть при нарушении сроков внесения платежей более чем три раза в течение 12 месяцев, предшествующих дате обращения в суд или дате направления уведомления об обращении взыскания на заложенное имущество во внесудебном порядке, даже при условии, что каждая просрочка незначительна.\n\nСудом установлено, что в течение двенадцати месяцев, предшествовавших обращению Банка в суд, Баташова З.М. более трех раз нарушила сроки внесения ежемесячных платежей. Продолжительность просрочки превышает три месяца, размер задолженности превышает рыночную стоимость заложенного имущества.\n\nУказанные обстоятельства исключают признание допущенного нарушения крайне незначительным, а требований залогодержателя - явно несоразмерными стоимости заложенного имущества. Основания для отказа в обращении взыскания на заложенное имущество, предусмотренные статьей 348 Гражданского кодекса Российской Федерации и статьей 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», отсутствуют.\n\nЗапреты на совершение регистрационных действий в отношении квартиры, установленные судебными приставами-исполнителями после государственной регистрации ипотеки в пользу Банка, не прекращают ипотеку и не препятствуют обращению взыскания на заложенное имущество.\n\nПри таких обстоятельствах требование Банка об обращении взыскания на принадлежащую Баташовой З.М. квартиру подлежит удовлетворению с определением в соответствии с пунктом 1 статьи 56 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» способа ее реализации путем продажи с публичных торгов.\n\nПо смыслу подпункта 4 пункта 2 статьи 54 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» при определении начальной продажной цены заложенного имущества на основании отчета оценщика она устанавливается в размере 80 % рыночной стоимости имущества.\n\nСогласно заключению ООО «Мобильный оценщик» № 2-260622-3131506 от 22.06.2026 рыночная стоимость заложенной квартиры составляет 4 136 000,00 руб. (л.д. 54-57). Заключение содержит характеристики объекта оценки, сведения об объектах-аналогах и примененных корректировках. Доказательств иной рыночной стоимости имущества суду не представлено.\n\nТаким образом, начальная продажная цена заложенной квартиры подлежит установлению в размере 3 308 800,00 руб. (4 136 000,00 руб. * 80 %).\n\nВ соответствии с частью 1 статьи 98 Гражданского процессуального кодекса Российской Федерации с Баташовой З.М. в пользу ПАО «Сбербанк России» подлежат взысканию расходы по уплате государственной пошлины, подтвержденные платежным поручением № 182232 от 01.10.2026 (л.д. 13).\n\nНа основании изложенного, руководствуясь статьями 194 - 199, 235 Гражданского процессуального кодекса Российской Федерации, суд\n\nр е ш и л :\n\nисковые требования ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество удовлетворить.\n\nРасторгнуть кредитный договор № 73660997 от 27.11.2023, заключенный между ПАО «Сбербанк России» и Баташовой Заремой Махмудовной.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» задолженность по кредитному договору № 73660997 от 27.11.2023 за период с 27.02.2026 по 17.09.2026 в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб., всего взыскать 5 515 316,66 руб.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» проценты за пользование кредитом по ставке 17,1 % годовых, начисляемые на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно.\n\nОбратить взыскание на принадлежащее Баташовой Зареме Махмудовне на праве собственности заложенное недвижимое имущество - квартиру общей площадью 48 кв. м, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, определив способ реализации заложенного имущества путем продажи с публичных торгов и установив начальную продажную цену в размере 3 308 800,00 руб.\n\nОтветчик вправе подать в Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры заявление об отмене заочного решения суда в течение семи дней со дня вручения ей копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в суд Ханты-Мансийского автономного округа – Югры через Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении заявления об отмене заочного решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешен судом, заочное решение суда может быть обжаловано в апелляционном порядке в течение одного месяца по истечении срока подачи ответчиком заявления об отмене этого решения суда, а в случае, если такое заявление подано, – в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nПредседательствующий подпись А.У. Котельников\n\nКопия верна:\n\nПредседательствующий А.У. Котельников\n\nОригинал решения находится в Пыть-Яхском городском суде\n\nв гражданском деле № 2-902/2026.\n\nРешение не вступило в законную силу.",
-        "act_received_at": "2026-12-15T02:48:50+00:00",
-        "act_source_url": "https://pth--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=286882118&case_uid=aa855591-9c1d-4d62-9eb4-749e3c19efbe&delo_id=1540005&new=0",
-        "act_decision_date": "03.12.2026"
+        ]
       },
       "parent": {
         "id": "2-902/2026",
@@ -138674,13 +138697,13 @@
         "judicial_uid": "86RS0004-01-2026-018930-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8733/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "post_decision_hearing_emitted": "13.12.2026",
         "decision_date": "13.12.2026",
         "resolved_emitted": false,
@@ -138754,10 +138777,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10529/2026|2026-12-01": {
       "status": "waiting",
@@ -138781,13 +138804,13 @@
         "judicial_uid": "86RS0004-01-2026-018923-07",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8727/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "01.12.2026",
@@ -138858,10 +138881,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10454/2026|2026-11-26": {
       "status": "complete",
@@ -138968,8 +138991,8 @@
         "filing_date": "09.09.2026",
         "status": "Решено",
         "result": "ОТКАЗАНО в удовлетворении иска (заявлении, жалобы)",
-        "last_event": "Судебное заседание. 14:00. Зал судебного заседания судьи Олиярник А.А.. Вынесено решение по делу. ОТКАЗАНО в удовлетворении иска (заявлении, жалобы). 05.11.2026",
-        "event_date": "26.11.2026",
+        "last_event": "Изготовлено мотивированное решение в окончательной форме. 09:11. 14.12.2026",
+        "event_date": "10.12.2026",
         "hearing_date": "26.11.2026",
         "hearing_time": "14:00",
         "link": "284869206|198a4c6a-7876-4599-853f-687ca179a4eb",
@@ -138978,11 +139001,11 @@
         "judicial_uid": "86RS0007-01-2026-001578-85",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "26.11.2026",
         "resolved_emitted": true,
         "writ_expected": false,
@@ -139046,8 +139069,16 @@
             "result_event": "Вынесено решение по делу",
             "ground": "ОТКАЗАНО в удовлетворении иска (заявлении, жалобы)",
             "posted_at": "05.11.2026"
+          },
+          {
+            "date": "10.12.2026",
+            "time": "09:11",
+            "text": "Изготовлено мотивированное решение в окончательной форме. 09:11. 14.12.2026",
+            "name": "Изготовлено мотивированное решение в окончательной форме",
+            "posted_at": "14.12.2026"
           }
-        ]
+        ],
+        "motivirovka_emitted": true
       },
       "parent": {
         "id": "2-3118/2026",
@@ -139059,10 +139090,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8281/2026|2026-12-01": {
       "status": "waiting",
@@ -139086,13 +139117,13 @@
         "judicial_uid": "86RS0002-01-2026-008181-38",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-5645/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -139185,10 +139216,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T12:08:01"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-9326/2026|2026-12-03": {
       "status": "waiting",
@@ -139448,12 +139479,12 @@
         "srv_num": 1,
         "material_number": "М-5200/2026",
         "accepted_pending_emit": false,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0002-01-2026-007558-64",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "03.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -139537,10 +139568,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "ugorsk--hmao.sudrf.ru|1540005|1|2-391/2022|2022-06-17": {
       "status": "expired",
@@ -140404,14 +140435,14 @@
         "link": "278786903|8c1e639a-0849-44d1-95c7-0f20327afc65",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-006964-03",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "30.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -140486,10 +140517,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-11048/2026|2026-12-01": {
       "status": "waiting",
@@ -140513,14 +140544,14 @@
         "judicial_uid": "86RS0004-01-2026-019977-46",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-9274/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
         "accepted_emitted": true,
-        "act_absent_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "writs": [
           {
             "issue_date": "10.10.2026",
@@ -140601,10 +140632,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10116/2026|2026-12-02": {
       "status": "waiting",
@@ -140628,13 +140659,13 @@
         "judicial_uid": "86RS0004-01-2026-018046-19",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8298/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -140710,10 +140741,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-8967/2026|2026-12-02": {
       "status": "waiting",
@@ -140861,14 +140892,14 @@
         "judicial_uid": "86RS0007-01-2026-005661-58",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2739/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "04.12.2026",
@@ -140941,10 +140972,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10115/2026|2026-12-07": {
       "status": "waiting",
@@ -141225,11 +141256,11 @@
         "judicial_uid": "86RS0003-02-2026-000534-81",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2-446/2026",
         "accepted_pending_emit": false,
         "decision_date": "07.12.2026",
@@ -141304,10 +141335,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T12:08:01"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "uganskray--hmao.sudrf.ru|1540005|1|2-3195/2026|2026-12-04": {
       "status": "waiting",
@@ -141331,11 +141362,11 @@
         "judicial_uid": "86RS0007-01-2026-001468-27",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "04.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -141420,10 +141451,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10539/2026|2026-12-01": {
       "status": "waiting",
@@ -141447,14 +141478,14 @@
         "judicial_uid": "86RS0004-01-2026-017766-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8232/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -141539,10 +141570,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "kogalym--hmao.sudrf.ru|1540005|1|2-1157/2026|2026-12-03": {
       "status": "waiting",
@@ -142558,14 +142589,14 @@
         "link": "272996758|bceb2b7f-35bf-4779-967c-a3c227e62f32",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005438-22",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "08.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -142651,10 +142682,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-4501/2026|2026-11-10": {
       "status": "waiting",
@@ -143047,11 +143078,11 @@
         "judicial_uid": "86RS0007-01-2026-005892-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2834/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -143129,10 +143160,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-10960/2026|2026-12-10": {
       "status": "waiting",
@@ -143156,11 +143187,11 @@
         "judicial_uid": "86RS0004-01-2026-019525-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9051/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -143263,10 +143294,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-6736/2026|2026-12-10": {
       "status": "waiting",
@@ -143287,14 +143318,14 @@
         "link": "277261081|f656ca7c-7b22-4b59-a51f-18af5a91bb17",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "74RS0007-01-2026-000058-95",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "10.12.2026",
         "resolved_emitted": true,
         "writ_expected": false,
@@ -143368,10 +143399,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
+      "next_check_at": "2026-12-16",
       "attempt_count": 1,
-      "attempt_day": "2026-12-14",
-      "last_attempt_at": "2026-12-14T08:48:41"
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|9-1212/2026|2026-12-07": {
       "status": "waiting",
@@ -143395,11 +143426,20 @@
         "judicial_uid": "86RS0002-01-2026-011742-25",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8044/2026",
         "accepted_pending_emit": false,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ",
+        "writ_watch_status": "closed",
+        "writ_watch_reason": "writ_not_required",
+        "writ_checked_at": "2026-12-15",
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "",
+        "act_absent_checked_at": "2026-12-15",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-15",
+        "termination_date": "07.12.2026",
+        "writ_expected": false,
         "events": [
           {
             "date": "04.12.2026",
@@ -143424,15 +143464,7 @@
             "ground": "ДЕЛО НЕ ПОДСУДНО ДАННОМУ СУДУ",
             "posted_at": "07.12.2026"
           }
-        ],
-        "writ_checked_at": "2026-12-14",
-        "termination_emitted": true,
-        "resolved_emitted": true,
-        "decision_date": "",
-        "act_absent_checked_at": "2026-12-14",
-        "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
-        "termination_date": "07.12.2026"
+        ]
       },
       "parent": {
         "id": "9-1212/2026",
@@ -143469,7 +143501,10 @@
         "event_name": "Решение вопроса о принятии иска (заявления, жалобы) к рассмотрению",
         "event_result": "Возвращение иска (заявления, жалобы) заявления"
       },
-      "next_check_at": "2026-12-15"
+      "next_check_at": "2026-12-16",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "rdj--hmao.sudrf.ru|1540005|1|9-197/2026|undated": {
       "status": "needs_review",
@@ -143567,13 +143602,20 @@
         "judicial_uid": "86RS0007-01-2026-006442-43",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-3081/2026",
         "accepted_pending_emit": false,
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
         "events": [
           {
             "date": "09.11.2026",
@@ -143630,9 +143672,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "30.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-3642/2026",
@@ -143644,7 +143684,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15"
+      "next_check_at": "2026-12-16",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "hmray--hmao.sudrf.ru|1540005|1|2-4055/2026|2026-12-10": {
       "status": "waiting",
@@ -143983,13 +144026,20 @@
         "judicial_uid": "86RS0004-01-2026-020468-28",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9393/2026",
         "accepted_pending_emit": false,
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
         "events": [
           {
             "date": "13.10.2026",
@@ -144046,9 +144096,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "26.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-11723/2026",
@@ -144060,7 +144108,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15"
+      "next_check_at": "2026-12-16",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-9349/2026|2026-12-11": {
       "status": "waiting",
@@ -144084,13 +144135,28 @@
         "judicial_uid": "86RS0002-01-2026-009994-31",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-6867/2026",
         "accepted_pending_emit": false,
+        "writs": [
+          {
+            "issue_date": "23.11.2026",
+            "blank_number": "",
+            "electronic_id": "86RS0002#2-9349/2026#1",
+            "recipient": "Отделение судебных приставов по г. Нижневартовску и Нижневартовскому району",
+            "status": "Выдан"
+          }
+        ],
+        "decision_date": "11.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
         "events": [
           {
             "date": "14.10.2026",
@@ -144149,18 +144215,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "12.11.2026"
           }
-        ],
-        "writs": [
-          {
-            "issue_date": "23.11.2026",
-            "blank_number": "",
-            "electronic_id": "86RS0002#2-9349/2026#1",
-            "recipient": "Отделение судебных приставов по г. Нижневартовску и Нижневартовскому району",
-            "status": "Выдан"
-          }
-        ],
-        "decision_date": "11.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-9349/2026",
@@ -144172,7 +144227,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15"
+      "next_check_at": "2026-12-16",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "nyagan--hmao.sudrf.ru|1540005|1|2-1278/2026|2026-12-11": {
       "status": "waiting",
@@ -144563,13 +144621,20 @@
         "judicial_uid": "86RS0007-01-2026-004578-09",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2271/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
+        "decision_date": "11.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
         "events": [
           {
             "date": "20.08.2026",
@@ -144645,9 +144710,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "20.11.2026"
           }
-        ],
-        "decision_date": "11.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-2891/2026",
@@ -144659,7 +144722,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15"
+      "next_check_at": "2026-12-16",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "vartovgor--hmao.sudrf.ru|1540005|1|2-8644/2026|2026-12-07": {
       "status": "waiting",
@@ -144682,14 +144748,22 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0002-01-2026-007437-39",
         "material_number": "М-5135/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
+        "decision_date": "07.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
+        "motivirovka_date": "09.12.2026",
         "events": [
           {
             "date": "31.07.2026",
@@ -144769,9 +144843,7 @@
             "name": "Отправка копии заочного решения ответчику (истцу)",
             "posted_at": "11.12.2026"
           }
-        ],
-        "decision_date": "07.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-8644/2026",
@@ -144783,7 +144855,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15"
+      "next_check_at": "2026-12-16",
+      "attempt_count": 1,
+      "attempt_day": "2026-12-15",
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surggor--hmao.sudrf.ru|1540005|1|2-7105/2026|2026-12-10": {
       "status": "waiting",
@@ -144944,13 +145019,20 @@
         "judicial_uid": "86RS0001-01-2026-006012-02",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-3526/2026",
         "accepted_pending_emit": false,
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
+        "default_judgment": true,
         "events": [
           {
             "date": "29.10.2026",
@@ -145005,9 +145087,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "26.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true
+        ]
       },
       "parent": {
         "id": "2-4056/2026",
@@ -145019,10 +145099,10 @@
         "track_origin": null
       },
       "policy_version": 2,
-      "next_check_at": "2026-12-15",
-      "attempt_count": 1,
+      "next_check_at": "2026-12-16",
+      "attempt_count": 2,
       "attempt_day": "2026-12-15",
-      "last_attempt_at": "2026-12-15T07:38:20"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "uray--hmao.sudrf.ru|1540005|1|2-752/2026|2026-12-14": {
       "status": "waiting",
@@ -167846,9 +167926,9 @@
       },
       "long_wait": false,
       "next_check_at": "2026-12-04",
-      "attempt_count": 1,
+      "attempt_count": 2,
       "attempt_day": "2026-12-15",
-      "last_attempt_at": "2026-12-15T07:38:20"
+      "last_attempt_at": "2026-12-15T08:18:20"
     },
     "surgray--hmao.sudrf.ru|1|2-2009/2026|18.09.2026": {
       "created_at": "2026-10-07",
@@ -207158,13 +207238,13 @@
         "judicial_uid": "86RS0007-01-2026-005013-62",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-09",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2459/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-09",
-        "act_absent_checked_at": "2026-12-09",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-09",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "09.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -207264,7 +207344,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-16"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-9731/2026|28.10.2026": {
       "created_at": "2026-11-10",
@@ -208122,8 +208202,8 @@
         "filing_date": "01.10.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Изготовлено мотивированное решение в окончательной форме. 15:02. 07.12.2026",
-        "event_date": "24.11.2026",
+        "last_event": "Отправка копии заочного решения ответчику (истцу). 09:28. 11.12.2026",
+        "event_date": "11.12.2026",
         "hearing_date": "10.11.2026",
         "hearing_time": "11:00",
         "link": "285874335|3ef992c3-e976-4015-b030-6f32e3b77ffd",
@@ -208132,11 +208212,11 @@
         "judicial_uid": "86RS0004-01-2026-019407-10",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-10",
-        "writ_checked_at": "2026-12-10",
-        "act_absent_checked_at": "2026-12-10",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-10",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9007/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.11.2026",
@@ -208210,6 +208290,13 @@
             "text": "Изготовлено мотивированное решение в окончательной форме. 15:02. 07.12.2026",
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "07.12.2026"
+          },
+          {
+            "date": "11.12.2026",
+            "time": "09:28",
+            "text": "Отправка копии заочного решения ответчику (истцу). 09:28. 11.12.2026",
+            "name": "Отправка копии заочного решения ответчику (истцу)",
+            "posted_at": "11.12.2026"
           }
         ]
       },
@@ -208225,7 +208312,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-17"
+      "next_check_at": "2026-12-22"
     },
     "langepas--hmao.sudrf.ru|1|2-664/2026|10.11.2026": {
       "created_at": "2026-11-11",
@@ -210233,13 +210320,13 @@
         "judicial_uid": "86RS0007-01-2026-005662-55",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2740/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "13.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -210317,7 +210404,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-22"
     },
     "megion--hmao.sudrf.ru|1|2-1199/2026|13.11.2026": {
       "created_at": "2026-11-16",
@@ -210929,13 +211016,13 @@
         "judicial_uid": "86RS0004-01-2026-018043-28",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8295/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "13.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -211012,7 +211099,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-18"
+      "next_check_at": "2026-12-22"
     },
     "vartovgor--hmao.sudrf.ru|1|2-8603/2026|03.11.2026": {
       "created_at": "2026-11-18",
@@ -211500,14 +211587,14 @@
             "status": "Выдан"
           }
         ],
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0004-01-2026-012228-13",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -211584,7 +211671,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-2950/2026|18.06.2026": {
       "created_at": "2026-11-19",
@@ -211780,11 +211867,11 @@
         "judicial_uid": "86RS0003-02-2026-000661-88",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2-541/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -212487,11 +212574,11 @@
         "judicial_uid": "86RS0005-01-2026-004265-84",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2518/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -212737,11 +212824,11 @@
         "judicial_uid": "86RS0004-01-2026-011761-56",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "17.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -212795,7 +212882,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "bel--hmao.sudrf.ru|1|2-518/2026|18.11.2026": {
       "created_at": "2026-11-23",
@@ -213286,14 +213373,14 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0002-01-2026-007742-94",
         "material_number": "М-5334/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "16.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -213380,7 +213467,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "vartovgor--hmao.sudrf.ru|1|2-7536/2026|20.11.2026": {
       "created_at": "2026-11-23",
@@ -213532,11 +213619,11 @@
         "judicial_uid": "86RS0004-01-2026-020464-40",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9389/2026",
         "accepted_pending_emit": false,
         "decision_date": "23.11.2026",
@@ -213615,7 +213702,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "pth--hmao.sudrf.ru|1|2-795/2026|17.11.2026": {
       "created_at": "2026-11-24",
@@ -213752,14 +213839,14 @@
         "judicial_uid": "86RS0002-01-2026-008164-89",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-5630/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "23.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -213845,7 +213932,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|9-1985/2026|": {
       "created_at": "2026-11-25",
@@ -213867,11 +213954,11 @@
         "judicial_uid": "86RS0004-01-2026-022480-06",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-10345/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
@@ -213947,7 +214034,7 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-5093/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -213968,10 +214055,10 @@
             "status": "Выдан"
           }
         ],
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "24.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -214057,7 +214144,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "hmray--hmao.sudrf.ru|1|2-3938/2026|24.11.2026": {
       "created_at": "2026-11-27",
@@ -214299,8 +214386,8 @@
         "filing_date": "06.10.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Принятие судебного постановления в порядке упрощенного производства. 12:25. Вынесено решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 12.10.2026",
-        "event_date": "26.11.2026",
+        "last_event": "Дело сдано в отдел судебного делопроизводства. 10:08. 14.12.2026",
+        "event_date": "14.12.2026",
         "hearing_date": "",
         "hearing_time": "",
         "link": "286154230|18e3023f-0f0b-4587-a8f1-a1dd60191540",
@@ -214309,11 +214396,11 @@
         "judicial_uid": "86RS0004-01-2026-019776-67",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9125/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
@@ -214362,6 +214449,13 @@
             "result_event": "Вынесено решение по делу",
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
             "posted_at": "12.10.2026"
+          },
+          {
+            "date": "14.12.2026",
+            "time": "10:08",
+            "text": "Дело сдано в отдел судебного делопроизводства. 10:08. 14.12.2026",
+            "name": "Дело сдано в отдел судебного делопроизводства",
+            "posted_at": "14.12.2026"
           }
         ]
       },
@@ -214377,7 +214471,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "pth--hmao.sudrf.ru|1|2-845/2026|24.11.2026": {
       "created_at": "2026-11-27",
@@ -215842,11 +215936,11 @@
         "judicial_uid": "86RS0004-01-2026-020380-98",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9329/2026",
         "accepted_pending_emit": false,
         "decision_date": "25.11.2026",
@@ -215925,7 +216019,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "hmray--hmao.sudrf.ru|1|2-3629/2026|24.11.2026": {
       "created_at": "2026-11-30",
@@ -216152,16 +216246,16 @@
         "link": "275894683|1dc48f8f-0101-4f82-8ae8-3157ee1bd813",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005744-74",
         "material_number": "М-3955/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -216256,7 +216350,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-7673/2026|27.11.2026": {
       "created_at": "2026-11-30",
@@ -217195,8 +217289,10 @@
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
         "writ_watch_reason": "awaiting_writ",
-        "legal_force_est": "2027-01-16",
-        "writ_awaited_since": "2027-01-16",
+        "legal_force_est": "2027-01-15",
+        "writ_awaited_since": "2027-01-15",
+        "motivirovka_emitted": true,
+        "motivirovka_date": "14.12.2026",
         "events": [
           {
             "date": "30.10.2026",
@@ -217258,8 +217354,7 @@
             "name": "Изготовлено мотивированное решение в окончательной форме",
             "posted_at": "14.12.2026"
           }
-        ],
-        "motivirovka_emitted": true
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -217429,13 +217524,13 @@
         "judicial_uid": "86RS0004-01-2026-019385-76",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8985/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -217513,7 +217608,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-9480/2026|19.10.2026": {
       "created_at": "2026-12-02",
@@ -217652,16 +217747,16 @@
         "link": "279230017|53eb636b-e0e9-410c-86fe-4b7c48972832",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-4970/2026",
         "accepted_pending_emit": false,
         "judicial_uid": "86RS0002-01-2026-007195-86",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "27.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -217748,7 +217843,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "bel--hmao.sudrf.ru|1|2-355/2026|": {
       "created_at": "2026-12-03",
@@ -217932,6 +218027,12 @@
         "writ_awaited_since": "2027-01-19",
         "default_judgment": true,
         "motivirovka_date": "03.12.2026",
+        "act_detected_at": "2026-12-15",
+        "act_notification_kind": "new_publication",
+        "act_text": "ЗАОЧНОЕ РЕШЕНИЕ\n\nИменем Российской Федерации\n\n03.12.2026 город Пыть-Ях\n\nПыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в составе председательствующего судьи Котельникова А.У., при секретаре Тимощенко И.А., рассмотрев в открытом судебном заседании гражданское дело по исковому заявлению ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество,\n\nу с т а н о в и л :\n\nПАО «Сбербанк России» обратилось в суд с вышеуказанным иском, обосновывая требования тем, что 27.11.2023 между Банком и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого заемщику предоставлен кредит в размере 4 000 000,00 руб. под 17,1 % годовых сроком на 360 месяцев. Кредит предоставлен на приобретение квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, В обеспечение исполнения обязательств по кредитному договору приобретенная квартира передана Банку в залог. Согласно условиям кредитного договора погашение кредита осуществляется ежемесячными аннуитетными платежами, одновременно с которыми заемщик обязана уплачивать проценты за пользование кредитом. За несвоевременное внесение ежемесячного платежа в счет погашения основного долга и уплаты процентов предусмотрено начисление неустойки. Обязательства заемщика считаются исполненными после возврата всей суммы кредита, уплаты процентов, неустойки и возмещения расходов, связанных со взысканием задолженности. Банк свои обязательства по кредитному договору исполнил, предоставив заемщику предусмотренную договором сумму кредита, однако Баташова З.М. принятые на себя обязательства надлежащим образом не исполняла, неоднократно нарушала установленные сроки внесения платежей в счет погашения основного долга и процентов за пользование кредитом, в результате чего образовалась просроченная задолженность. В связи с допущенной просрочкой Банк направил ответчику требования о досрочном возврате всей суммы кредита, уплате начисленных процентов и неустойки, а также о расторжении кредитного договора, которые оставлены без исполнения. Задолженность по кредитному договору за период с 27.02.2026 по 17.09.2026 составляет 5 413 422,66 руб., в том числе просроченный основной долг - 3 989 629,04 руб., просроченные проценты - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nСсылаясь на существенное нарушение ответчиком условий кредитного договора, ПАО «Сбербанк России» с учетом заявления об исправлении описок, допущенных в просительной части искового заявления, поступившего в суд 23.10.2026, просит расторгнуть кредитный договор № 73660997 от 27.11.2023, взыскать с Баташовой З.М. задолженность в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб.\n\nКроме того, истец просит взыскать с Баташовой З.М. проценты по ставке 17,1 % годовых, начисляемые на остаток задолженности по основному долгу в размере 3 989 629,04 руб., начиная с 18.09.2026 до дня вступления решения суда о расторжении кредитного договора в законную силу, а также обратить взыскание на заложенную квартиру, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, установив начальную продажную цену имущества в размере 3 308 800,00 руб.\n\nНа основании ст. 233 и ч. 4 ст. 167 Гражданского процессуального кодекса Российской Федерации дело рассмотрено в порядке заочного производства в отсутствие сторон, извещенных о месте и времени судебного разбирательства в установленном порядке.\n\nИсследовав материалы дела, суд приходит к следующим выводам.\n\nИз положений ст. 309, 310 Гражданского кодекса Российской Федерации следует, что обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства и требованиями закона, односторонний отказ от исполнения обязательства не допускается.\n\nПункт 1 статьи 810 Гражданского кодекса Российской Федерации предусматривает обязанность заемщика возвратить полученную сумму займа в срок и порядке, которые предусмотрены договором займа.\n\nСогласно пункту 1 статьи 809, пункта 1 статьи 819 Гражданского кодекса Российской Федерации займодавец имеет право на получение с заемщика процентов на сумму займа в размере и в порядке, определенных договором.\n\nПункт 2 статьи 811 Гражданского кодекса Российской Федерации разрешает заимодавцу в случае нарушения заемщиком срока установленного для возврата очередной части займа потребовать досрочного возврата всей оставшейся суммы займа с причитающимися процентами.\n\nВ судебном заседании установлено, что 27.11.2023 между ПАО «Сбербанк России» и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого Банк обязался предоставить кредит на приобретение готового жилья, а заемщик обязалась возвратить полученные денежные средства и уплатить проценты за пользование ими (л.д. 36-39).\n\nВ соответствии с п. 1 кредитного договора сумма кредита составила 4 000 000,00 руб. Согласно п. 2 кредитного договора договор вступает в силу с даты его подписания сторонами и действует до полного исполнения ими принятых обязательств, при этом срок возврата кредита установлен по истечении 360 месяцев с даты его фактического предоставления.\n\nВ соответствии с п. 4 кредитного договора процентная ставка за пользование кредитом установлена в размере 17,1 % годовых. При расторжении (прекращении действия) договора об обслуживании пакета услуг «Домклик Плюс» либо отсутствии платы за его обслуживание предусмотрена возможность увеличения процентной ставки на один процентный пункт.\n\nСогласно п. 7 кредитного договора погашение задолженности осуществляется посредством внесения 360 ежемесячных аннуитетных платежей. Платежной датой определено 27-е число каждого месяца, начиная с 27.12.2023.\n\nВ силу п. 9 кредитного договора погашение кредита осуществляется в соответствии с Общими условиями кредитования путем перечисления денежных средств со счета заемщика или третьего лица, открытого у Банка.\n\nПунктом 13 кредитного договора предусмотрено, что за несвоевременное перечисление платежа в счет погашения кредита и (или) уплаты процентов за пользование кредитом заемщик уплачивает неустойку в размере 15 % годовых, начисляемую на сумму просроченного платежа за период со дня, следующего за установленной договором датой исполнения обязательства, по день погашения просроченной задолженности включительно. За несвоевременное страхование (возобновление страхования) заложенного имущества предусмотрено начисление неустойки в размере половины установленной договором процентной ставки на остаток задолженности по кредиту за соответствующий период нарушения обязательства.\n\nВ соответствии с п. 12 кредитного договора кредит предоставлен для приобретения квартиры, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, и оплаты иных неотделимых улучшений.\n\nСогласно представленным истцом документам общая площадь квартиры составляет 48 кв. м, кадастровый номер объекта недвижимости 86:15:0101012:1412.\n\nВ силу п. 11 кредитного договора в обеспечение своевременного и полного исполнения обязательств заемщик обязалась предоставить Банку в залог объект недвижимости, указанный в п. 12 кредитного договора. Залоговая стоимость объекта недвижимости определяется в размере 90 % его стоимости, установленной в соответствии с отчетом об оценке либо допустимой стоимостью объекта недвижимости, рассчитанной Банком.\n\nПАО «Сбербанк России» принятые на себя обязательства исполнило в полном объеме, предоставив Баташовой З.М. кредит в размере 4 000 000,00 руб., что подтверждается заявлением заемщика на зачисление кредита от 27.11.2023, справкой о зачислении кредитных денежных средств и сведениями о движении задолженности по кредитному договору. Денежные средства зачислены на счет заемщика 27.11.2023, кредиту присвоен ссудный счет\n\nКак следует из представленного Банком расчета задолженности, 25.06.2024 Баташовой З.М. предоставлены ипотечные каникулы, в связи с чем условия исполнения обязательств по кредитному договору изменены.\n\n11.08.2025 между сторонами заключено дополнительное соглашение № 1 к кредитному договору, которым определен размер задолженности на дату реструктуризации в сумме 4 654 912,07 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 632 933,51 руб., признанная заемщиком неустойка - 32 349,52 руб. (л.д. 24-26).\n\nУказанным соглашением заемщику предоставлены отсрочка погашения основного долга с 27.08.2025 по 27.01.2026 и отсрочка погашения начисляемых процентов с 12.08.2025 по 27.01.2026 с установлением минимального ежемесячного платежа в размере 10 % от суммы начисленных процентов на дату платежа. Согласно согласованному сторонами графику платежей от 11.08.2025 начиная с 27.02.2026 размер ежемесячного платежа составляет 62 659,14 руб.\n\nИз истории погашений по кредитному договору следует, что Баташовой З.М. внесены денежные средства в общей сумме 624 955,75 руб., из которых 10 370,96 руб. направлено на погашение основного долга, 591 663,91 руб. - на уплату процентов, 22 920,88 руб. - на погашение неустойки. Последний платеж в размере 7 103,88 руб. произведен 11.02.2026.\n\nНачиная с 27.02.2026 ответчик предусмотренные графиком платежи не вносила, вследствие чего образовалась просроченная задолженность.\n\nВ связи с нарушением заемщиком условий кредитного договора Банком выставлены требования от 03.08.2026 о досрочном возврате всей оставшейся суммы кредита, уплате процентов и неустойки в срок не позднее 02.09.2026, содержащие также предложение о расторжении кредитного договора.\n\nСогласно представленному Банком расчету задолженность по кредитному договору по состоянию на 17.09.2026 составляет 5 413 422,66 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nПроверяя представленный истцом расчет, суд установил, что остаток основного долга составляет 4 000 000,00 руб. - 10 370,96 руб. = 3 989 629,04 руб. и соответствует размеру основного долга, согласованному сторонами при реструктуризации задолженности.\n\nСогласно приложению № 3 к расчету задолженности размер процентов, вынесенных на просрочку с учетом операций по реструктуризации, составляет 1 978 155,89 руб., сумма погашений и иных операций, уменьшающих задолженность составляет 606 586,81 руб. Остаток задолженности по процентам составляет 1 371 569,08 руб. (л.д. 33-34).\n\nСовокупный остаток задолженности по неустойкам, отраженный в приложениях № 2, 3, 5 и 6 к расчету задолженности, составляет 532,49 руб. + 17 869,43 руб. + 1 978,42 руб. + 31 844,20 руб. = 52 224,54 руб.\n\nТаким образом, общий размер задолженности составляет 3 989 629,04 руб. + 1 371 569,08 руб. + 52 224,54 руб. = 5 413 422,66 руб.\n\nУчитывая размер неисполненного обязательства, характер и продолжительность допущенных ответчиком нарушений, суд не усматривает явной несоразмерности начисленной неустойки последствиям нарушения обязательства и оснований для ее уменьшения в соответствии со статьей 333 Гражданского кодекса Российской Федерации.\n\nУстановив факт надлежащего исполнения Банком обязательств по предоставлению кредита и систематического нарушения Баташовой З.М. сроков возврата кредита и уплаты процентов, суд приходит к выводу о наличии оснований для досрочного взыскания с ответчика задолженности по кредитному договору № 73660997 от 27.11.2023 в установленном судом размере.\n\nПо смыслу пункта 2 статьи 450 Гражданского кодекса Российской Федерации существенное нарушение договора одной из сторон является основанием для его расторжения по решению суда по требованию другой стороны.\n\nДлительное неисполнение Баташовой З.М. обязательств по возврату кредита и уплате процентов, в том числе после предоставления ипотечных каникул и реструктуризации задолженности, лишило Банк возможности получать причитающиеся ему денежные средства в согласованные сторонами сроки. Допущенное ответчиком нарушение условий кредитного договора суд признает существенным.\n\nПри установленных обстоятельствах требование Банка о расторжении кредитного договора № 73660997 от 27.11.2023 подлежит удовлетворению.\n\nПо смыслу пункта 1 статьи 809, пункта 1 статьи 819 и пункта 3 статьи 453 Гражданского кодекса Российской Федерации до вступления в законную силу решения суда о расторжении кредитного договора обязанность заемщика по уплате процентов за пользование кредитом сохраняется в соответствии с действующими условиями договора.\n\nПоскольку обязательства по возврату кредита ответчиком не исполнены, требование Банка о взыскании процентов за пользование кредитом по ставке 17,1 % годовых, начисляемых на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно, подлежит удовлетворению.\n\nРазрешая требование об обращении взыскания на заложенное имущество, суд исходит из следующего.\n\nСогласно пункту 1 статьи 348 Гражданского кодекса Российской Федерации взыскание на заложенное имущество для удовлетворения требований залогодержателя может быть обращено в случае неисполнения или ненадлежащего исполнения должником обеспеченного залогом обязательства.\n\nВ соответствии с пунктом 1 статьи 77 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» жилое помещение, приобретенное либо построенное полностью или частично с использованием кредитных средств банка или иной кредитной организации либо средств целевого займа, предоставленного другим юридическим лицом на приобретение или строительство указанного жилого помещения, находится в залоге с момента государственной регистрации ипотеки в Едином государственном реестре недвижимости.\n\nИз выписки из Единого государственного реестра недвижимости от 04.08.2026 № КУВИ-001/2026-104544681 следует, что Баташова З.М. является собственником квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, Право собственности ответчика и ипотека в силу закона в пользу ПАО «Сбербанк России» зарегистрированы 28.11.2023 (л.д. 66-69).\n\nВ силу пункта 5 статьи 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», если договором об ипотеке не предусмотрено иное, обращение взыскания на имущество, заложенное для обеспечения обязательства, исполняемого периодическими платежами, допускается при систематическом нарушении сроков их внесения, то есть при нарушении сроков внесения платежей более чем три раза в течение 12 месяцев, предшествующих дате обращения в суд или дате направления уведомления об обращении взыскания на заложенное имущество во внесудебном порядке, даже при условии, что каждая просрочка незначительна.\n\nСудом установлено, что в течение двенадцати месяцев, предшествовавших обращению Банка в суд, Баташова З.М. более трех раз нарушила сроки внесения ежемесячных платежей. Продолжительность просрочки превышает три месяца, размер задолженности превышает рыночную стоимость заложенного имущества.\n\nУказанные обстоятельства исключают признание допущенного нарушения крайне незначительным, а требований залогодержателя - явно несоразмерными стоимости заложенного имущества. Основания для отказа в обращении взыскания на заложенное имущество, предусмотренные статьей 348 Гражданского кодекса Российской Федерации и статьей 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», отсутствуют.\n\nЗапреты на совершение регистрационных действий в отношении квартиры, установленные судебными приставами-исполнителями после государственной регистрации ипотеки в пользу Банка, не прекращают ипотеку и не препятствуют обращению взыскания на заложенное имущество.\n\nПри таких обстоятельствах требование Банка об обращении взыскания на принадлежащую Баташовой З.М. квартиру подлежит удовлетворению с определением в соответствии с пунктом 1 статьи 56 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» способа ее реализации путем продажи с публичных торгов.\n\nПо смыслу подпункта 4 пункта 2 статьи 54 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» при определении начальной продажной цены заложенного имущества на основании отчета оценщика она устанавливается в размере 80 % рыночной стоимости имущества.\n\nСогласно заключению ООО «Мобильный оценщик» № 2-260622-3131506 от 22.06.2026 рыночная стоимость заложенной квартиры составляет 4 136 000,00 руб. (л.д. 54-57). Заключение содержит характеристики объекта оценки, сведения об объектах-аналогах и примененных корректировках. Доказательств иной рыночной стоимости имущества суду не представлено.\n\nТаким образом, начальная продажная цена заложенной квартиры подлежит установлению в размере 3 308 800,00 руб. (4 136 000,00 руб. * 80 %).\n\nВ соответствии с частью 1 статьи 98 Гражданского процессуального кодекса Российской Федерации с Баташовой З.М. в пользу ПАО «Сбербанк России» подлежат взысканию расходы по уплате государственной пошлины, подтвержденные платежным поручением № 182232 от 01.10.2026 (л.д. 13).\n\nНа основании изложенного, руководствуясь статьями 194 - 199, 235 Гражданского процессуального кодекса Российской Федерации, суд\n\nр е ш и л :\n\nисковые требования ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество удовлетворить.\n\nРасторгнуть кредитный договор № 73660997 от 27.11.2023, заключенный между ПАО «Сбербанк России» и Баташовой Заремой Махмудовной.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» задолженность по кредитному договору № 73660997 от 27.11.2023 за период с 27.02.2026 по 17.09.2026 в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб., всего взыскать 5 515 316,66 руб.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» проценты за пользование кредитом по ставке 17,1 % годовых, начисляемые на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно.\n\nОбратить взыскание на принадлежащее Баташовой Зареме Махмудовне на праве собственности заложенное недвижимое имущество - квартиру общей площадью 48 кв. м, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, определив способ реализации заложенного имущества путем продажи с публичных торгов и установив начальную продажную цену в размере 3 308 800,00 руб.\n\nОтветчик вправе подать в Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры заявление об отмене заочного решения суда в течение семи дней со дня вручения ей копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в суд Ханты-Мансийского автономного округа – Югры через Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении заявления об отмене заочного решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешен судом, заочное решение суда может быть обжаловано в апелляционном порядке в течение одного месяца по истечении срока подачи ответчиком заявления об отмене этого решения суда, а в случае, если такое заявление подано, – в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nПредседательствующий подпись А.У. Котельников\n\nКопия верна:\n\nПредседательствующий А.У. Котельников\n\nОригинал решения находится в Пыть-Яхском городском суде\n\nв гражданском деле № 2-902/2026.\n\nРешение не вступило в законную силу.",
+        "act_received_at": "2026-12-15T02:48:50+00:00",
+        "act_source_url": "https://pth--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=286882118&case_uid=aa855591-9c1d-4d62-9eb4-749e3c19efbe&delo_id=1540005&new=0",
+        "act_decision_date": "03.12.2026",
         "events": [
           {
             "date": "19.10.2026",
@@ -218007,13 +218108,7 @@
             "name": "Дело сдано в отдел судебного делопроизводства",
             "posted_at": "04.12.2026"
           }
-        ],
-        "act_detected_at": "2026-12-15",
-        "act_notification_kind": "new_publication",
-        "act_text": "ЗАОЧНОЕ РЕШЕНИЕ\n\nИменем Российской Федерации\n\n03.12.2026 город Пыть-Ях\n\nПыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в составе председательствующего судьи Котельникова А.У., при секретаре Тимощенко И.А., рассмотрев в открытом судебном заседании гражданское дело по исковому заявлению ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество,\n\nу с т а н о в и л :\n\nПАО «Сбербанк России» обратилось в суд с вышеуказанным иском, обосновывая требования тем, что 27.11.2023 между Банком и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого заемщику предоставлен кредит в размере 4 000 000,00 руб. под 17,1 % годовых сроком на 360 месяцев. Кредит предоставлен на приобретение квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, В обеспечение исполнения обязательств по кредитному договору приобретенная квартира передана Банку в залог. Согласно условиям кредитного договора погашение кредита осуществляется ежемесячными аннуитетными платежами, одновременно с которыми заемщик обязана уплачивать проценты за пользование кредитом. За несвоевременное внесение ежемесячного платежа в счет погашения основного долга и уплаты процентов предусмотрено начисление неустойки. Обязательства заемщика считаются исполненными после возврата всей суммы кредита, уплаты процентов, неустойки и возмещения расходов, связанных со взысканием задолженности. Банк свои обязательства по кредитному договору исполнил, предоставив заемщику предусмотренную договором сумму кредита, однако Баташова З.М. принятые на себя обязательства надлежащим образом не исполняла, неоднократно нарушала установленные сроки внесения платежей в счет погашения основного долга и процентов за пользование кредитом, в результате чего образовалась просроченная задолженность. В связи с допущенной просрочкой Банк направил ответчику требования о досрочном возврате всей суммы кредита, уплате начисленных процентов и неустойки, а также о расторжении кредитного договора, которые оставлены без исполнения. Задолженность по кредитному договору за период с 27.02.2026 по 17.09.2026 составляет 5 413 422,66 руб., в том числе просроченный основной долг - 3 989 629,04 руб., просроченные проценты - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nСсылаясь на существенное нарушение ответчиком условий кредитного договора, ПАО «Сбербанк России» с учетом заявления об исправлении описок, допущенных в просительной части искового заявления, поступившего в суд 23.10.2026, просит расторгнуть кредитный договор № 73660997 от 27.11.2023, взыскать с Баташовой З.М. задолженность в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб.\n\nКроме того, истец просит взыскать с Баташовой З.М. проценты по ставке 17,1 % годовых, начисляемые на остаток задолженности по основному долгу в размере 3 989 629,04 руб., начиная с 18.09.2026 до дня вступления решения суда о расторжении кредитного договора в законную силу, а также обратить взыскание на заложенную квартиру, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, установив начальную продажную цену имущества в размере 3 308 800,00 руб.\n\nНа основании ст. 233 и ч. 4 ст. 167 Гражданского процессуального кодекса Российской Федерации дело рассмотрено в порядке заочного производства в отсутствие сторон, извещенных о месте и времени судебного разбирательства в установленном порядке.\n\nИсследовав материалы дела, суд приходит к следующим выводам.\n\nИз положений ст. 309, 310 Гражданского кодекса Российской Федерации следует, что обязательства должны исполняться надлежащим образом в соответствии с условиями обязательства и требованиями закона, односторонний отказ от исполнения обязательства не допускается.\n\nПункт 1 статьи 810 Гражданского кодекса Российской Федерации предусматривает обязанность заемщика возвратить полученную сумму займа в срок и порядке, которые предусмотрены договором займа.\n\nСогласно пункту 1 статьи 809, пункта 1 статьи 819 Гражданского кодекса Российской Федерации займодавец имеет право на получение с заемщика процентов на сумму займа в размере и в порядке, определенных договором.\n\nПункт 2 статьи 811 Гражданского кодекса Российской Федерации разрешает заимодавцу в случае нарушения заемщиком срока установленного для возврата очередной части займа потребовать досрочного возврата всей оставшейся суммы займа с причитающимися процентами.\n\nВ судебном заседании установлено, что 27.11.2023 между ПАО «Сбербанк России» и Баташовой З.М. заключен кредитный договор № 73660997, по условиям которого Банк обязался предоставить кредит на приобретение готового жилья, а заемщик обязалась возвратить полученные денежные средства и уплатить проценты за пользование ими (л.д. 36-39).\n\nВ соответствии с п. 1 кредитного договора сумма кредита составила 4 000 000,00 руб. Согласно п. 2 кредитного договора договор вступает в силу с даты его подписания сторонами и действует до полного исполнения ими принятых обязательств, при этом срок возврата кредита установлен по истечении 360 месяцев с даты его фактического предоставления.\n\nВ соответствии с п. 4 кредитного договора процентная ставка за пользование кредитом установлена в размере 17,1 % годовых. При расторжении (прекращении действия) договора об обслуживании пакета услуг «Домклик Плюс» либо отсутствии платы за его обслуживание предусмотрена возможность увеличения процентной ставки на один процентный пункт.\n\nСогласно п. 7 кредитного договора погашение задолженности осуществляется посредством внесения 360 ежемесячных аннуитетных платежей. Платежной датой определено 27-е число каждого месяца, начиная с 27.12.2023.\n\nВ силу п. 9 кредитного договора погашение кредита осуществляется в соответствии с Общими условиями кредитования путем перечисления денежных средств со счета заемщика или третьего лица, открытого у Банка.\n\nПунктом 13 кредитного договора предусмотрено, что за несвоевременное перечисление платежа в счет погашения кредита и (или) уплаты процентов за пользование кредитом заемщик уплачивает неустойку в размере 15 % годовых, начисляемую на сумму просроченного платежа за период со дня, следующего за установленной договором датой исполнения обязательства, по день погашения просроченной задолженности включительно. За несвоевременное страхование (возобновление страхования) заложенного имущества предусмотрено начисление неустойки в размере половины установленной договором процентной ставки на остаток задолженности по кредиту за соответствующий период нарушения обязательства.\n\nВ соответствии с п. 12 кредитного договора кредит предоставлен для приобретения квартиры, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, и оплаты иных неотделимых улучшений.\n\nСогласно представленным истцом документам общая площадь квартиры составляет 48 кв. м, кадастровый номер объекта недвижимости 86:15:0101012:1412.\n\nВ силу п. 11 кредитного договора в обеспечение своевременного и полного исполнения обязательств заемщик обязалась предоставить Банку в залог объект недвижимости, указанный в п. 12 кредитного договора. Залоговая стоимость объекта недвижимости определяется в размере 90 % его стоимости, установленной в соответствии с отчетом об оценке либо допустимой стоимостью объекта недвижимости, рассчитанной Банком.\n\nПАО «Сбербанк России» принятые на себя обязательства исполнило в полном объеме, предоставив Баташовой З.М. кредит в размере 4 000 000,00 руб., что подтверждается заявлением заемщика на зачисление кредита от 27.11.2023, справкой о зачислении кредитных денежных средств и сведениями о движении задолженности по кредитному договору. Денежные средства зачислены на счет заемщика 27.11.2023, кредиту присвоен ссудный счет\n\nКак следует из представленного Банком расчета задолженности, 25.06.2024 Баташовой З.М. предоставлены ипотечные каникулы, в связи с чем условия исполнения обязательств по кредитному договору изменены.\n\n11.08.2025 между сторонами заключено дополнительное соглашение № 1 к кредитному договору, которым определен размер задолженности на дату реструктуризации в сумме 4 654 912,07 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 632 933,51 руб., признанная заемщиком неустойка - 32 349,52 руб. (л.д. 24-26).\n\nУказанным соглашением заемщику предоставлены отсрочка погашения основного долга с 27.08.2025 по 27.01.2026 и отсрочка погашения начисляемых процентов с 12.08.2025 по 27.01.2026 с установлением минимального ежемесячного платежа в размере 10 % от суммы начисленных процентов на дату платежа. Согласно согласованному сторонами графику платежей от 11.08.2025 начиная с 27.02.2026 размер ежемесячного платежа составляет 62 659,14 руб.\n\nИз истории погашений по кредитному договору следует, что Баташовой З.М. внесены денежные средства в общей сумме 624 955,75 руб., из которых 10 370,96 руб. направлено на погашение основного долга, 591 663,91 руб. - на уплату процентов, 22 920,88 руб. - на погашение неустойки. Последний платеж в размере 7 103,88 руб. произведен 11.02.2026.\n\nНачиная с 27.02.2026 ответчик предусмотренные графиком платежи не вносила, вследствие чего образовалась просроченная задолженность.\n\nВ связи с нарушением заемщиком условий кредитного договора Банком выставлены требования от 03.08.2026 о досрочном возврате всей оставшейся суммы кредита, уплате процентов и неустойки в срок не позднее 02.09.2026, содержащие также предложение о расторжении кредитного договора.\n\nСогласно представленному Банком расчету задолженность по кредитному договору по состоянию на 17.09.2026 составляет 5 413 422,66 руб., в том числе основной долг - 3 989 629,04 руб., проценты за пользование кредитом - 1 371 569,08 руб., неустойка - 52 224,54 руб.\n\nПроверяя представленный истцом расчет, суд установил, что остаток основного долга составляет 4 000 000,00 руб. - 10 370,96 руб. = 3 989 629,04 руб. и соответствует размеру основного долга, согласованному сторонами при реструктуризации задолженности.\n\nСогласно приложению № 3 к расчету задолженности размер процентов, вынесенных на просрочку с учетом операций по реструктуризации, составляет 1 978 155,89 руб., сумма погашений и иных операций, уменьшающих задолженность составляет 606 586,81 руб. Остаток задолженности по процентам составляет 1 371 569,08 руб. (л.д. 33-34).\n\nСовокупный остаток задолженности по неустойкам, отраженный в приложениях № 2, 3, 5 и 6 к расчету задолженности, составляет 532,49 руб. + 17 869,43 руб. + 1 978,42 руб. + 31 844,20 руб. = 52 224,54 руб.\n\nТаким образом, общий размер задолженности составляет 3 989 629,04 руб. + 1 371 569,08 руб. + 52 224,54 руб. = 5 413 422,66 руб.\n\nУчитывая размер неисполненного обязательства, характер и продолжительность допущенных ответчиком нарушений, суд не усматривает явной несоразмерности начисленной неустойки последствиям нарушения обязательства и оснований для ее уменьшения в соответствии со статьей 333 Гражданского кодекса Российской Федерации.\n\nУстановив факт надлежащего исполнения Банком обязательств по предоставлению кредита и систематического нарушения Баташовой З.М. сроков возврата кредита и уплаты процентов, суд приходит к выводу о наличии оснований для досрочного взыскания с ответчика задолженности по кредитному договору № 73660997 от 27.11.2023 в установленном судом размере.\n\nПо смыслу пункта 2 статьи 450 Гражданского кодекса Российской Федерации существенное нарушение договора одной из сторон является основанием для его расторжения по решению суда по требованию другой стороны.\n\nДлительное неисполнение Баташовой З.М. обязательств по возврату кредита и уплате процентов, в том числе после предоставления ипотечных каникул и реструктуризации задолженности, лишило Банк возможности получать причитающиеся ему денежные средства в согласованные сторонами сроки. Допущенное ответчиком нарушение условий кредитного договора суд признает существенным.\n\nПри установленных обстоятельствах требование Банка о расторжении кредитного договора № 73660997 от 27.11.2023 подлежит удовлетворению.\n\nПо смыслу пункта 1 статьи 809, пункта 1 статьи 819 и пункта 3 статьи 453 Гражданского кодекса Российской Федерации до вступления в законную силу решения суда о расторжении кредитного договора обязанность заемщика по уплате процентов за пользование кредитом сохраняется в соответствии с действующими условиями договора.\n\nПоскольку обязательства по возврату кредита ответчиком не исполнены, требование Банка о взыскании процентов за пользование кредитом по ставке 17,1 % годовых, начисляемых на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно, подлежит удовлетворению.\n\nРазрешая требование об обращении взыскания на заложенное имущество, суд исходит из следующего.\n\nСогласно пункту 1 статьи 348 Гражданского кодекса Российской Федерации взыскание на заложенное имущество для удовлетворения требований залогодержателя может быть обращено в случае неисполнения или ненадлежащего исполнения должником обеспеченного залогом обязательства.\n\nВ соответствии с пунктом 1 статьи 77 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» жилое помещение, приобретенное либо построенное полностью или частично с использованием кредитных средств банка или иной кредитной организации либо средств целевого займа, предоставленного другим юридическим лицом на приобретение или строительство указанного жилого помещения, находится в залоге с момента государственной регистрации ипотеки в Едином государственном реестре недвижимости.\n\nИз выписки из Единого государственного реестра недвижимости от 04.08.2026 № КУВИ-001/2026-104544681 следует, что Баташова З.М. является собственником квартиры общей площадью 48 кв. м, расположенной по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, Право собственности ответчика и ипотека в силу закона в пользу ПАО «Сбербанк России» зарегистрированы 28.11.2023 (л.д. 66-69).\n\nВ силу пункта 5 статьи 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», если договором об ипотеке не предусмотрено иное, обращение взыскания на имущество, заложенное для обеспечения обязательства, исполняемого периодическими платежами, допускается при систематическом нарушении сроков их внесения, то есть при нарушении сроков внесения платежей более чем три раза в течение 12 месяцев, предшествующих дате обращения в суд или дате направления уведомления об обращении взыскания на заложенное имущество во внесудебном порядке, даже при условии, что каждая просрочка незначительна.\n\nСудом установлено, что в течение двенадцати месяцев, предшествовавших обращению Банка в суд, Баташова З.М. более трех раз нарушила сроки внесения ежемесячных платежей. Продолжительность просрочки превышает три месяца, размер задолженности превышает рыночную стоимость заложенного имущества.\n\nУказанные обстоятельства исключают признание допущенного нарушения крайне незначительным, а требований залогодержателя - явно несоразмерными стоимости заложенного имущества. Основания для отказа в обращении взыскания на заложенное имущество, предусмотренные статьей 348 Гражданского кодекса Российской Федерации и статьей 54.1 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)», отсутствуют.\n\nЗапреты на совершение регистрационных действий в отношении квартиры, установленные судебными приставами-исполнителями после государственной регистрации ипотеки в пользу Банка, не прекращают ипотеку и не препятствуют обращению взыскания на заложенное имущество.\n\nПри таких обстоятельствах требование Банка об обращении взыскания на принадлежащую Баташовой З.М. квартиру подлежит удовлетворению с определением в соответствии с пунктом 1 статьи 56 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» способа ее реализации путем продажи с публичных торгов.\n\nПо смыслу подпункта 4 пункта 2 статьи 54 Федерального закона от 16.07.1998 № 102-ФЗ «Об ипотеке (залоге недвижимости)» при определении начальной продажной цены заложенного имущества на основании отчета оценщика она устанавливается в размере 80 % рыночной стоимости имущества.\n\nСогласно заключению ООО «Мобильный оценщик» № 2-260622-3131506 от 22.06.2026 рыночная стоимость заложенной квартиры составляет 4 136 000,00 руб. (л.д. 54-57). Заключение содержит характеристики объекта оценки, сведения об объектах-аналогах и примененных корректировках. Доказательств иной рыночной стоимости имущества суду не представлено.\n\nТаким образом, начальная продажная цена заложенной квартиры подлежит установлению в размере 3 308 800,00 руб. (4 136 000,00 руб. * 80 %).\n\nВ соответствии с частью 1 статьи 98 Гражданского процессуального кодекса Российской Федерации с Баташовой З.М. в пользу ПАО «Сбербанк России» подлежат взысканию расходы по уплате государственной пошлины, подтвержденные платежным поручением № 182232 от 01.10.2026 (л.д. 13).\n\nНа основании изложенного, руководствуясь статьями 194 - 199, 235 Гражданского процессуального кодекса Российской Федерации, суд\n\nр е ш и л :\n\nисковые требования ПАО «Сбербанк России» к Баташовой Зареме Махмудовне о взыскании задолженности по кредитному договору, его расторжении и обращении взыскания на заложенное имущество удовлетворить.\n\nРасторгнуть кредитный договор № 73660997 от 27.11.2023, заключенный между ПАО «Сбербанк России» и Баташовой Заремой Махмудовной.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» задолженность по кредитному договору № 73660997 от 27.11.2023 за период с 27.02.2026 по 17.09.2026 в размере 5 413 422,66 руб., а также расходы по уплате государственной пошлины в размере 101 894,00 руб., всего взыскать 5 515 316,66 руб.\n\nВзыскать с Баташовой Заремы Махмудовны в пользу ПАО «Сбербанк России» проценты за пользование кредитом по ставке 17,1 % годовых, начисляемые на остаток основного долга в размере 3 989 629,04 руб. с учетом его последующего уменьшения в случае погашения задолженности, начиная с 18.09.2026 по день вступления решения суда в законную силу включительно.\n\nОбратить взыскание на принадлежащее Баташовой Зареме Махмудовне на праве собственности заложенное недвижимое имущество - квартиру общей площадью 48 кв. м, расположенную по адресу: Ханты-Мансийский автономный округ – Югра, г. Пыть-Ях, определив способ реализации заложенного имущества путем продажи с публичных торгов и установив начальную продажную цену в размере 3 308 800,00 руб.\n\nОтветчик вправе подать в Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры заявление об отмене заочного решения суда в течение семи дней со дня вручения ей копии этого решения.\n\nОтветчиком заочное решение суда может быть обжаловано в апелляционном порядке в суд Ханты-Мансийского автономного округа – Югры через Пыть-Яхский городской суд Ханты-Мансийского автономного округа – Югры в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении заявления об отмене заочного решения суда.\n\nИными лицами, участвующими в деле, а также лицами, которые не были привлечены к участию в деле и вопрос о правах и об обязанностях которых был разрешен судом, заочное решение суда может быть обжаловано в апелляционном порядке в течение одного месяца по истечении срока подачи ответчиком заявления об отмене этого решения суда, а в случае, если такое заявление подано, – в течение одного месяца со дня вынесения определения суда об отказе в удовлетворении этого заявления.\n\nПредседательствующий подпись А.У. Котельников\n\nКопия верна:\n\nПредседательствующий А.У. Котельников\n\nОригинал решения находится в Пыть-Яхском городском суде\n\nв гражданском деле № 2-902/2026.\n\nРешение не вступило в законную силу.",
-        "act_received_at": "2026-12-15T02:48:50+00:00",
-        "act_source_url": "https://pth--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=286882118&case_uid=aa855591-9c1d-4d62-9eb4-749e3c19efbe&delo_id=1540005&new=0",
-        "act_decision_date": "03.12.2026"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -218162,13 +218257,13 @@
         "judicial_uid": "86RS0004-01-2026-018930-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8733/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "post_decision_hearing_emitted": "13.12.2026",
         "decision_date": "13.12.2026",
         "resolved_emitted": false,
@@ -218266,13 +218361,13 @@
         "judicial_uid": "86RS0002-01-2026-008181-38",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-5645/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -218367,7 +218462,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-9276/2026|02.12.2026": {
       "created_at": "2026-12-04",
@@ -218506,12 +218601,12 @@
         "srv_num": 1,
         "material_number": "М-5200/2026",
         "accepted_pending_emit": false,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0002-01-2026-007558-64",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "03.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -218597,7 +218692,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "ugorsk--hmao.sudrf.ru|1|2-391/2022|17.06.2022": {
       "created_at": "2026-12-07",
@@ -219443,14 +219538,14 @@
         "link": "278786903|8c1e639a-0849-44d1-95c7-0f20327afc65",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-006964-03",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "30.11.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -219527,7 +219622,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-11048/2026|01.12.2026": {
       "created_at": "2026-12-07",
@@ -219549,14 +219644,14 @@
         "judicial_uid": "86RS0004-01-2026-019977-46",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-9274/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
         "accepted_emitted": true,
-        "act_absent_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "writs": [
           {
             "issue_date": "10.10.2026",
@@ -219639,7 +219734,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-10116/2026|02.12.2026": {
       "created_at": "2026-12-07",
@@ -219661,13 +219756,13 @@
         "judicial_uid": "86RS0004-01-2026-018046-19",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8298/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -219745,7 +219840,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-8967/2026|02.12.2026": {
       "created_at": "2026-12-07",
@@ -219888,18 +219983,18 @@
         "judicial_uid": "86RS0002-01-2026-011742-25",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8044/2026",
         "accepted_pending_emit": false,
         "writ_watch_status": "closed",
         "writ_watch_reason": "writ_not_required",
-        "writ_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "",
-        "act_absent_checked_at": "2026-12-14",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "termination_date": "07.12.2026",
         "writ_expected": false,
         "events": [
@@ -220213,11 +220308,11 @@
         "judicial_uid": "86RS0003-02-2026-000534-81",
         "delo_id": 1540005,
         "srv_num": 2,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2-446/2026",
         "accepted_pending_emit": false,
         "decision_date": "07.12.2026",
@@ -220294,7 +220389,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "uganskray--hmao.sudrf.ru|1|2-3195/2026|04.12.2026": {
       "created_at": "2026-12-09",
@@ -220316,11 +220411,11 @@
         "judicial_uid": "86RS0007-01-2026-001468-27",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "04.12.2026",
         "resolved_emitted": true,
         "motivirovka_emitted": true,
@@ -220407,7 +220502,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-10539/2026|01.12.2026": {
       "created_at": "2026-12-09",
@@ -220429,14 +220524,14 @@
         "judicial_uid": "86RS0004-01-2026-017766-83",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-8232/2026",
         "accepted_pending_emit": false,
         "accepted_emitted": true,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -220523,7 +220618,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "kogalym--hmao.sudrf.ru|1|2-1157/2026|03.12.2026": {
       "created_at": "2026-12-09",
@@ -221249,14 +221344,14 @@
         "link": "272996758|bceb2b7f-35bf-4779-967c-a3c227e62f32",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0002-01-2026-005438-22",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "08.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -221344,7 +221439,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "vartovgor--hmao.sudrf.ru|1|2-4501/2026|10.11.2026": {
       "created_at": "2026-12-10",
@@ -221619,11 +221714,11 @@
         "judicial_uid": "86RS0007-01-2026-005892-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-2834/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -221703,7 +221798,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|2-10960/2026|10.12.2026": {
       "created_at": "2026-12-11",
@@ -221725,11 +221820,11 @@
         "judicial_uid": "86RS0004-01-2026-019525-44",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9051/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -221834,7 +221929,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "rdj--hmao.sudrf.ru|1|9-197/2026|": {
       "created_at": "2026-12-14",
@@ -221932,11 +222027,11 @@
         "judicial_uid": "86RS0007-01-2026-006442-43",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-3081/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -222016,7 +222111,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "hmray--hmao.sudrf.ru|1|2-4055/2026|10.12.2026": {
       "created_at": "2026-12-14",
@@ -222244,11 +222339,11 @@
         "judicial_uid": "86RS0004-01-2026-020468-28",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-9393/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -222328,7 +222423,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "vartovgor--hmao.sudrf.ru|1|2-9349/2026|11.12.2026": {
       "created_at": "2026-12-14",
@@ -222350,11 +222445,11 @@
         "judicial_uid": "86RS0002-01-2026-009994-31",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-6867/2026",
         "accepted_pending_emit": false,
         "writs": [
@@ -222444,7 +222539,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "nyagan--hmao.sudrf.ru|1|2-1278/2026|11.12.2026": {
       "created_at": "2026-12-14",
@@ -222824,13 +222919,13 @@
         "judicial_uid": "86RS0007-01-2026-004578-09",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "material_number": "М-2271/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "11.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -222927,7 +223022,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "vartovgor--hmao.sudrf.ru|1|2-8644/2026|07.12.2026": {
       "created_at": "2026-12-14",
@@ -222948,14 +223043,14 @@
         "act_date": "",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
         "judicial_uid": "86RS0002-01-2026-007437-39",
         "material_number": "М-5135/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "decision_date": "07.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -223057,7 +223152,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "hmray--hmao.sudrf.ru|1|2-4056/2026|10.12.2026": {
       "created_at": "2026-12-14",
@@ -223079,11 +223174,11 @@
         "judicial_uid": "86RS0001-01-2026-006012-02",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-14",
-        "writ_checked_at": "2026-12-14",
-        "act_absent_checked_at": "2026-12-14",
+        "last_checked_at": "2026-12-15",
+        "writ_checked_at": "2026-12-15",
+        "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-14",
+        "fi_act_checked_at": "2026-12-15",
         "material_number": "М-3526/2026",
         "accepted_pending_emit": false,
         "decision_date": "10.12.2026",
@@ -223161,7 +223256,7 @@
         "current_stage": "first_instance"
       },
       "long_wait": false,
-      "next_check_at": "2026-12-21"
+      "next_check_at": "2026-12-22"
     },
     "surggor--hmao.sudrf.ru|1|9-2122/2026|": {
       "created_at": "2026-12-15",
@@ -223318,6 +223413,13 @@
         "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-12-15",
+        "decision_date": "14.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-29",
+        "writ_awaited_since": "2027-01-29",
+        "default_judgment": true,
         "events": [
           {
             "date": "12.11.2026",
@@ -223372,11 +223474,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН ЧАСТИЧНО",
             "posted_at": "07.12.2026"
           }
-        ],
-        "decision_date": "14.12.2026",
-        "resolved_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -223417,6 +223515,12 @@
         "act_absent_checked_at": "2026-12-15",
         "fi_act_watch_baseline_version": 1,
         "fi_act_checked_at": "2026-12-15",
+        "decision_date": "10.12.2026",
+        "resolved_emitted": true,
+        "writ_watch_status": "waiting",
+        "writ_watch_reason": "awaiting_writ",
+        "legal_force_est": "2027-01-26",
+        "writ_awaited_since": "2027-01-26",
         "events": [
           {
             "date": "30.01.2026",
@@ -223534,11 +223638,7 @@
             "ground": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН ЧАСТИЧНО",
             "posted_at": "26.11.2026"
           }
-        ],
-        "decision_date": "10.12.2026",
-        "resolved_emitted": true,
-        "writ_watch_status": "waiting",
-        "writ_watch_reason": "awaiting_writ"
+        ]
       },
       "status": "waiting",
       "reason": "awaiting_writ",
@@ -227195,13 +227295,13 @@
     "0": {
       "stage": "first_instance",
       "keys": {
-        "first_instance": "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=274502867&case_uid=39b9999f-ef05-43fe-8404-08706e7517f3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1"
+        "first_instance": "first_instance|https://vartovray--hmao.sudrf.ru/modules.php?case_id=274499963&case_uid=b2100ac2-6cab-4d74-9dc1-6019bbb2ecb8&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1"
       }
     },
     "1": {
       "stage": "first_instance",
       "keys": {
-        "first_instance": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=282127490&case_uid=436c698e-7581-45aa-9453-fc9386c5b8bf&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
+        "first_instance": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=281471029&case_uid=0de319f0-1672-4d27-98d0-3f55a3c9a64c&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
         "cassation": "cassation|https://7kas.sudrf.ru/modules.php?case_id=18588929&case_uid=210a8cd0-a537-4c18-ac1a-eb305875f730&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
         "appeal": "appeal|https://oblsud--hmao.sudrf.ru/modules.php?case_id=27122078&case_uid=1a06bdcc-f2b9-43b2-a634-53881378c0c8&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1"
       }
