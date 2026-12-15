@@ -7,7 +7,7 @@ from pathlib import Path
 import tempfile
 from zoneinfo import ZoneInfo
 
-from court_monitor.regions.tyumen import FIRST_INSTANCE_COURTS as TYUMEN_FIRST_INSTANCE
+from court_monitor import captcha_scope
 
 PRIMARY_PROVIDER = 'openrouter'
 FALLBACK_PROVIDER = 'openrouter'
@@ -17,7 +17,8 @@ FALLBACK_MODEL = 'nvidia/nemotron-3.5-super-vl:free'
 DOMAIN = 'oblsud--hmao.sudrf.ru'
 # Справочник для проверки домена и подписей отчёта, включая прежние поиски.
 # Разрешение на новый поиск проверяет appeal_captcha.enabled_for.
-TYUMEN_COURTS = {c.domain: c.name for c in TYUMEN_FIRST_INSTANCE}
+TYUMEN_COURTS = {s.domain: s.court.name for s in captcha_scope.registry('tyumen')
+                  if s.section == 'first_instance'}
 MAX_ATTEMPTS = 3
 # Дата исторического тарифа — резерв для старых записей аудита.
 TARIFF_DATE = '2026-10-10'
@@ -71,8 +72,12 @@ def persist(value, telemetry_path):
     """
     if not telemetry_path:
         return
-    fi = value.get('region') == 'tyumen' and value.get('court') in TYUMEN_COURTS
-    prefix = 'fi_captcha_' + value['court'] if fi else 'appeal_captcha'
+    scope = captcha_scope.recorded(value)
+    if scope is None:
+        return
+    prefix = scope.bucket
+    if prefix != 'appeal_captcha':
+        prefix += '_' + scope.storage_key.replace(':', '_')
     target = Path(telemetry_path).with_name(prefix + '_last_search.json')
     temporary = None
     try:
@@ -86,8 +91,8 @@ def persist(value, telemetry_path):
             os.fsync(stream.fileno())
         os.replace(temporary, target)  # tempfile создаёт файл с правами 0600.
         # Keep checkpoints of earlier searches across a killed parser as well.
-        day_path = target.with_name('fi_captcha_day.json' if fi else 'appeal_captcha_day.json')
-        previous = read_day(telemetry_path, first_instance=fi)
+        day_path = target.with_name(scope.bucket + '_day.json')
+        previous = read_day(telemetry_path, bucket=scope.bucket)
         day = day_summary([*(previous.get('searches') or []), value],
                           value.get('region'), str(value.get('at') or '')[:10])
         with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=target.parent,
@@ -107,11 +112,11 @@ def persist(value, telemetry_path):
                 pass
 
 
-def read_day(telemetry_path, *, first_instance=False):
+def read_day(telemetry_path, *, first_instance=False, bucket=None):
     if not telemetry_path:
         return {}
     try:
-        filename = 'fi_captcha_day.json' if first_instance else 'appeal_captcha_day.json'
+        filename = (bucket or ('fi_captcha' if first_instance else 'appeal_captcha')) + '_day.json'
         value = json.loads(Path(telemetry_path).with_name(filename).read_text())
         return value if isinstance(value, dict) else {}
     except (OSError, ValueError):
@@ -140,30 +145,28 @@ def new_audit(*, region='hmao', court=DOMAIN, delo_id=5):
     }
 
 
-def scoped(value, region, date, *, court=None):
-    """Чужой регион/раздел или вчерашний успех не становятся текущим результатом."""
-    if (not isinstance(value, dict) or value.get('region') != region
-            or not ((region == 'hmao' and value.get('court') == DOMAIN and value.get('delo_id') == 5)
-                    or (region == 'tyumen' and value.get('court') in TYUMEN_COURTS
-                        and value.get('delo_id') == 1540005))
-            or (court is not None and value.get('court') != court)
-            or str(value.get('at') or '')[:10] != date):
+def scoped(value, region, date, *, court=None, scope=None):
+    """Чужая территория, площадка и раздел не подтверждают выбранный поиск."""
+    actual = captcha_scope.recorded(value)
+    if (actual is None or actual.region != region or str(value.get('at') or '')[:10] != date
+            or (scope is not None and actual != scope)
+            or (court is not None and actual.domain != court)):
         return {}
     return value
 
 
-def day_summary(values, region, date, *, court=None):
+def day_summary(values, region, date, *, court=None, scope=None):
     """Deduplicate checkpoints of each real search; skips never erase its work."""
     searches = {}
     for value in values:
-        value = scoped(value, region, date, court=court)
+        value = scoped(value, region, date, court=court, scope=scope)
         if not value:
             continue
         for item in [value.get('last_search'), value]:
-            item = scoped(item, region, date, court=value['court'])
+            item = scoped(item, region, date, scope=captcha_scope.recorded(value))
             if not item or item.get('status') in {'skipped_today', 'skipped_retry_only', 'not_started'}:
                 continue
-            searches[(item['at'], item['court'])] = {k: v for k, v in item.items() if k != 'last_search'}
+            searches[(item['at'], captcha_scope.recorded(item).key)] = {k: v for k, v in item.items() if k != 'last_search'}
     if not searches:
         return {}
     ordered = [searches[k] for k in sorted(searches)]
@@ -180,14 +183,21 @@ def day_summary(values, region, date, *, court=None):
 
 
 def court_label(value):
-    return TYUMEN_COURTS.get(value.get('court'), 'апелляция суда ХМАО')
+    scope = captcha_scope.recorded(value)
+    if scope is None:
+        return 'неизвестный источник'
+    if scope.bucket == 'appeal_captcha':
+        return 'апелляция суда ХМАО'
+    if scope.section == 'appeal':
+        return 'апелляция · ' + scope.court.name
+    return scope.court.name
 
 
 def action(value):
     status = value.get('status')
     if status in {'skipped_today', 'skipped_retry_only'}:
         previous = scoped(value.get('last_search'), value.get('region'), str(value.get('at') or '')[:10],
-                          court=value.get('court'))
+                          scope=captcha_scope.recorded(value))
         if previous:
             return action({k: v for k, v in previous.items() if k != 'last_search'})
     if not value or status in NORMAL:

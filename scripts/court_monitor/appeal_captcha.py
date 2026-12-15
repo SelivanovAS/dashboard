@@ -1,14 +1,11 @@
-"""Распознавание капчи апелляции ХМАО и выбранных судов первой инстанции Тюмени.
+"""Обработка капчи в явно выбранных разделах регионального реестра.
 
 На попытку одна новая картинка и одна отправка кода. При отказе основной
 модели включается резерв до конца поиска; ошибки резерва прекращают поиск.
 """
 import base64
 import binascii
-from dataclasses import dataclass
-from functools import lru_cache
 from html.parser import HTMLParser
-import logging
 import os
 import math
 import re
@@ -19,9 +16,9 @@ import requests
 
 from court_monitor import config, captcha_audit as audit, host_throttle, netutil, telemetry, openrouter_transport
 from court_monitor import github_captcha
-from court_monitor.regions.tyumen import FI_CAPTCHA_DEFAULT_DOMAINS
+from court_monitor import captcha_scope
 from court_monitor.parsing import (parse_search_page, parse_first_instance_search,
-                                   is_no_data_page, detect_captcha_challenge)
+                                   parse_cassation_search_page, is_no_data_page, detect_captcha_challenge)
 
 ORIGIN = 'https://oblsud.hmao.sudrf.ru'
 FORM_URL = ORIGIN + '/modules.php?name=sud_delo&srv_num=1&name_op=sf&delo_id=5&new=5'
@@ -35,71 +32,16 @@ PROMPT = ('Read the five digits from left to right. Preserve leading zeros and r
 PILOT_SECONDS = 180
 
 
-@dataclass(frozen=True)
-class _Scope:
-    region: str = 'hmao'
-    domain: str = audit.DOMAIN
-    delo_id: int = 5
-    table: str = 'g2_case'
-    name_field: str = 'G2_PARTS__NAMESS'
-    new: int = 5
-
-    @property
-    def origin(self):
-        return 'https://' + self.domain.replace('--', '.')
-
-    @property
-    def hosts(self):
-        return {self.domain, urlsplit(self.origin).netloc}
-
-    @property
-    def form_url(self):
-        return self.origin + f'/modules.php?name=sud_delo&srv_num=1&name_op=sf&delo_id={self.delo_id}&new={self.new}'
-
-
-HMAO_SCOPE = _Scope()
+HMAO_SCOPE = next(s for s in captcha_scope.registry('hmao') if s.bucket == 'appeal_captcha')
 
 
 def _scope_for(court):
-    domain = court.domain.replace('.tum.sudrf.ru', '--tum.sudrf.ru')
-    if domain in audit.TYUMEN_COURTS:
-        return _Scope('tyumen', domain, 1540005, 'g1_case', 'G1_PARTS__NAMESS', 0)
-    if court.domain in ALLOWED_HOSTS:
-        return HMAO_SCOPE
-    return None
-
-
-@lru_cache(maxsize=1)
-def _tyumen_selection(raw):
-    """Без настройки сохраняем прежние суды. Явный список заменяет их целиком."""
-    if raw is None:
-        return FI_CAPTCHA_DEFAULT_DOMAINS
-    if not raw:
-        return frozenset()
-    domains = raw.split(',')
-    selected = frozenset(domains)
-    if len(domains) != len(selected) or not selected.issubset(audit.TYUMEN_COURTS):
-        logging.getLogger(__name__).warning(
-            'Некорректный TYUMEN_FI_CAPTCHA_COURTS. Распознавание в Тюмени отключено.')
-        return frozenset()
-    return selected
+    return captcha_scope.scope_for(config.REGION, court)
 
 
 def enabled_for(court):
     scope = _scope_for(court)
-    if scope is None:
-        return False
-    flag = 'HMAO_APPEAL_CAPTCHA_ENABLED' if scope.region == 'hmao' else 'TYUMEN_FI_CAPTCHA_ENABLED'
-    kind = 'appeal' if scope.region == 'hmao' else 'first_instance'
-    if config.REGION != scope.region or os.environ.get(flag) != '1':
-        return False
-    if scope.region == 'tyumen' and scope.domain not in _tyumen_selection(
-            os.environ.get('TYUMEN_FI_CAPTCHA_COURTS')):
-        return False
-    return (court.enabled and court.source == 'sudrf' and court.court_type == kind
-            and court.delo_id == scope.delo_id and court.srv_num == 1
-            and court._delo_table == scope.table and court._name_field == scope.name_field
-            and court._new_param == scope.new)
+    return scope is not None and scope.key in captcha_scope.selected(config.REGION)
 
 
 class _Stop(Exception):
@@ -147,7 +89,7 @@ class _Form(HTMLParser):
             (self.fields.get('delo_id') == str(self.scope.delo_id)
              and self.fields.get('delo_table') == self.scope.table, 'form_scope'),
             (self.fields.get('new') == str(self.scope.new), 'form_registry'),
-            (self.fields.get('srv_num', '1') == '1', 'form_server'),
+            (self.fields.get('srv_num', '1') == str(self.scope.srv_num), 'form_server'),
             (bool(self.fields.get('captchaid')), 'captcha_id'),
             (bool(self.images), 'image_missing'),
             (len(self.images) == 1, 'image_count'),
@@ -200,13 +142,17 @@ class _ResultRegistry(HTMLParser):
                  and query.get('delo_id') == [str(self.scope.delo_id)]
                  # Формы FI подтверждают new=0, но ссылки выдачи опускают
                  # этот дефолт. Для апелляции явный new=5 по-прежнему обязателен.
-                 and query.get('new', ['0'] if self.scope.region == 'tyumen' else []) == [str(self.scope.new)]
-                 and query.get('srv_num', ['1']) == ['1'])
+                 and query.get('new', ['0'] if self.scope.section == 'first_instance' else []) == [str(self.scope.new)]
+                 and query.get('srv_num', ['1']) == [str(self.scope.srv_num)])
         key = cid[0] + '|' + uid[0]
         self.cards[key] = self.cards.get(key, True) and valid
 
     def matches(self, rows):
-        return all(self.cards.get(row.get('Ссылка', row.get('link', ''))) is True for row in rows)
+        def row_id(row):
+            if self.scope.section in ('cassation', 'presidium'):
+                return str(row['case_id']) + '|' + str(row['case_uid'])
+            return row.get('Ссылка', row.get('link', ''))
+        return all(self.cards.get(row_id(row)) is True for row in rows)
 
 
 def _timeout(remaining):
@@ -329,11 +275,12 @@ class Pilot:
             raise ValueError('Суд не подключён к распознаванию капчи')
         self.value = audit.new_audit(region=self.scope.region, court=self.scope.domain,
                                      delo_id=self.scope.delo_id)
+        self.value.update(section=self.scope.section, srv_num=self.scope.srv_num)
         self.used = False
         self.active_model = audit.MODEL
         self.github_backup = False
         self.last_search = audit.scoped(last_search, config.REGION, self.value['at'][:10],
-                                        court=self.scope.domain)
+                                        court=self.scope.domain, scope=self.scope)
 
     def checkpoint(self, phase):
         self.value['phase'] = phase
@@ -384,27 +331,17 @@ class Pilot:
             self.value['last_search'] = {k: v for k, v in self.last_search.items() if k != 'last_search'}
 
     def save_snapshot(self, health):
-        if self.scope.region == 'tyumen':
-            domain = self.scope.domain
-            health['last_run'].setdefault('fi_captcha', {})[domain] = self.value
-            previous = health.setdefault('fi_captcha_day', {}).get(domain) or {}
-            last = health.setdefault('fi_captcha_last_search', {})
-            journal = audit.read_day(config.PARSE_TELEMETRY_FILE, first_instance=True)
-            health['fi_captcha_day'][domain] = audit.day_summary(
-                [*(previous.get('searches') or []), *(journal.get('searches') or []),
-                 last.get(domain), self.value], config.REGION, self.value['at'][:10], court=domain)
-            if self.used and self.value['status'] not in {'skipped_today', 'skipped_retry_only'}:
-                last[domain] = self.value
-            return
-        health['last_run']['appeal_captcha'] = self.value
-        previous = health.get('appeal_captcha_day') or {}
-        journal = audit.read_day(config.PARSE_TELEMETRY_FILE)
-        health['appeal_captcha_day'] = audit.day_summary(
+        scope = self.scope
+        scope.put(health['last_run'], self.value)
+        previous = scope.read(health, '_day')
+        journal = audit.read_day(config.PARSE_TELEMETRY_FILE, bucket=scope.bucket)
+        daily = audit.day_summary(
             [*(previous.get('searches') or []), *(journal.get('searches') or []),
-             health.get('appeal_captcha_last_search'), self.value],
-            config.REGION, self.value['at'][:10])
+             scope.read(health, '_last_search'), self.value],
+            scope.region, self.value['at'][:10], scope=scope)
+        scope.put(health, daily, '_day')
         if self.used and self.value['status'] not in {'skipped_today', 'skipped_retry_only'}:
-            health['appeal_captcha_last_search'] = self.value
+            scope.put(health, self.value, '_last_search')
 
     def search(self, court):
         if self.used or not enabled_for(court) or _scope_for(court) != self.scope:
@@ -426,7 +363,8 @@ class Pilot:
             keys['openrouter'] = remote
 
         try:
-            self.github_backup = github_captcha.enabled()
+            # Сохраняем ограниченный резерв двух прежних установок.
+            self.github_backup = self.scope.bucket in ('appeal_captcha', 'fi_captcha') and github_captcha.enabled()
             tunnel = os.environ.get('OPENROUTER_PROXY_URL') == openrouter_transport.PROXY_URL
             if self.github_backup and not (tunnel and keys['openrouter']):
                 start_github(lambda: netutil.run_deadline_remaining()
@@ -476,7 +414,7 @@ class Pilot:
                             continue
                         fields = dict(form.fields)
                         # Параметры раздела фиксированы, скрытые поля не могут сменить суд/инстанцию.
-                        fields.update(name='sud_delo', srv_num='1', name_op='r', delo_id=str(self.scope.delo_id),
+                        fields.update(name='sud_delo', srv_num=str(self.scope.srv_num), name_op='r', delo_id=str(self.scope.delo_id),
                                       delo_table=self.scope.table, new=str(self.scope.new), case_type='0',
                                       captcha=answer, Submit='Найти', list='ON')
                         fields[self.scope.name_field] = 'Сбербанк'
@@ -503,9 +441,11 @@ class Pilot:
                             continue
                         if is_no_data_page(html):
                             rows = []
-                        elif self.scope.region == 'tyumen':
+                        elif self.scope.section == 'first_instance':
                             rows = parse_first_instance_search(html, court, keep_all_roles=True,
                                                                include_subsidiaries=True)
+                        elif self.scope.section in ('cassation', 'presidium'):
+                            rows = parse_cassation_search_page(html)
                         else:
                             rows = parse_search_page(html)
                         if challenge or detect_captcha_challenge(html) or not (rows or is_no_data_page(html)):
@@ -553,3 +493,26 @@ class Pilot:
             self.value['seconds'] = round(time.monotonic() - started, 3)
             self.checkpoint('complete')
         return None
+
+
+class Searches:
+    """По одному поиску на раздел и площадку. Жизненный цикл — один main_json."""
+
+    def __init__(self, health):
+        chosen = captcha_scope.selected(config.REGION)
+        self.pilots = {s.key: Pilot(s.read(health, '_last_search'), court=s.court)
+                       for s in captcha_scope.registry(config.REGION) if s.key in chosen}
+
+    def get(self, court):
+        scope = _scope_for(court)
+        return self.pilots.get(scope.key) if scope else None
+
+    def snapshot(self):
+        result = {}
+        for pilot in self.pilots.values():
+            pilot.scope.put(result, pilot.value)
+        return result
+
+    def save(self, health):
+        for pilot in self.pilots.values():
+            pilot.save_snapshot(health)

@@ -17,7 +17,7 @@ import tempfile
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-from court_monitor import config, captcha_audit
+from court_monitor import config, captcha_audit, captcha_scope
 
 REGIONS = {'hmao': 'ХМАО', 'sverdlovsk_yanao': 'Свердловская область и ЯНАО',
            'bashkortostan': 'Башкортостан', 'tyumen': 'Тюменская область'}
@@ -188,34 +188,23 @@ def parser_snapshot(date):
         for court in courts:
             if court.search_gated or court.search_disabled:
                 manual.append({'name': court.name, 'stage': stage, 'domain': court.domain,
-                               'delo_id': court.delo_id, 'status': 'freshness_not_checked'})
-    day_captcha = health.get('appeal_captcha_day') or {}
-    captcha = captcha_audit.day_summary(
-        [*(day_captcha.get('searches') or []), health.get('appeal_captcha_last_search'), lr.get('appeal_captcha')],
-        config.REGION, date, court=captcha_audit.DOMAIN) or captcha_audit.scoped(
-            lr.get('appeal_captcha'), config.REGION, date, court=captcha_audit.DOMAIN)
-    if captcha:
-        result['appeal_captcha'] = captcha
-        if captcha.get('accepted'):
-            manual = [x for x in manual if not (
-                x['domain'] == captcha_audit.DOMAIN and x['delo_id'] == 5)]
-    fi_captcha = {}
-    if config.REGION == 'tyumen':
-        for domain in captcha_audit.TYUMEN_COURTS:
-            previous = (health.get('fi_captcha_day') or {}).get(domain) or {}
-            current = (lr.get('fi_captcha') or {}).get(domain)
-            value = captcha_audit.day_summary(
-                [*(previous.get('searches') or []),
-                 (health.get('fi_captcha_last_search') or {}).get(domain), current],
-                config.REGION, date, court=domain) or captcha_audit.scoped(
-                    current, config.REGION, date, court=domain)
-            if value:
-                fi_captcha[domain] = value
-                if value.get('accepted'):
-                    manual = [x for x in manual if not (
-                        x['domain'] == domain and x['delo_id'] == 1540005)]
-    if fi_captcha:
-        result['fi_captcha'] = fi_captcha
+                               'delo_id': court.delo_id, 'srv_num': court.srv_num, 'status': 'freshness_not_checked'})
+    for scope in captcha_scope.registry(config.REGION):
+        previous = scope.read(health, '_day')
+        current = scope.read(lr)
+        last = scope.read(health, '_last_search')
+        if not (previous or current or last):
+            continue
+        value = captcha_audit.day_summary(
+            [*(previous.get('searches') or []), last, current],
+            config.REGION, date, scope=scope) or captcha_audit.scoped(
+                current, config.REGION, date, scope=scope)
+        if value:
+            scope.put(result, value)
+            if value.get('accepted'):
+                manual = [x for x in manual if not (
+                    x['domain'] == scope.domain and x['delo_id'] == scope.delo_id
+                    and x['srv_num'] == scope.srv_num)]
     result['manual_sources'] = manual
     if read is None or planned is None:
         result['status'] = 'unconfirmed'
@@ -549,7 +538,8 @@ def render_brief(value):
     for captcha in captchas:
         period = 'за день' if captcha.get('scope') == 'day' else 'последний поиск'
         outcome = captcha_audit.LABELS.get(captcha.get('status'), 'результат не подтверждён')
-        label = 'Капча' if captcha.get('court') == captcha_audit.DOMAIN else 'Капча · ' + captcha_audit.court_label(captcha)
+        label = ('Капча' if captcha_scope.recorded(captcha).bucket == 'appeal_captcha' and len(captchas) == 1
+                 else 'Капча · ' + captcha_audit.court_label(captcha))
         lines.append(e(f'{label} ({period}): {outcome}.'))
         if captcha.get('executor') == 'github':
             lines.append(e('Распознавание: GitHub Actions. Ожидание исполнителя — '
@@ -573,15 +563,14 @@ def render_brief(value):
 def _captcha_reports(value):
     parser = value.get('parser') or {}
     region, date = value.get('region'), value.get('date')
-    appeal = captcha_audit.scoped(parser.get('appeal_captcha') or value.get('appeal_captcha'),
-                                  region, date, court=captcha_audit.DOMAIN)
-    result = [appeal] if appeal else []
-    if region == 'tyumen':
-        snapshots = parser.get('fi_captcha') or value.get('fi_captcha') or {}
-        for domain in captcha_audit.TYUMEN_COURTS:
-            item = captcha_audit.scoped(snapshots.get(domain), region, date, court=domain)
-            if item:
-                result.append(item)
+    result = []
+    if region not in REGIONS:
+        return result
+    for scope in captcha_scope.registry(region):
+        item = captcha_audit.scoped(scope.read(parser) or scope.read(value),
+                                    region, date, scope=scope)
+        if item:
+            result.append(item)
     return result
 
 

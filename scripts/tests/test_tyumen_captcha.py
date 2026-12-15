@@ -165,8 +165,10 @@ def run_fi_loop(pilots, *, retry=False, skipped=(), courts=COURTS):
     end = next(i for i, n in enumerate(loop.body)
                if isinstance(n, ast.Expr) and ast.unparse(n).startswith('fi_results_by_court.append'))
     loop.body = loop.body[:end + 1]
+    searches = pilot.Searches({})
+    searches.pilots = {p.scope.key: p for p in pilots.values()}
     state = dict(vars(runs), intake_courts=list(courts), enabled_courts=list(courts),
-        fi_captcha_pilots=pilots, retry_only=retry, queue_only_courts=[],
+        captcha_searches=searches, retry_only=retry, queue_only_courts=[],
         search_skip_keys={runs.fi_health_key(c) for c in skipped}, fi_search_skipped_today=0,
         health_obs={}, health_labels={}, health_captcha={}, fi_results_by_court=[],
         consume_bank_candidates=Mock(), polite_delay=Mock(), mark_last_fetch_semantic=Mock(),
@@ -206,7 +208,7 @@ def test_main_selects_only_allowed_courts(env, monkeypatch, flag, selection, exp
         monkeypatch.setenv('TYUMEN_FI_CAPTCHA_COURTS', selection)
     tree = ast.parse(Path(inspect.getfile(runs)).read_text())
     main = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'main_json')
-    names = {'fi_captcha_last', 'fi_captcha_pilots', 'enabled_courts'}
+    names = {'captcha_searches', 'enabled_courts'}
     statements = [n for n in main.body if (
         isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id in names for t in n.targets)
         or isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name) and n.target.id == 'enabled_courts')]
@@ -214,7 +216,7 @@ def test_main_selects_only_allowed_courts(env, monkeypatch, flag, selection, exp
                  load_parse_health=lambda: {}, courts_for_search=lambda: [])
     exec(compile(ast.Module(body=statements, type_ignores=[]), '<fi selection>', 'exec'), state)
     assert state['enabled_courts'] == list(expected)
-    assert set(state['fi_captcha_pilots']) == {c.domain for c in expected}
+    assert {p.scope.domain for p in state['captcha_searches'].pilots.values()} == {c.domain for c in expected}
     assert not env.calls
 
 

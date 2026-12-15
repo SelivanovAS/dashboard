@@ -804,6 +804,11 @@ def test_narrow_openrouter_route_is_pinned(monkeypatch, tmp_path, value, accepte
 
 @pytest.mark.parametrize('region,line,accepted', [
     ('tyumen', 'TYUMEN_FI_CAPTCHA_ENABLED=1', True),
+    ('hmao', 'CAPTCHA_COURTS=hmao:appeal:oblsud--hmao.sudrf.ru', True),
+    ('tyumen', 'CAPTCHA_COURTS=hmao:appeal:oblsud--hmao.sudrf.ru', False),
+    ('tyumen', 'CAPTCHA_COURTS=', True),
+    ('bashkortostan', 'CAPTCHA_COURTS=bashkortostan:cassation:6kas.sudrf.ru\nOPENROUTER_API_KEY=synthetic', True),
+    ('sverdlovsk_yanao', 'CAPTCHA_COURTS=*', False),
     ('tyumen', 'TYUMEN_FI_CAPTCHA_ENABLED=0', True),
     ('hmao', 'TYUMEN_FI_CAPTCHA_ENABLED=1', False),
     ('bashkortostan', 'TYUMEN_FI_CAPTCHA_ENABLED=1', False),

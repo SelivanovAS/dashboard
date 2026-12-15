@@ -866,3 +866,24 @@ def test_cancellation_executor_rejects_changed_identity_and_publication(fixture,
             pass
     assert (f['state'] / 'journal.json').read_bytes() == before
     assert (f['state'] / 'blocked').exists()
+
+
+@pytest.mark.parametrize('region,value,allowed', [
+    ('hmao', 'hmao:appeal:oblsud--hmao.sudrf.ru', True),
+    ('tyumen', 'tyumen:first_instance:leninsky--tum.sudrf.ru', True),
+    ('bashkortostan', 'bashkortostan:cassation:6kas.sudrf.ru', True),
+    ('sverdlovsk_yanao', 'sverdlovsk_yanao:first_instance:kamyshlovsky--svd.sudrf.ru,-sverdlovsk_yanao:first_instance:kamyshlovsky--svd.sudrf.ru:2', True),
+    ('sverdlovsk_yanao', 'hmao:cassation:7kas.sudrf.ru', False),
+    ('bashkortostan', '*', False),
+    ('hmao', 'hmao:cassation:7kas.sudrf.ru\nCAPTCHA_COURTS=', False),
+])
+def test_scope_list_and_local_provider(fixture, region, value, allowed):
+    path = Path(fixture["config"]["config_dir"]) / ("env." + region)
+    raw = ('OPENROUTER_API_KEY=fixture-credential\nCAPTCHA_COURTS=' + value + '\n').encode()
+    write(path.parent, path.name, raw, 0o600)
+    if allowed:
+        audit = fixture["hooks"]._audit_routing()
+        assert b'fixture-credential' not in release.canonical(audit)
+    else:
+        with pytest.raises(host.HostError, match="values suppressed"):
+            fixture["hooks"]._audit_routing()

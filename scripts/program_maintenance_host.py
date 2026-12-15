@@ -46,9 +46,6 @@ BUNDLE_MODULES = {"program_release.py", "program_install_vps.py", "program_maint
 ENV_KEYS = {"DASHBOARD_URL", "BANK_TRACK", "BANK_AUTO_INTAKE", "BANK_INTAKE_DRY_RUN",
             "BANK_INTAKE_MAX_PER_RUN", "BANK_INTAKE_MAX_CARDS_PER_COURT", "BANK_INTAKE_DIGEST_FOLD",
             "BANK_FORCE_DIGEST_FOLD", "DIGEST_PARTIES_MAX_LEN", "DIGEST_PARTIES_KEEP", "REGION"}
-HMAO_ENV_KEYS = {"HMAO_APPEAL_CAPTCHA_ENABLED", "CLOUDRU_API_KEY", "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
-TYUMEN_ENV_KEYS = {"TYUMEN_FI_CAPTCHA_ENABLED", "TYUMEN_FI_CAPTCHA_COURTS",
-                   "OPENROUTER_API_KEY", "OPENROUTER_PROXY_URL"}
 
 
 class HostError(RuntimeError):
@@ -387,7 +384,10 @@ class HostHooks:
             if not env_path.exists():
                 continue
             _path(env_path)
-            for line in env_path.read_text().splitlines():
+            lines = env_path.read_text().splitlines()
+            allowed_keys = ENV_KEYS | installer.captcha_env_keys(region, lines)
+            selection_seen = False
+            for line in lines:
                 line = line.strip()
                 if not line or line.startswith("#"):
                     continue
@@ -399,7 +399,10 @@ class HostHooks:
                 if len(parts) != 1:
                     raise HostError("Ambiguous territory environment; values suppressed")
                 key, sep, value = parts[0].partition("=")
-                allowed_keys = ENV_KEYS | {"hmao": HMAO_ENV_KEYS, "tyumen": TYUMEN_ENV_KEYS}.get(region, set())
+                if key == "CAPTCHA_COURTS":
+                    if selection_seen or not installer.valid_captcha_list(region, value):
+                        raise HostError("Invalid court list; values suppressed")
+                    selection_seen = True
                 if not sep or key not in allowed_keys or (key == "REGION" and value != region):
                     raise HostError("Unknown territory environment; values suppressed")
                 if key == "OPENROUTER_PROXY_URL" and value != "http://127.0.0.1:18129":

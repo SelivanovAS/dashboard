@@ -30,15 +30,22 @@ def before_presidium_since(filing_date: str) -> bool:
         return False
 
 
-def _search_rows(court, successful_today, health_obs, health_labels, health_captcha):
-    if not court.enabled or court.search_gated or court.search_disabled:
+def _search_rows(court, successful_today, health_obs, health_labels, health_captcha, pilot=None):
+    if not court.enabled or (not pilot and (court.search_gated or court.search_disabled)):
         return []
     key = f"cassation:presidium:{court.domain}:total"
     if key in successful_today:
+        if pilot:
+            pilot.skip('skipped_today')
         return []
     health_labels[key] = court.name
     polite_delay()
     url = court.search_url()
+    if pilot:
+        html = pilot.search(court)
+        rows = parse_cassation_search_page(html) if html else []
+        health_obs[key] = len(rows) if html else None
+        return rows
     html = fetch_page(url, context=f"поиск {court.name}")
     if not html:
         if config.FETCH_DIAG.get("kind") != "run_deadline":
@@ -62,7 +69,7 @@ def _search_rows(court, successful_today, health_obs, health_labels, health_capt
 
 def collect_presidium_finds(court, cases, archived_cases, successful_today,
                            health_obs, health_labels, health_captcha, stats=None,
-                           *, queue_data=None, retry_only=False):
+                           *, queue_data=None, retry_only=False, pilot=None):
     """Первая страница и карточки; сохранённые новые кандидаты дочитываются.
 
     optional queue_data включает durable-очередь только в обычном прогоне;
@@ -74,8 +81,10 @@ def collect_presidium_finds(court, cases, archived_cases, successful_today,
     stats.update(planned=0, parsed=0)
     if not court.enabled:
         return finds
+    if retry_only and pilot:
+        pilot.skip('skipped_retry_only')
     rows = ([] if retry_only else _search_rows(
-        court, successful_today, health_obs, health_labels, health_captcha))
+        court, successful_today, health_obs, health_labels, health_captcha, pilot))
     if queue_data is not None:
         known = lambda row: dq.known_cassation(row, court, list(cases) + list(archived_cases))
         dq.reconcile(queue_data, "presidium", court, known)
