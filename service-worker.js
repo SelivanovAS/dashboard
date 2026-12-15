@@ -10,7 +10,7 @@
    (сверяется тестом scripts/tests/test_versions.py).
 */
 
-const CACHE_VERSION = 'v216';
+const CACHE_VERSION = 'v217';
 // Территория в имени кэша: фронты ХМАО (/dashboard/) и Урала (/dashboard-ural/)
 // живут на одном origin github.io, а Cache Storage общий на весь origin —
 // без суффикса activate-очистка одной территории сносила бы кэши другой при
@@ -267,13 +267,21 @@ async function cachePutSafe(cache, request, response) {
 // (иначе PWA залипает на старом HTML со ссылкой на устаревший styles.css?v=N).
 async function networkFirst(request, cacheName, event, timeoutMs) {
   const cache = await caches.open(cacheName);
+  let timedOut = false;
   const network = fetchPublished(request).then(async (res) => {
-    if (res && res.ok) await cachePutSafe(cache, request, res.clone());
+    if (res && res.ok) {
+      const stored = await cachePutSafe(cache, request, res.clone());
+      // Успели показать кэш или 503. Доставляем запоздавший дайджест и в открытое окно.
+      if (stored && timedOut && isLastDigestRequest(new URL(request.url))) {
+        await notifyDataUpdated(request.url);
+      }
+    }
     return res;
   });
   network.catch(() => {});
   const res = await withDeadline(network, timeoutMs);
   if (res !== DEADLINE && res) return res;
+  timedOut = true;
   // Сеть не успела / упала: ответ дотечёт в кэш в фоне, а юзеру — кэш сейчас.
   if (event) event.waitUntil(network.catch(() => {}));
   const cached = await cache.match(request);
