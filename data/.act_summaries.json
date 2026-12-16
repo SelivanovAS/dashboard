@@ -3854,5 +3854,206 @@
       "status": "ready"
     },
     "generated_at": "2026-12-15T03:45:52+00:00"
+  },
+  "4adf9d2be54df369": {
+    "summary": "Судебная коллегия отменила взыскание неосновательного обогащения, поскольку материнские переводы сыну не подтверждают целевое назначение на оплату квартиры и обязательства о передаче жилья, а право собственности истца возникло по закону при наследовании. Первоначальный иск об отказе оставлен без удовлетворения, так как истец не доказала использование общих средств супругов для исполнения обязательств по договору долевого участия.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 52622,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "a889d802739901e5116a30604b3f1701ec8ac4484ccec616d63688b919924857",
+      "raw_chars": 26236,
+      "prepared_chars": 26236,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27203708&case_uid=accf4f00-1b2b-4dc0-8773-3a82c9900711&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-16T03:20:50+00:00",
+      "case_number": "33-7662/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:45:21+00:00"
+  },
+  "66ae92f8adc935c8": {
+    "summary": "Судебная коллегия оставила решение без изменения, так как суд первой инстанции правильно определил размер судебных расходов в 30 000 руб., исходя из принципов разумности и справедливости, сложности спора и объема оказанной помощи. Апелляционная инстанция не нашла оснований для переоценки выводов низинного суда, поскольку все обстоятельства исследованы всесторонне, а доводы жалобы их не опровергают.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 37110,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "57344317ebd007d4f48cd81d8a226f7407527af40fbb756ad229cc877c222124",
+      "raw_chars": 17637,
+      "prepared_chars": 17637,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27139411&case_uid=96062445-de40-4961-9923-a5c727d8e100&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-16T03:22:25+00:00",
+      "case_number": "33-7267/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:45:36+00:00"
+  },
+  "91047612f4a71949": {
+    "summary": "Апелляционная коллегия подтвердила законность уменьшения неустойки до 200 000 руб. через применение ст. 333 ГК РФ с учётом компенсационной природы санкции, срока просрочки и принципа разумности. Доводы жалобы о неприменении Постановления Правительства № 326 отвергнуты как несостоятельные, поскольку указанные нормы учтены судом первой инстанции при расчёте по ставке 7,5% и определении периода задержки.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 34221,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "b572e7327e897860d806f323cb48ee08a9791e6ec0a2762caa60b9644f2a140e",
+      "raw_chars": 16084,
+      "prepared_chars": 16084,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27118274&case_uid=e10de4fe-bff4-4e1c-b0e0-919a808e2fde&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-16T03:22:48+00:00",
+      "case_number": "33-7076/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:45:55+00:00"
+  },
+  "860f24deb92fb92f": {
+    "summary": "Суд подтвердил изъятие квартиры за 2 700 000 руб., так как право собственности возникло после признания дома аварийным и вступления в силу ч. 8.2 ст. 32 ЖК РФ, ограничивающей выплату стоимостью приобретения. Доводы об незнании аварийности и заниженной цене отклонены: информация была доступна в открытых источниках, а включение дома в программу переселения не влияет на порядок определения возмещения.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 33599,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "21797434dc8603883d2d495128665e3ebe1e463d85fcb78128aa7fb5953e6d42",
+      "raw_chars": 15743,
+      "prepared_chars": 15743,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27061902&case_uid=1ea96c3c-e246-4537-8ee0-0028872a3d1f&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-16T03:23:53+00:00",
+      "case_number": "33-6806/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:46:08+00:00"
+  },
+  "e1753d53157c7b58": {
+    "summary": "Апелляционный суд подтвердил взыскание с поручителя полной суммы задолженности, поскольку кредитор при солидарной ответственности вправе требовать исполнение от любого должника в отдельности, а введение наблюдения в отношении заемщика не прекращает поручительства. Доводы об недостоверности расчета долга отвергнуты: банк представил договор, выписки и расчет на основании внутреннего учета, а ответчик не предоставил доказательств погашения или иного размера задолженности.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "answer_too_long",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 47858,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 47858,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "dbb753124f40bee7fd2e0fa95c25f7e1c32055bd169fcfe48072d3088cbc01c1",
+      "raw_chars": 23620,
+      "prepared_chars": 23620,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27122084&case_uid=b5dd1c86-44c7-4ba2-b02d-afc2bbe7d18b&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-16T03:22:40+00:00",
+      "case_number": "33-7129/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:47:13+00:00"
+  },
+  "56cb7a630c385495": {
+    "summary": "Апелляционный суд подтвердил взыскание с поручителя, так как судебные извещения были вручены ему в электронном виде, что исключает нарушение права на судебную защиту. Расчет задолженности признан арифметически верным и не оспорен должным образом, а доводы жалобы сводятся к переоценке доказательств без указания существенных нарушений.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 35078,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "3790fdfbfa92c56340d6263fa26df06a1624b13c47bc9089822ae2277ece5df3",
+      "raw_chars": 16657,
+      "prepared_chars": 16657,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27181424&case_uid=5a0de171-ad46-41e6-bb6e-7e79a5b9c9c2&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-16T03:21:55+00:00",
+      "case_number": "33-7522/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:47:24+00:00"
   }
 }
