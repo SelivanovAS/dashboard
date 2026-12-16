@@ -1,6 +1,7 @@
 {
   "version": 1,
   "track": "plaintiff_light",
+  "updated_at": "2026-12-16T16:26:48+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -5943,14 +5944,14 @@
         "link": "276945960|32eebc4e-7548-45a2-b41e-46a08d3c0a9e",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-06",
+        "last_checked_at": "2026-12-16",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0020-01-2026-000381-77",
-        "writ_checked_at": "2026-11-06",
-        "act_absent_checked_at": "2026-11-06",
+        "writ_checked_at": "2026-12-16",
+        "act_absent_checked_at": "2026-12-16",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-06",
+        "fi_act_checked_at": "2026-12-16",
         "termination_emitted": true,
         "resolved_emitted": true,
         "decision_date": "12.08.2026",
@@ -8614,7 +8615,7 @@
         "act_date": "",
         "resolved_emitted": true,
         "decision_date": "19.06.2026",
-        "last_checked_at": "2026-11-05",
+        "last_checked_at": "2026-12-16",
         "legal_force_est": "2026-08-04",
         "default_judgment": true,
         "motivirovka_date": "19.06.2026",
@@ -8636,10 +8637,10 @@
         "judicial_uid": "86RS0004-01-2026-002744-44",
         "writ_watch_status": "complete",
         "writ_watch_reason": "issued_observation_finished",
-        "writ_checked_at": "2026-11-05",
-        "act_absent_checked_at": "2026-11-05",
+        "writ_checked_at": "2026-12-16",
+        "act_absent_checked_at": "2026-12-16",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-05"
+        "fi_act_checked_at": "2026-12-16"
       },
       "appeal": null,
       "track": "plaintiff_light",
@@ -11014,11 +11015,11 @@
         "judicial_uid": "86RS0004-01-2026-017635-88",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-09",
-        "writ_checked_at": "2026-12-09",
-        "act_absent_checked_at": "2026-12-09",
+        "last_checked_at": "2026-12-16",
+        "writ_checked_at": "2026-12-16",
+        "act_absent_checked_at": "2026-12-16",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-09",
+        "fi_act_checked_at": "2026-12-16",
         "material_number": "М-8170/2026",
         "accepted_pending_emit": false,
         "termination_emitted": true,
@@ -13900,7 +13901,7 @@
         "link": "267921495|ba0dbb9c-bd25-4031-909a-6715432e040e",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-09",
+        "last_checked_at": "2026-12-16",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0008-01-2026-000504-53",
@@ -13911,10 +13912,10 @@
         "motivirovka_date": "28.09.2026",
         "writ_watch_status": "complete",
         "writ_watch_reason": "issued_observation_finished",
-        "writ_checked_at": "2026-12-09",
-        "act_absent_checked_at": "2026-12-09",
+        "writ_checked_at": "2026-12-16",
+        "act_absent_checked_at": "2026-12-16",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-09",
+        "fi_act_checked_at": "2026-12-16",
         "legal_force_emitted": "2026-10-29",
         "writs": [
           {
@@ -15184,6 +15185,5 @@
       },
       "archived_at": "2026-12-16"
     }
-  ],
-  "updated_at": "2026-12-16T12:29:07+05:00"
+  ]
 }
