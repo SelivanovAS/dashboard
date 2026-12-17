@@ -4055,5 +4055,37 @@
       "status": "ready"
     },
     "generated_at": "2026-12-16T03:47:24+00:00"
+  },
+  "0af4b06ff92e4c83": {
+    "summary": "Судебная коллегия подтвердила обязанность Департамента выплачивать компенсацию 7,5% в течение всего 240-месячного срока трехстороннего соглашения, поскольку досрочное погашение кредита заемщиками не прекращает обязательства оператора поддержки. Отсылка ответчика к Постановлению № 643-п от 2020 года отклонена как неприменимое к отношениям, возникшим при заключении соглашения в 2009 году, а доказательств изменения условий соглашения по поводу графика погашения представлено не было.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 42309,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "c9c59038f0f901de44eed3e0c763311d5ed004aaa70ae2d62990b56ed6764442",
+      "raw_chars": 20586,
+      "prepared_chars": 20586,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27200306&case_uid=00c26b08-e0da-406f-93e4-8f44e0b1c02a&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-17T01:35:45+00:00",
+      "case_number": "33-7637/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-17T03:45:31+00:00"
   }
 }
