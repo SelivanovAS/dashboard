@@ -4,8 +4,8 @@
   "smart_skip": true,
   "totals": {
     "total": 661,
-    "parsed": 4,
-    "skip": 655,
+    "parsed": 7,
+    "skip": 652,
     "failed": 2,
     "no_card": 0,
     "not_in_queue": 0,
@@ -5341,8 +5341,8 @@
       "last_checked_at": "2026-09-28"
     },
     {
-      "outcome": "skip",
-      "reason": "breaker",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -5356,7 +5356,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
       "outcome": "skip",
@@ -5629,8 +5629,8 @@
       "last_checked_at": "2026-12-17"
     },
     {
-      "outcome": "skip",
-      "reason": "breaker",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -5644,7 +5644,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
       "outcome": "skip",
@@ -5737,8 +5737,8 @@
       "last_checked_at": "2026-12-16"
     },
     {
-      "outcome": "skip",
-      "reason": "breaker",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -5752,7 +5752,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
       "outcome": "skip",
@@ -5989,8 +5989,8 @@
       "last_checked_at": "2026-12-18"
     },
     {
-      "outcome": "skip",
-      "reason": "breaker",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6004,7 +6004,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
       "outcome": "skip",
@@ -6115,8 +6115,8 @@
       "last_checked_at": "2026-12-17"
     },
     {
-      "outcome": "skip",
-      "reason": "http_504",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6130,7 +6130,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
       "outcome": "skip",
@@ -6151,8 +6151,8 @@
       "last_checked_at": "2026-12-14"
     },
     {
-      "outcome": "skip",
-      "reason": "http_504",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6166,11 +6166,11 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
-      "outcome": "skip",
-      "reason": "http_504",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6184,7 +6184,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-18"
     },
     {
       "outcome": "skip",
@@ -6565,9 +6565,9 @@
       "last_checked_at": "2026-12-18"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -6655,9 +6655,9 @@
       "last_checked_at": "2026-12-16"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -6691,9 +6691,9 @@
       "last_checked_at": "2026-12-18"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -6853,9 +6853,9 @@
       "last_checked_at": "2026-12-17"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -8672,7 +8672,7 @@
     },
     {
       "outcome": "skip",
-      "reason": "invalid_card_request",
+      "reason": "daily_retry_limit",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -11894,7 +11894,7 @@
     },
     {
       "outcome": "skip",
-      "reason": "invalid_card_request",
+      "reason": "daily_retry_limit",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -11911,5 +11911,5 @@
       "last_checked_at": "2026-11-11"
     }
   ],
-  "updated_at": "2026-12-18T12:14:57+05:00"
+  "updated_at": "2026-12-18T16:11:16+05:00"
 }
