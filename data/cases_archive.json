@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:04:50+05:00",
+  "updated_at": "2026-12-18T08:37:54+05:00",
   "cases": [
     {
       "id": "9-1012/2026",
@@ -22754,7 +22754,7 @@
             "posted_at": "23.09.2026"
           }
         ],
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-18",
         "judicial_uid": "86RS0013-01-2026-001000-46",
         "material_number": "М-648/2026",
         "accepted_pending_emit": false,
@@ -22762,9 +22762,9 @@
         "resolved_emitted": true,
         "decision_date": "",
         "termination_date": "22.09.2026",
-        "act_absent_checked_at": "2026-12-11",
+        "act_absent_checked_at": "2026-12-18",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11"
+        "fi_act_checked_at": "2026-12-18"
       },
       "appeal": null,
       "archived_at": "2026-11-23"

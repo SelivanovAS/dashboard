@@ -1,7 +1,7 @@
 {
   "version": 1,
   "track": "plaintiff_light",
-  "updated_at": "2026-12-18T08:04:49+05:00",
+  "updated_at": "2026-12-18T08:37:53+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -7278,17 +7278,17 @@
         "link": "272972511|0ff57f7d-b451-4364-a91d-90ee616aab52",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-12-11",
+        "last_checked_at": "2026-12-18",
         "delo_id": 1540005,
         "srv_num": 1,
         "judicial_uid": "86RS0004-01-2026-010541-30",
         "writ_expected": false,
         "decision_date": "25.09.2026",
         "resolved_emitted": true,
-        "writ_checked_at": "2026-12-11",
-        "act_absent_checked_at": "2026-12-11",
+        "writ_checked_at": "2026-12-18",
+        "act_absent_checked_at": "2026-12-18",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-11"
+        "fi_act_checked_at": "2026-12-18"
       },
       "appeal": null,
       "track": "plaintiff_light",
