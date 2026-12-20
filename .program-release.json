@@ -79,7 +79,7 @@
     },
     "app.js": {
       "mode": "100644",
-      "sha256": "061aa5ec4fc4905c0ab97cdda1a6d89ec8c9b9e86e3c8080daf8d6b239975c21"
+      "sha256": "cf9e0b1ef161f6e9c94839f5172e966d89d6f063d2351cf01b7431d869830138"
     },
     "cloudflare-worker/admin_page.js": {
       "mode": "100644",
@@ -491,11 +491,11 @@
     },
     "region_front.js": {
       "mode": "100644",
-      "sha256": "8b93bbfd32a0a0dba0f915458282785a2dfe202b0da4ff25e66a84591c2a0ac6"
+      "sha256": "d1ef2d3ba5ac0706d9b5dd0308eef5e64ee2eabcf96e01e0e0f49e48bb89010c"
     },
     "sberbank_dashboard.html": {
       "mode": "100644",
-      "sha256": "e296126a83eec18382a4894390e9c48abf6fb92fdd9f368edb00c829947fa09f"
+      "sha256": "daaab835bd88e97f540b3bb49ac15413b91d93acc604e613796792987f6798be"
     },
     "scripts/__init__.py": {
       "mode": "100644",
@@ -1519,7 +1519,7 @@
     },
     "scripts/tests/test_worker_fallback.py": {
       "mode": "100644",
-      "sha256": "f51dc4629155e4c9714b94ddec7bf2ff6626ebe61fe1fa90ca30d0de79e5000e"
+      "sha256": "93a8f37d64477a62c7daf9346125df4a7132124ac86e590f1642f4f4c2ca7993"
     },
     "scripts/tests/test_writ_repair.py": {
       "mode": "100644",
@@ -1539,7 +1539,7 @@
     },
     "service-worker.js": {
       "mode": "100644",
-      "sha256": "533a0a7fafbe2bfd2e091d5188e7796ec917988a761d2f9e42a96a9d4f849abe"
+      "sha256": "9e8dcb3245a41f1845b0f11113ebde0f53c4dedff42588f12d2b876e05fd12a8"
     },
     "styles.css": {
       "mode": "100644",
@@ -1601,11 +1601,11 @@
     "exports/"
   ],
   "region": "hmao",
-  "release_id": "9ec48ea7911481dc5697a8254666d4f7eb8c96eba69d62aa9d08aec07c4404aa",
+  "release_id": "05f226e058413c39d51169fd73bf07fd379888a767ba664260fdcfc960c5c8c5",
   "repository": "SelivanovAS/dashboard",
   "schema_version": 1,
   "site_url": "https://selivanovas.github.io/dashboard/sberbank_dashboard.html",
-  "source_commit": "3fbd722565cf5d09dc2197e0d591556c3d1d85c0",
+  "source_commit": "f330a2b90400db1dc9bed8f9881fe7438cd58530",
   "source_repo": "SelivanovAS/dashboard",
   "vps_path": "/opt/court-monitor/dashboard"
 }
