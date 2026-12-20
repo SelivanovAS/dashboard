@@ -1463,7 +1463,7 @@ ${IMPORT_SECTION}
 </dialog>
 
 <script>
-const SECRET = ${JSON.stringify(secret)};
+const SECRET = ${secret === null ? 'new URLSearchParams(location.search).get("secret")' : JSON.stringify(secret)};
 // Роль страницы: "owner" | "operator". Скрытие блоков — UX; реальный запрет
 // operator-роли — на эндпоинтах Worker'а (403).
 const ROLE = ${JSON.stringify(role)};
