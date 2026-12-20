@@ -71,6 +71,16 @@ def test_existing_configuration_preserves_bytes_except_approved_upload_origin(re
             assert content.count(addition) == 1
             content = content.replace(addition, b"", 1)
         actual = hashlib.sha256(content).hexdigest()
+        if path == "region_front.js":
+            # Утверждённые адреса API. Историческую опись отката сохраняем.
+            direct_profiles = {
+                "bashkortostan": "739b050bad82da4fede6974a6d12ac75d26f886e7f3b1f36b27937b883f01be3",
+                "hmao": "d1ef2d3ba5ac0706d9b5dd0308eef5e64ee2eabcf96e01e0e0f49e48bb89010c",
+                "sverdlovsk_yanao": "51cb08daed28c326f1c10b0dfa4c682e7dc74fe81edfc340496d7b08473b1862",
+                "tyumen": "8dfff34ee3fed426baf5953f0646d000dd717c9ca5b65ad915b0e62fd04e5495",
+            }
+            assert actual == direct_profiles[region]
+            continue
         assert actual == baseline["files"][path]["sha256"], path
 
 

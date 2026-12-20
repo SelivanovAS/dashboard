@@ -1,10 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Стражи устойчивости фронта к блокировкам Worker'а (27.08.2026).
-
-Контекст: часть операторов связи режет *.workers.dev по имени (SNI) — с их
-сетей не работали синк подписок, push и админка. Worker переехал на свой
-домен (api-hmao.delosud.ru), workers.dev остался фолбэком. Решения, которые
-стерегут тесты:
+"""Таймаут, повтор только на собственном API и изоляция территорий.
 
 1. ВСЕ запросы фронта к Worker'у идут через workerFetch: таймаут на каждый
    адрес (блокировка «вешает» соединение — голый fetch ждал бы вечно) +
@@ -21,8 +16,7 @@
    каждый возврат сети давал бы холостой POST /watchlist (KV-writes).
 5. Индикация «не отправлено»: точка на 🔗 (updateSyncButton), строка в
    шторке синка, тост РОВНО один раз за сессию.
-6. wrangler.toml: custom domain + ЯВНЫЙ workers_dev = true (при routes
-   wrangler молча гасит workers.dev-адрес, а он нужен как фолбэк).
+6. Резервом остаётся тот же регион на api2.
 """
 
 from __future__ import annotations
@@ -32,7 +26,6 @@ import os
 import re
 import shutil
 import subprocess
-from urllib.parse import urlparse
 
 import pytest
 
@@ -222,26 +215,9 @@ process.stdout.write(JSON.stringify(ctx.window.REGION_FRONT));
         result = subprocess.run([NODE, "-e", script], input=_read("region_front.js"),
                                 capture_output=True, text=True)
         assert result.returncode == 0, result.stderr
-        fallbacks = json.loads(result.stdout).get("PUSH_WORKER_FALLBACKS")
-        assert isinstance(fallbacks, list) and fallbacks, "Нет резервных адресов Worker"
-        urls = [urlparse(url) for url in fallbacks]
-        assert all(url.scheme == "https" and url.hostname for url in urls)
-        assert any(url.hostname.endswith(".workers.dev") for url in urls), (
-            "workers.dev-адрес обязан остаться в фолбэках: он живёт без зоны "
-            "и спасает при проблемах кастомного домена."
-        )
-        assert not any(url.hostname.startswith("api2-") for url in urls), (
-            "Шлюз api2-*.delosud.ru НЕ должен быть в фолбэках (убран "
-            "27.08.2026): он на поддомене того же молодого delosud.ru — "
-            "SNI-фильтр МТС/Мегафона режет его наравне с основным адресом "
-            "(сценария «шлюз жив, основной мёртв» нет), а канал VPS→CF душит "
-            "большие POST. Во фронте от него только лишний таймаут."
-        )
-
-    def test_wrangler_custom_domain_and_workers_dev(self):
-        toml = _read("cloudflare-worker/wrangler.toml")
-        assert "custom_domain = true" in toml
-        assert re.search(r"^workers_dev = true", toml, re.M), (
-            "workers_dev = true обязан стоять ЯВНО: при появлении routes "
-            "wrangler молча гасит workers.dev-адрес, а он нужен как фолбэк."
-        )
+        profile = json.loads(result.stdout)
+        primary = profile["PUSH_WORKER_URL"]
+        assert re.fullmatch(r"https://api-(hmao|ural|tyumen|bashkortostan)\.delosud\.ru", primary)
+        assert profile["PUSH_WORKER_FALLBACKS"] == [primary.replace("://api-", "://api2-")]
+        assert "workers.dev" not in _app_js()
+        assert "h === nativeApiOrigin" in _app_js()
