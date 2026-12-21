@@ -4,8 +4,8 @@
   "smart_skip": true,
   "totals": {
     "total": 654,
-    "parsed": 0,
-    "skip": 654,
+    "parsed": 18,
+    "skip": 636,
     "failed": 0,
     "no_card": 0,
     "not_in_queue": 0,
@@ -2947,8 +2947,8 @@
       "last_checked_at": "2026-12-18"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -2962,7 +2962,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -3775,8 +3775,8 @@
       "last_checked_at": "2026-12-17"
     },
     {
-      "outcome": "skip",
-      "reason": "retry_cooldown",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -3790,7 +3790,7 @@
       "court": "Нефтеюганский районный суд",
       "court_domain": "uganskray--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -4351,8 +4351,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -4366,7 +4366,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -5269,8 +5269,8 @@
       "last_checked_at": "2026-09-28"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -5284,7 +5284,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -5665,8 +5665,8 @@
       "last_checked_at": "2026-12-16"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -5680,7 +5680,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -5917,8 +5917,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -5932,7 +5932,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6043,8 +6043,8 @@
       "last_checked_at": "2026-12-17"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6058,7 +6058,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6079,8 +6079,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6094,11 +6094,11 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6112,7 +6112,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6493,8 +6493,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6508,7 +6508,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6619,8 +6619,8 @@
       "last_checked_at": "2026-12-18"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6634,7 +6634,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6781,8 +6781,8 @@
       "last_checked_at": "2026-12-17"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6796,7 +6796,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6853,8 +6853,8 @@
       "last_checked_at": "2026-12-16"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6868,7 +6868,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -6889,8 +6889,8 @@
       "last_checked_at": "2026-12-15"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6904,7 +6904,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -7015,8 +7015,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -7030,7 +7030,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -10075,8 +10075,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -10090,7 +10090,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -10111,8 +10111,8 @@
       "last_checked_at": "2026-12-16"
     },
     {
-      "outcome": "skip",
-      "reason": "run_deadline",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -10126,7 +10126,7 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-18"
+      "last_checked_at": "2026-12-21"
     },
     {
       "outcome": "skip",
@@ -11767,8 +11767,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "retry_cooldown",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -11782,8 +11782,8 @@
       "court": "Берёзовский районный суд",
       "court_domain": "berezovo--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-11-23"
+      "last_checked_at": "2026-12-21"
     }
   ],
-  "updated_at": "2026-12-21T08:45:37+05:00"
+  "updated_at": "2026-12-21T12:12:59+05:00"
 }

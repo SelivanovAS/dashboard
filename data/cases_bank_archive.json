@@ -1,7 +1,7 @@
 {
   "version": 1,
   "track": "plaintiff_light",
-  "updated_at": "2026-12-21T08:36:33+05:00",
+  "updated_at": "2026-12-21T12:12:57+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -2158,7 +2158,7 @@
         "link": "279042669|c367dc73-5ac8-415e-b1bb-a26ea13eabb8",
         "act_published": false,
         "act_date": "",
-        "last_checked_at": "2026-11-23",
+        "last_checked_at": "2026-12-21",
         "delo_id": 1540005,
         "srv_num": 1,
         "material_number": "М-344/2026",
@@ -2169,9 +2169,9 @@
         "writ_expected": false,
         "judicial_uid": "86RS0019-01-2026-000534-59",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-11-23",
-        "act_absent_checked_at": "2026-11-23",
-        "writ_checked_at": "2026-11-23",
+        "fi_act_checked_at": "2026-12-21",
+        "act_absent_checked_at": "2026-12-21",
+        "writ_checked_at": "2026-12-21",
         "termination_date": "03.08.2026"
       },
       "appeal": null,
