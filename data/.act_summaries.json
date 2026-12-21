@@ -4119,5 +4119,169 @@
       "status": "ready"
     },
     "generated_at": "2026-12-18T03:46:25+00:00"
+  },
+  "0e2bf49913468634": {
+    "summary": "Суд признал обоснованным наложение ареста, поскольку непринятие обеспечительных мер может затруднить исполнение решения суда из-за значительной суммы иска. Доводы о парализации деятельности и несоразмерности не приняты ввиду отсутствия доказательств негативных последствий для расчётов и работников общества.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_400",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 25172,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 25172,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "10d9c3c281f075a3c5b1bd381a5bf6d282df2eab0d415ec96746b8ccd0da7f58",
+      "raw_chars": 11010,
+      "prepared_chars": 11010,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26873633&case_uid=271b27d5-5683-42ed-a4f0-182135668713&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-18T07:09:02+00:00",
+      "case_number": "33-5899/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-21T03:47:57+00:00"
+  },
+  "e5b2d0ce6791b685": {
+    "summary": "Суд квалифицировал действия ответчика как несанкционированное подключение по жилищному законодательству, а не бездоговорное потребление по Основным положениям № 442. Период взыскания ограничен июнем 2025 года, поскольку с июля начисления производились гарантирующим поставщиком по средним значениям до установки нового прибора учета.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_400",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 61583,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 61583,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "212cc606973192a2d3028853ef765586e649bfb9e9086d146f53219fe76eb124",
+      "raw_chars": 31209,
+      "prepared_chars": 31209,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27181430&case_uid=0df65eae-e54b-49be-ad68-88f5089a7e2a&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-21T01:19:02+00:00",
+      "case_number": "33-7523/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-21T03:48:02+00:00"
+  },
+  "f6aa4e4337fecf13": {
+    "summary": "Суд отклонил довод о чрезмерности неустойки, указав на учёт всех обстоятельств дела и соразмерность санкции последствиям нарушения. Основания для снижения размера неустойки в порядке статьи 333 ГК РФ правильно оценены судами первой и апелляционной инстанций.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_400",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 27167,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 27167,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "09cbe9d8b12b6d93b980c38384667c05af68a02630d6de7b0f4d27f47ea7671d",
+      "raw_chars": 12205,
+      "prepared_chars": 12205,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=18667063&case_uid=728ff8cf-144b-43d5-883e-013eeb2e4f3b&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-21T02:54:15+00:00",
+      "case_number": "8Г-19311/2026",
+      "stage": "cassation",
+      "judicial_uid": "86RS0002-01-2025-007122-95",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-21T03:48:05+00:00"
+  },
+  "cc355d50672919b4": {
+    "summary": "Суд отказал в иске, поскольку не установлено волеизъявление Юсифова О.Р. на заключение договора поручительства: сделка совершена с использованием номера телефона, который ему не принадлежал и не был официально переоформлен на него. Доказательств личного использования электронной подписи ответчиком не представлено.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_400",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 25668,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 25668,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "18439617e72451bd83179d9cf752950f79389e8ba6b26c6f1c44c5948db273bf",
+      "raw_chars": 11294,
+      "prepared_chars": 11294,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16623853&case_uid=6bf753ee-fc09-4ea5-bd28-64d7d4a84c0f&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-21T02:57:19+00:00",
+      "case_number": "8Г-17671/2026",
+      "stage": "cassation",
+      "judicial_uid": "86RS0007-01-2024-004939-58",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-21T03:48:12+00:00"
   }
 }
