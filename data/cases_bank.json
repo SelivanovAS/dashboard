@@ -2,7 +2,6 @@
   "version": 1,
   "track": "plaintiff_light",
   "archived_count": 294,
-  "updated_at": "2026-12-23T08:46:57+05:00",
   "cases": [
     {
       "id": "М-11720/2026",
@@ -16782,13 +16781,13 @@
         "judicial_uid": "86RS0004-01-2026-016741-54",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-22",
+        "last_checked_at": "2026-12-23",
         "material_number": "М-7679/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-22",
-        "act_absent_checked_at": "2026-12-22",
+        "writ_checked_at": "2026-12-23",
+        "act_absent_checked_at": "2026-12-23",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-22",
+        "fi_act_checked_at": "2026-12-23",
         "decision_date": "01.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -17938,7 +17937,7 @@
         "filing_date": "18.08.2026",
         "status": "Решено",
         "result": "Иск (заявление, жалоба) УДОВЛЕТВОРЕН",
-        "last_event": "Судебное заседание. 12:00. Зал судебного заседания 418. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 22.10.2026",
+        "last_event": "Судебное заседание. 12:00. Зал с/з 418. Вынесено заочное решение по делу. Иск (заявление, жалоба) УДОВЛЕТВОРЕН. 22.10.2026",
         "event_date": "02.12.2026",
         "hearing_date": "02.12.2026",
         "hearing_time": "12:00",
@@ -17948,13 +17947,13 @@
         "judicial_uid": "86RS0004-01-2026-016299-22",
         "delo_id": 1540005,
         "srv_num": 1,
-        "last_checked_at": "2026-12-22",
+        "last_checked_at": "2026-12-23",
         "material_number": "М-7437/2026",
         "accepted_pending_emit": false,
-        "writ_checked_at": "2026-12-22",
-        "act_absent_checked_at": "2026-12-22",
+        "writ_checked_at": "2026-12-23",
+        "act_absent_checked_at": "2026-12-23",
         "fi_act_watch_baseline_version": 1,
-        "fi_act_checked_at": "2026-12-22",
+        "fi_act_checked_at": "2026-12-23",
         "decision_date": "02.12.2026",
         "resolved_emitted": true,
         "writ_watch_status": "waiting",
@@ -34539,5 +34538,6 @@
         "announced": true
       }
     }
-  ]
+  ],
+  "updated_at": "2026-12-23T12:07:07+05:00"
 }
