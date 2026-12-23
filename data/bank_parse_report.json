@@ -4,8 +4,8 @@
   "smart_skip": true,
   "totals": {
     "total": 656,
-    "parsed": 2,
-    "skip": 654,
+    "parsed": 1,
+    "skip": 655,
     "failed": 0,
     "no_card": 0,
     "not_in_queue": 0,
@@ -6205,8 +6205,8 @@
       "last_checked_at": "2026-12-21"
     },
     {
-      "outcome": "skip",
-      "reason": "http_504",
+      "outcome": "parsed",
+      "reason": "",
       "reason_ru": "",
       "detail": "",
       "degraded": false,
@@ -6220,12 +6220,12 @@
       "court": "Сургутский городской суд",
       "court_domain": "surggor--hmao.sudrf.ru",
       "case_status": "Решено",
-      "last_checked_at": "2026-12-22"
+      "last_checked_at": "2026-12-23"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -6619,9 +6619,9 @@
       "last_checked_at": "2026-12-23"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -11821,5 +11821,5 @@
       "last_checked_at": "2026-12-21"
     }
   ],
-  "updated_at": "2026-12-23T12:07:07+05:00"
+  "updated_at": "2026-12-23T16:06:13+05:00"
 }
