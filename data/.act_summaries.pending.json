@@ -7101,8 +7101,40 @@
     },
     "source_hash": "7246ffb4a39cdea7b0685dbbfdc68fd2484d5b25598bd8a1f33a6f7798314a99",
     "created_at": "2026-12-23T03:05:18+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "ready",
+    "executor": "local",
+    "retry_after": "2026-12-24T03:46:19+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "7246ffb4a39cdea7b0685dbbfdc68fd2484d5b25598bd8a1f33a6f7798314a99",
+      "raw_chars": 20487,
+      "prepared_chars": 20487,
+      "source_url": "https://sovetsk--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=266163571&case_uid=7f886cbd-8288-479d-9e22-a194a52f9bee&delo_id=1540005&new=0",
+      "court_domain": "sovetsk--hmao.sudrf.ru",
+      "received_at": "2026-12-23T02:46:41+00:00",
+      "case_number": "2-372/2026",
+      "stage": "first_instance",
+      "judicial_uid": "86RS0017-01-2026-000192-27",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 42270,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "refusal_rechecked": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "fallback": false,
+    "cached": false,
+    "updated_at": "2026-12-23T03:46:19+00:00",
+    "summary": "Суд отказал в иске, так как ранее вступившие в силу апелляционные определения установили, что наследством фактически приняла только супруга наследодателя Буклей А.Л., а Адаменко Е.М. ненадлежащий ответчик. Стоимость наследственного имущества (869 000 руб.) недостаточна для погашения уже взысканных с Буклей А.Л. по другим делам кредиторских требований, сумма которых превышает 897 000 руб."
   }
 }
