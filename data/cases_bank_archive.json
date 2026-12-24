@@ -1,7 +1,6 @@
 {
   "version": 1,
   "track": "plaintiff_light",
-  "updated_at": "2026-12-23T08:36:49+05:00",
   "cases": [
     {
       "id": "2-3898/2026",
@@ -16404,6 +16403,101 @@
         "announced": true
       },
       "archived_at": "2026-12-23"
+    },
+    {
+      "id": "9-2052/2026",
+      "current_stage": "first_instance",
+      "plaintiff": "Сбербанк России ПАО",
+      "defendant": "Хомич Дмитрий Васильевич",
+      "category": "Споры, связанные с имущественными правами → О взыскании неосновательного обогащения",
+      "bank_role": "Истец",
+      "notes": "",
+      "first_instance": {
+        "case_number": "9-2052/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Петухова Ольга Игоревна",
+        "filing_date": "01.10.2026",
+        "status": "Решено",
+        "result": "Заявление ВОЗВРАЩЕНО заявителюНЕВЫПОЛНЕНИЕ УКАЗАНИЙ судьи",
+        "last_event": "Дело передано в экспедицию. 12:56. 16.12.2026",
+        "event_date": "16.12.2026",
+        "hearing_date": "23.11.2026",
+        "hearing_time": "",
+        "link": "285849468|d6674bc2-5208-4c62-b49e-6cde33f7663b",
+        "act_published": false,
+        "act_date": "",
+        "judicial_uid": "86RS0004-01-2026-019359-57",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "last_checked_at": "2026-12-23",
+        "writ_checked_at": "2026-12-23",
+        "act_absent_checked_at": "2026-12-23",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-23",
+        "material_number": "М-8959/2026",
+        "accepted_pending_emit": false,
+        "termination_emitted": true,
+        "resolved_emitted": true,
+        "decision_date": "23.11.2026",
+        "termination_date": "23.11.2026",
+        "writ_expected": false
+      },
+      "appeal": null,
+      "track": "plaintiff_light",
+      "initial_bank_role": "Истец",
+      "import": {
+        "operator": "auto",
+        "at": "2026-10-05T06:15:04",
+        "source": "auto_search",
+        "announced": true
+      },
+      "archived_at": "2026-12-24"
+    },
+    {
+      "id": "2-8062/2026",
+      "current_stage": "first_instance",
+      "plaintiff": "ПАО Сбербанк в лице филиала - Башкирское отделение №8598",
+      "defendant": "Ахмедьянов Рамиль Фанирович, наследственное имущество Ахмедьяновой Альфии Энгеловны",
+      "category": "Споры, связанные с наследственными отношениями → Споры, связанные с наследованием имущества → об ответственности наследников по долгам наследодателя",
+      "bank_role": "Истец",
+      "notes": "",
+      "first_instance": {
+        "case_number": "2-8062/2026",
+        "court": "Сургутский городской суд",
+        "court_domain": "surggor--hmao.sudrf.ru",
+        "judge": "Каликина Ольга Андреевна",
+        "filing_date": "06.07.2026",
+        "status": "В производстве",
+        "result": "Иск (заявление, жалоба) ОСТАВЛЕН БЕЗ РАССМОТРЕНИЯИСТЕЦ (не просивший о разбирательстве в его отсутствии) НЕ ЯВИЛСЯ В СУД ПО ВТОРИЧНОМУ ВЫЗОВУ",
+        "last_event": "Судебное заседание. 10:30. Зал судебного заседания 418. Иск (заявление, жалоба) оставлены без рассмотрения. ИСТЕЦ (не просивший о разбирательстве в его отсутствии) НЕ ЯВИЛСЯ В СУД ПО ВТОРИЧНОМУ ВЫЗОВУ. 11.10.2026",
+        "event_date": "23.11.2026",
+        "hearing_date": "23.11.2026",
+        "hearing_time": "10:30",
+        "link": "278167052|bc56952c-5838-4e15-a712-18e2df18903c",
+        "act_published": false,
+        "act_date": "",
+        "last_checked_at": "2026-12-22",
+        "delo_id": 1540005,
+        "srv_num": 1,
+        "judicial_uid": "03RS0011-01-2026-000682-77",
+        "writ_checked_at": "2026-12-22",
+        "act_absent_checked_at": "2026-12-22",
+        "fi_act_watch_baseline_version": 1,
+        "fi_act_checked_at": "2026-12-22",
+        "writ_expected": false
+      },
+      "appeal": null,
+      "track": "plaintiff_light",
+      "initial_bank_role": "Истец",
+      "import": {
+        "operator": "SelivanovAS",
+        "at": "2026-07-26T08:06:54",
+        "source": "search_sweep",
+        "announced": true
+      },
+      "archived_at": "2026-12-24"
     }
-  ]
+  ],
+  "updated_at": "2026-12-24T06:59:26+05:00"
 }
