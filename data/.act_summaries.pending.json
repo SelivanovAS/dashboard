@@ -7156,8 +7156,49 @@
     },
     "source_hash": "78039037232005d9c922a93a4e0f08bbe21fc73d61b823342f2437efcf25e7da",
     "created_at": "2026-12-25T02:21:25+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "ready",
+    "executor": "github",
+    "retry_after": "2026-12-26T03:47:21+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "78039037232005d9c922a93a4e0f08bbe21fc73d61b823342f2437efcf25e7da",
+      "raw_chars": 23885,
+      "prepared_chars": 23885,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27123701&case_uid=899954d5-9060-45e5-9693-3671bc3ce3da&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-24T11:26:28+00:00",
+      "case_number": "33-7163/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 48582,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 48582,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "refusal_rechecked": false,
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "fallback": true,
+    "cached": false,
+    "updated_at": "2026-12-25T03:47:21+00:00",
+    "summary": "Взыскание с Российской Федерации отменено, так как регистрация автомобиля за умершим не подтверждает наличие наследственного имущества: фактическое местонахождение ТС и возможность его перехода в собственность государства не установлены. Взыскание с Администрации города Мегиона сохранено, поскольку стоимость 1/6 доли земельного участка подтверждена оценкой и отвечает пределам ответственности по долгам наследодателя."
   }
 }
