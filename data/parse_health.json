@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T07:21:20+05:00",
+ "updated_at": "2026-12-25T08:38:50+05:00",
  "sources": {
   "fi:surggor--hmao.sudrf.ru": {
    "counts": [
@@ -548,79 +548,51 @@
     25
    ],
    "zero_streak": 0,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "alerted_zero": false,
    "label": "Апелляция (Суд ХМАО-Югры)",
    "last_count": 25,
-   "last_run_at": "2026-12-25T07:21:20+05:00"
+   "last_run_at": "2026-12-25T08:38:50+05:00"
   }
  },
  "last_run": {
-  "at": "2026-12-25T07:21:20",
+  "at": "2026-12-25T08:38:50",
   "alerts": [],
-  "requests_ok": 159,
-  "requests_failed": 4,
+  "requests_ok": 0,
+  "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 131,
-  "cards_planned": 375,
-  "cards_read_today": 132,
-  "cards_planned_today": 372,
-  "daily_attempts": 2,
+  "cards_read": 0,
+  "cards_planned": 247,
+  "cards_read_today": 266,
+  "cards_planned_today": 373,
+  "daily_attempts": 4,
   "instances": {
    "first_instance": {
-    "read": 92,
-    "planned": 327,
-    "read_today": 92,
-    "planned_today": 323
+    "read": 0,
+    "planned": 236,
+    "read_today": 218,
+    "planned_today": 324
    },
    "appeal": {
-    "read": 32,
-    "planned": 39,
-    "read_today": 32,
+    "read": 0,
+    "planned": 9,
+    "read_today": 38,
     "planned_today": 39
    },
    "cassation": {
-    "read": 7,
-    "planned": 9,
-    "read_today": 8,
+    "read": 0,
+    "planned": 2,
+    "read_today": 10,
     "planned_today": 10
    }
   },
-  "latency": {
-   "n": 159,
-   "p50": 13.6,
-   "p90": 22.9,
-   "max": 30.0
-  },
-  "failure_latency": {
-   "http_504": {
-    "n": 3,
-    "p50": 30.1,
-    "p90": 60.2,
-    "max": 60.2
-   },
-   "identity_mismatch": {
-    "n": 1,
-    "p50": 13.8,
-    "p90": 13.8,
-    "max": 13.8
-   },
-   "read_timeout": {
-    "n": 1,
-    "p50": 65.2,
-    "p90": 65.2,
-    "max": 65.2
-   }
-  },
-  "fail_kinds": {
-   "http_504": 3,
-   "read_timeout": 1,
-   "identity_mismatch": 1
-  },
+  "latency": {},
+  "failure_latency": {},
+  "fail_kinds": {},
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -639,7 +611,7 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 244,
+  "cards_unread_other": 247,
   "run_deadline_seconds": 3300.0,
   "run_deadline_reached": false,
   "appeal_captcha": {
@@ -653,42 +625,20 @@
    "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
    "fallback_used": false,
-   "model_requests": [
-    {
-     "provider": "openrouter",
-     "model": "qwen/qwen3-vl-30b-a3b-instruct",
-     "status": "answer_received",
-     "tariff_date": null,
-     "reported_usd": 2.295e-05,
-     "cost_source": "provider_usage",
-     "prompt_tokens": 129,
-     "completion_tokens": 6,
-     "estimated_rub": 0.0,
-     "usage_complete": true,
-     "seconds": 0.931
-    }
-   ],
-   "at": "2026-12-25T06:27:15+05:00",
-   "status": "court_http",
+   "model_requests": [],
+   "at": "2026-12-25T08:38:21+05:00",
+   "status": "deadline",
    "max_attempts": 3,
-   "attempts": [
-    {
-     "number": 1,
-     "status": "court_http",
-     "model": "qwen/qwen3-vl-30b-a3b-instruct",
-     "http_status": 504,
-     "seconds": 41.61
-    }
-   ],
-   "model_calls": 1,
-   "submissions": 1,
+   "attempts": [],
+   "model_calls": 0,
+   "submissions": 0,
    "accepted": false,
    "rows": null,
-   "seconds": 41.624,
-   "prompt_tokens": 129,
-   "completion_tokens": 6,
+   "seconds": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
    "estimated_rub": 0.0,
-   "reported_usd": 2.295e-05,
+   "reported_usd": 0.0,
    "usd_cost_complete": true,
    "usage_complete": true,
    "tariff_date": "2026-10-10",
@@ -3531,9 +3481,9 @@
   "date": "2026-12-25",
   "region": "hmao",
   "waiting": 368,
-  "due": 9,
-  "planned": 2,
-  "read": 1,
+  "due": 8,
+  "planned": 1,
+  "read": 0,
   "unread": 1,
   "published": 0,
   "backfilled": 0,
@@ -3629,8 +3579,8 @@
    {
     "key": "uganskray--hmao.sudrf.ru|1|2-1547/2026|01.09.2026",
     "number": "2-1547/2026",
-    "next_check_at": "2026-12-25",
-    "reason": "checked"
+    "next_check_at": "2027-01-01",
+    "reason": "scheduled"
    },
    {
     "key": "rdj--hmao.sudrf.ru|1|2-656/2026|02.10.2026",
@@ -6002,14 +5952,14 @@
   "date": "2026-12-25",
   "region": "hmao",
   "pending": 1,
-  "due": 1,
+  "due": 0,
   "accepted": 106,
   "rejected": 11,
   "needs_review": 9,
   "missing_link": 0,
   "capped": 0,
   "budget_blocked": 0,
-  "daily_limited": 0,
+  "daily_limited": 1,
   "items": [
    {
     "key": "[\"hmao\",\"bank\",\"vartovray--hmao.sudrf.ru\",1540005,1,\"2-106/2026 (2-884/2025;)\",\"b8adba22-3873-4496-9a7c-68027a279c71\"]",
@@ -6191,12 +6141,12 @@
     "number": "8Г-18870/2026",
     "status": "pending",
     "reason": "not_linked",
-    "blocked_by": "",
+    "blocked_by": "daily_retry_limit",
     "missing_link": false,
-    "attempt_count": 1,
+    "attempt_count": 2,
     "attempt_day": "2026-12-25",
-    "last_attempt_at": "2026-12-25T06:06:07+05:00",
-    "next_attempt_at": "2026-12-25T06:36:07+05:00"
+    "last_attempt_at": "2026-12-25T07:33:28+05:00",
+    "next_attempt_at": "2026-12-25T08:03:28+05:00"
    },
    {
     "key": "[\"hmao\",\"bank\",\"surgray--hmao.sudrf.ru\",1540005,1,\"2-2628/2026\",\"061b099a-7c7b-4a33-9034-b29a01c62725\"]",
@@ -8022,7 +7972,7 @@
  "parsing_backlog": {
   "date": "2026-12-25",
   "region": "hmao",
-  "cards_unread": 244,
+  "cards_unread": 247,
   "fi_without_card": 0,
   "candidates_pending": 1,
   "acts_unread": 122,
@@ -8040,42 +7990,20 @@
   "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
   "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
   "fallback_used": false,
-  "model_requests": [
-   {
-    "provider": "openrouter",
-    "model": "qwen/qwen3-vl-30b-a3b-instruct",
-    "status": "answer_received",
-    "tariff_date": null,
-    "reported_usd": 2.295e-05,
-    "cost_source": "provider_usage",
-    "prompt_tokens": 129,
-    "completion_tokens": 6,
-    "estimated_rub": 0.0,
-    "usage_complete": true,
-    "seconds": 0.931
-   }
-  ],
-  "at": "2026-12-25T06:27:15+05:00",
-  "status": "court_http",
+  "model_requests": [],
+  "at": "2026-12-25T08:38:21+05:00",
+  "status": "deadline",
   "max_attempts": 3,
-  "attempts": [
-   {
-    "number": 1,
-    "status": "court_http",
-    "model": "qwen/qwen3-vl-30b-a3b-instruct",
-    "http_status": 504,
-    "seconds": 41.61
-   }
-  ],
-  "model_calls": 1,
-  "submissions": 1,
+  "attempts": [],
+  "model_calls": 0,
+  "submissions": 0,
   "accepted": false,
   "rows": null,
-  "seconds": 41.624,
-  "prompt_tokens": 129,
-  "completion_tokens": 6,
+  "seconds": 0.0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
   "estimated_rub": 0.0,
-  "reported_usd": 2.295e-05,
+  "reported_usd": 0.0,
   "usd_cost_complete": true,
   "usage_complete": true,
   "tariff_date": "2026-10-10",
@@ -8087,17 +8015,9 @@
  "card_refresh": {
   "date": "2026-12-25",
   "region": "hmao",
-  "planned": 124,
-  "read": 1,
+  "planned": 123,
+  "read": 0,
   "items": [
-   {
-    "key": "first_instance|https://uganskray--hmao.sudrf.ru/modules.php?case_id=269196557&case_uid=9b6004cf-2903-48cb-9061-3dc1088516db&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "writ"
-    ],
-    "reason": "checked"
-   },
    {
     "key": "first_instance|https://surggor--hmao.sudrf.ru/modules.php?case_id=246805854&case_uid=64be88a5-46d5-45c3-b588-4f4970fe3909&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
@@ -9093,8 +9013,8 @@
     "read": 0
    },
    "first_instance": {
-    "planned": 115,
-    "read": 1
+    "planned": 114,
+    "read": 0
    }
   },
   "unread": 123
@@ -9136,10 +9056,23 @@
     "estimated_rub": 0.0,
     "usage_complete": true,
     "seconds": 0.931
+   },
+   {
+    "provider": "openrouter",
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "status": "answer_received",
+    "tariff_date": null,
+    "reported_usd": 2.295e-05,
+    "cost_source": "provider_usage",
+    "prompt_tokens": 129,
+    "completion_tokens": 6,
+    "estimated_rub": 0.0,
+    "usage_complete": true,
+    "seconds": 0.69
    }
   ],
-  "at": "2026-12-25T06:27:15+05:00",
-  "status": "court_http",
+  "at": "2026-12-25T08:38:21+05:00",
+  "status": "deadline",
   "max_attempts": 3,
   "attempts": [
    {
@@ -9154,17 +9087,23 @@
     "model": "qwen/qwen3-vl-30b-a3b-instruct",
     "http_status": 504,
     "seconds": 41.61
+   },
+   {
+    "number": 1,
+    "status": "accepted",
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "seconds": 42.889
    }
   ],
-  "model_calls": 2,
-  "submissions": 2,
+  "model_calls": 3,
+  "submissions": 3,
   "accepted": false,
   "rows": null,
-  "seconds": 70.426,
-  "prompt_tokens": 258,
-  "completion_tokens": 12,
+  "seconds": 113.325,
+  "prompt_tokens": 387,
+  "completion_tokens": 18,
   "estimated_rub": 0,
-  "reported_usd": 4.59e-05,
+  "reported_usd": 6.884999999999999e-05,
   "usd_cost_complete": true,
   "usage_complete": true,
   "tariff_date": "2026-10-10",
@@ -9275,6 +9214,93 @@
     "completion_tokens": 6,
     "estimated_rub": 0.0,
     "reported_usd": 2.295e-05,
+    "usd_cost_complete": true,
+    "usage_complete": true,
+    "tariff_date": "2026-10-10",
+    "section": "appeal",
+    "srv_num": 1,
+    "executor": "vps_tunnel",
+    "phase": "complete"
+   },
+   {
+    "region": "hmao",
+    "court": "oblsud--hmao.sudrf.ru",
+    "delo_id": 5,
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "provider": "openrouter",
+    "primary_provider": "openrouter",
+    "fallback_provider": "openrouter",
+    "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
+    "fallback_used": false,
+    "model_requests": [
+     {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "status": "answer_received",
+      "tariff_date": null,
+      "reported_usd": 2.295e-05,
+      "cost_source": "provider_usage",
+      "prompt_tokens": 129,
+      "completion_tokens": 6,
+      "estimated_rub": 0.0,
+      "usage_complete": true,
+      "seconds": 0.69
+     }
+    ],
+    "at": "2026-12-25T07:33:12+05:00",
+    "status": "accepted",
+    "max_attempts": 3,
+    "attempts": [
+     {
+      "number": 1,
+      "status": "accepted",
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "seconds": 42.889
+     }
+    ],
+    "model_calls": 1,
+    "submissions": 1,
+    "accepted": true,
+    "rows": 24,
+    "seconds": 42.899,
+    "prompt_tokens": 129,
+    "completion_tokens": 6,
+    "estimated_rub": 0.0,
+    "reported_usd": 2.295e-05,
+    "usd_cost_complete": true,
+    "usage_complete": true,
+    "tariff_date": "2026-10-10",
+    "section": "appeal",
+    "srv_num": 1,
+    "executor": "vps_tunnel",
+    "phase": "complete"
+   },
+   {
+    "region": "hmao",
+    "court": "oblsud--hmao.sudrf.ru",
+    "delo_id": 5,
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "provider": "openrouter",
+    "primary_provider": "openrouter",
+    "fallback_provider": "openrouter",
+    "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
+    "fallback_used": false,
+    "model_requests": [],
+    "at": "2026-12-25T08:38:21+05:00",
+    "status": "deadline",
+    "max_attempts": 3,
+    "attempts": [],
+    "model_calls": 0,
+    "submissions": 0,
+    "accepted": false,
+    "rows": null,
+    "seconds": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_rub": 0.0,
+    "reported_usd": 0.0,
     "usd_cost_complete": true,
     "usage_complete": true,
     "tariff_date": "2026-10-10",
