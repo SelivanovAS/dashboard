@@ -1,12 +1,13 @@
 """Проверки на синтетических данных, включая незаписанные страницы WAL."""
 from contextlib import closing
 import json
+import os
 from pathlib import Path
 import sqlite3
 import tempfile
 import unittest
 
-from snapshot_sources import REGIONS, api_snapshot, checked_files
+from snapshot_sources import REGIONS, api_snapshot, capture_window, checked_files
 
 
 class SnapshotTests(unittest.TestCase):
@@ -53,6 +54,45 @@ class SnapshotTests(unittest.TestCase):
                              "CREATE TABLE c(v REFERENCES p(v)); INSERT INTO c VALUES (5);")
             with self.assertRaises(ValueError):
                 api_snapshot(dbfile)
+
+    def test_busy_region_skipped_without_claiming_or_releasing_lock(self):
+        repo = self.root / REGIONS["tyumen"]
+        run = repo / "ops/mac-local-run"
+        lock = run / ".run.lock"
+        lock.mkdir(parents=True)
+        with self.assertRaises(RuntimeError), capture_window(self.root, "tyumen"):
+            self.fail("Нельзя читать занятый регион")
+        self.assertTrue(lock.is_dir())
+
+    def test_reject_snapshot_when_region_changes(self):
+        repo = self.root / REGIONS["tyumen"]
+        run = repo / "ops/mac-local-run"
+        run.mkdir(parents=True)
+        data = repo / "data"
+        data.mkdir()
+        passport = repo / ".program-release.json"
+        passport.write_text(json.dumps({"region": "tyumen"}))
+        for name in ("cases", "cases_bank", "cases_bank_events", "cases_archive",
+                     "cases_bank_archive", "last_digest"):
+            (data / (name + ".json")).write_text("{}")
+        with capture_window(self.root, "tyumen") as files:
+            self.assertEqual(len(files), 6)
+            self.assertFalse((run / ".run.lock").exists())
+        with self.assertRaises(RuntimeError), capture_window(self.root, "tyumen"):
+            (data / ".new-queue").write_text("[]")
+        with self.assertRaises(RuntimeError), capture_window(self.root, "tyumen"):
+            next_release = repo / ".next"
+            next_release.write_bytes(passport.read_bytes())
+            next_release.replace(passport)
+        with self.assertRaises(RuntimeError), capture_window(self.root, "tyumen"):
+            lock = run / ".run.lock"
+            lock.mkdir()
+            lock.rmdir()
+            # Учитываем файловые системы с грубой точностью времени.
+            os.utime(run, (100, 100))
+        with self.assertRaises(RuntimeError), capture_window(self.root, "tyumen"):
+            lock.mkdir()
+        self.assertTrue(lock.is_dir())
 
     def test_isolation_and_inventory(self):
         repo = self.root / REGIONS["tyumen"]

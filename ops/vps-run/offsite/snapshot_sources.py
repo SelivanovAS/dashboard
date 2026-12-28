@@ -1,6 +1,7 @@
 """Согласованные снимки региональных баз для резервирования. Без записи в исходные базы."""
-from contextlib import closing
+from contextlib import closing, contextmanager
 import json
+import os
 import sqlite3
 import time
 from pathlib import Path
@@ -70,18 +71,39 @@ def checked_files(root: Path, region: str):
     return files
 
 
+def _run_state(repo: Path):
+    """Только наблюдение. Не захватываем и не снимаем рабочую блокировку."""
+    run = repo / "ops/mac-local-run"
+    if (repo.is_symlink() or (repo / "ops").is_symlink() or run.is_symlink()
+            or not run.is_dir() or os.path.lexists(run / ".run.lock")):
+        raise RuntimeError("Регион занят или недоступен для снимка")
+    # Создание и снятие .run.lock меняют каталог, даже если запуск успел завершиться.
+    def state(path):
+        st = path.lstat()
+        return st.st_dev, st.st_ino, st.st_mtime_ns, st.st_ctime_ns
+    return state(run), state(repo / ".program-release.json")
+
+
+@contextmanager
+def capture_window(root: Path, region: str):
+    """Результат можно использовать только после успешного выхода из контекста."""
+    repo = root / REGIONS[region]
+    initial = _run_state(repo)
+    initial_files = checked_files(root, region)
+    yield initial_files.copy()
+    if checked_files(root, region) != initial_files or _run_state(repo) != initial:
+        raise RuntimeError("Во время снимка изменилась установка или начался рабочий запуск")
+
+
 def preflight(root: Path, api: Path):
     """Проба без загрузки в облако. В выводе только счётчики."""
     result = {}
     for region in REGIONS:
-        before = checked_files(root, region)
-        size = sum(item[2] for item in before.values())
-        blob = api_snapshot(api / region / "state" / "state.sqlite")
-        # Число байтов используется только для оценки, сами данные не выводятся.
-        db_size = len(blob)
-        del blob
-        if before != checked_files(root, region):
-            raise RuntimeError("Картотека изменилась во время проверки")
+        with capture_window(root, region) as before:
+            size = sum(item[2] for item in before.values())
+            blob = api_snapshot(api / region / "state" / "state.sqlite")
+            db_size = len(blob)
+            del blob
         result[region] = dict(files=len(before), data_bytes=size, sqlite_bytes=db_size)
     return result
 
