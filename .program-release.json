@@ -303,11 +303,11 @@
     },
     "ops/mac-local-run/parse_and_push.sh": {
       "mode": "100755",
-      "sha256": "12006bb4f9ad8b931c53e6505ed03703d241792e2721a9568ead5796d5964182"
+      "sha256": "57af0dcadd1c035939b380d2d966832da0c9a7baef54323512e8da09ce8dc705"
     },
     "ops/mac-local-run/parse_txn.py": {
       "mode": "100644",
-      "sha256": "b2fa357b474d954f533d9ef13fd17dcc22ce9156a9db1d17b35eed5d243fd085"
+      "sha256": "7f3063d26f2c057036a89b14f1d80ee372c65da09f4dd43d57a6e95f882c7c93"
     },
     "ops/mac-local-run/probe_sample.py": {
       "mode": "100644",
@@ -571,7 +571,7 @@
     },
     "scripts/court_monitor/card_refresh.py": {
       "mode": "100644",
-      "sha256": "d0487b707c182d290267aa5dd152c2177a1fb9682bb9089bd2d84b46968587ac"
+      "sha256": "1725bb076578a5371244623f1924319735dc24be1ed44eedb926760d45c62623"
     },
     "scripts/court_monitor/cassation_lookup.py": {
       "mode": "100644",
@@ -747,11 +747,11 @@
     },
     "scripts/court_monitor/technical_report_ops.py": {
       "mode": "100644",
-      "sha256": "8ae98d47ff2325e390d32da03b225796e2e6c8477e2ef9caaad58520146b5f52"
+      "sha256": "bc14c25fc8cee35ecd1f2b31e3f7e5c839a487d932b6458b2a9dbc46e1c4dd4b"
     },
     "scripts/court_monitor/telemetry.py": {
       "mode": "100644",
-      "sha256": "8cff41db7e99df773adffafdcb56cec4daeb2402764b1d3087f8f3ab0a60902c"
+      "sha256": "5bbbfcef1b76f45b3727d54e0d681a57b9f63874a4ee5aa079b2f3c790c84671"
     },
     "scripts/court_monitor/textutil.py": {
       "mode": "100644",
@@ -883,7 +883,7 @@
     },
     "scripts/technical_report.py": {
       "mode": "100644",
-      "sha256": "2460c5fc116d4df17bf219c168127f45d1d085d3c5691872d1cc1adcb5079c6f"
+      "sha256": "c9006398c9f4c5adb1f9a7055c29c710c23fb4b8f015bdebb33290d14021c160"
     },
     "scripts/tests/__init__.py": {
       "mode": "100644",
@@ -1107,7 +1107,7 @@
     },
     "scripts/tests/test_card_refresh.py": {
       "mode": "100644",
-      "sha256": "af8954bbcbf182026137a401b09c299d383c6606aac1f396743920264ba139b8"
+      "sha256": "0b337b3f53f863c44d2109d0190f489c655de324fdf4b5bfc3b8035534d0056e"
     },
     "scripts/tests/test_card_reuse.py": {
       "mode": "100644",
@@ -1379,7 +1379,7 @@
     },
     "scripts/tests/test_parse_txn.py": {
       "mode": "100644",
-      "sha256": "46e1b7da978180f8221175299c5d0571c79e536b56a0d1468c338ac070794a96"
+      "sha256": "f3aea20122107c1a92b5899f756608bc5b69e5d7d856c2fb07bc2eae1be85c4b"
     },
     "scripts/tests/test_parsing.py": {
       "mode": "100644",
@@ -1439,7 +1439,7 @@
     },
     "scripts/tests/test_retry_launcher.py": {
       "mode": "100644",
-      "sha256": "1877a0de0e620f4c56bf744b6955e200bb674d3ff06e6277d2984ee5baff60ae"
+      "sha256": "d48d5814765056b417b17748692838333503762a5126ee1241a110939d0d9d53"
     },
     "scripts/tests/test_run_lock.py": {
       "mode": "100644",
@@ -1471,7 +1471,7 @@
     },
     "scripts/tests/test_technical_report_ops.py": {
       "mode": "100644",
-      "sha256": "47ec3eb81570f6dc5ac8b498746c411d53fbdd9931a3b4073c50fa8b76c0d7f7"
+      "sha256": "b6d58bf4d68d36fd74ace4e18a22eaacf3a6c299916d270b0067d52a01c922e1"
     },
     "scripts/tests/test_technical_report_workflows.py": {
       "mode": "100644",
@@ -1601,11 +1601,11 @@
     "exports/"
   ],
   "region": "hmao",
-  "release_id": "05f226e058413c39d51169fd73bf07fd379888a767ba664260fdcfc960c5c8c5",
+  "release_id": "327bbbd2f107e9742cb58ffafd5485f14d478672fda80c5c63827bd191e40cec",
   "repository": "SelivanovAS/dashboard",
   "schema_version": 1,
   "site_url": "https://selivanovas.github.io/dashboard/sberbank_dashboard.html",
-  "source_commit": "f330a2b90400db1dc9bed8f9881fe7438cd58530",
+  "source_commit": "68c178cbdcd6377ae53d863cb0dac302e80a1fe6",
   "source_repo": "SelivanovAS/dashboard",
   "vps_path": "/opt/court-monitor/dashboard"
 }

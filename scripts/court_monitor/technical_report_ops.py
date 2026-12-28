@@ -127,6 +127,46 @@ def _send_once(state, key, text, credentials):
     return True
 
 
+def _send_interruptions(runtime, region, state, credentials):
+    """Уведомления о незавершённых транзакциях остаются до подтверждения Telegram."""
+    if (runtime / 'parse_txn.json').exists():
+        return []  # Восстановление ещё не закрыло журнал.
+    confirmed = []
+    for path in sorted(runtime.glob('parse_interruption.*.json')):
+        if path.is_symlink() or not path.is_file():
+            continue
+        match = re.fullmatch(r'parse_interruption\.([0-9a-f]{32})\.json', path.name)
+        if not match:
+            continue
+        item = report.read_json(path)
+        if item.get('region') != region or item.get('txn_id') != match[1]:
+            continue
+        try:
+            started = datetime.fromisoformat(item['started_at']).astimezone(TZ)
+            detected = datetime.fromisoformat(item['detected_at']).astimezone(TZ)
+        except (KeyError, ValueError, TypeError):
+            continue
+        if item.get('outcome') == 'rolled_back':
+            result = 'Незавершённые изменения автоматически отменены.'
+        elif item.get('outcome') == 'wal_committed':
+            result = 'Результаты успели сохраниться. Откат данных не потребовался.'
+        else:
+            continue
+        key = _fingerprint('interruption', [region, match[1]])
+        text = (f'<b>СберСуд · {escape(report.REGIONS[region])}</b>\n'
+                f'{detected:%d.%m.%Y %H:%M} (Екатеринбург)\n\n'
+                f'🟠 Прерван запуск от {started:%d.%m.%Y %H:%M}\n'
+                f'{result}\nПубликацию и рассылку нужно проверять отдельно.')
+        try:
+            if not _send_once(state, key, text, credentials):
+                break
+        except Exception:
+            # Не блокируем остальные сообщения. Файл останется для повтора.
+            break
+        confirmed.append(path)
+    return confirmed
+
+
 def _run(args, repo, region, state, current, credentials):
     label = report.REGIONS[region]
     header = f'<b>СберСуд · {escape(label)}</b>\n{current:%d.%m.%Y %H:%M} (Екатеринбург)\n'
@@ -251,7 +291,14 @@ def main(args):
             state = report.read_json(target)
             if state.get('region') != region or state.get('date') != current.date().isoformat():
                 state = {'version': 1, 'region': region, 'date': current.date().isoformat(), 'sent': []}
-            _run(args, repo, region, state, current, _credentials(args.telegram_config))
+            credentials = _credentials(args.telegram_config)
+            confirmed = _send_interruptions(runtime, region, state, credentials)
+            if confirmed:
+                report.write_json(target, state)
+                for item in confirmed:
+                    item.unlink(missing_ok=True)
+            if args.event != 'interruption':
+                _run(args, repo, region, state, current, credentials)
             state['updated_at'] = current.isoformat(timespec='seconds')
             report.write_json(target, state)
         return 0

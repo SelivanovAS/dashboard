@@ -208,6 +208,40 @@ def test_appeal_full_update_in_cassation_stage(monkeypatch):
     assert refresh.pending_context(data)['changes']
 
 
+@pytest.mark.parametrize('stored', [{}, {'decision_date': None}, {'decision_date': ''}])
+@pytest.mark.parametrize('observed, conflict', [
+    ('', False), ('01.10.2026', False), ('02.10.2026', True),
+])
+def test_historical_appeal_without_decision_date(monkeypatch, stored, observed, conflict):
+    old = case(act_text=TEXT)
+    old.update(bank_role='Ответчик', track_origin='')
+    old['appeal'] = dict(case_number='33-10/2026', court_domain='oblsud--hmao.sudrf.ru',
+                         link='345|card-uid', judicial_uid='86-test', status='Решено',
+                         result='Оставлено без изменения', hearing_date='01.10.2026',
+                         event_date='08.10.2026', last_checked_at='2026-10-01',
+                         act_absent_checked_at='2026-10-01', **stored)
+    parent = case('2-20/2026', act_text=TEXT)
+    parent.update(bank_role='Ответчик', track_origin='', current_stage='first_instance', history=[old])
+    current = deepcopy(parent['first_instance'])
+    info = card(**{'Номер дела (карточка)': '33-10/2026', '_events': [],
+                   'Дата рассмотрения (карточка)': observed, 'Результат': 'Оставлено без изменения'})
+    data = {}
+    result, _, requests = run(monkeypatch, data, [parent], info)
+    assert len(requests) == result['planned'] == 1
+    assert parent['first_instance'] == current and 'appeal' not in parent
+    assert parent['current_stage'] == 'first_instance'
+    if conflict:
+        assert result['items'][0]['reason'] == 'production_changed'
+        assert result['read'] == 0 and not old['appeal'].get('act_text')
+        assert old['appeal']['last_checked_at'] == '2026-10-01'
+        assert not data.get(refresh.JOURNAL)
+    else:
+        assert result['read'] == 1
+        assert old['appeal']['act_text'] == TEXT
+        assert old['appeal']['last_checked_at'] == DAY.isoformat()
+        assert len(refresh.pending_context(data)['changes']) == 1
+
+
 def test_cassation_full_update_in_past_round(monkeypatch):
     old=case(act_text=TEXT);old.update(bank_role='Ответчик',track_origin='',current_stage='awaiting_relink')
     old['cassation']=dict(case_number='8Г-10/2026',court_domain='7kas.sudrf.ru',
