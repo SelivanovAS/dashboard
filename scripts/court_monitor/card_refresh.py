@@ -345,6 +345,31 @@ def _validated_info(card, html):
     return info, ''
 
 
+def _production_changed(stage, old, info):
+    """Сравнить известные даты прежнего круга после проверки номера и УИД."""
+    expected = old.get('decision_date')
+    observed = info.get('decision_date')
+    if stage != 'cassation':
+        events = info.get('_events') or []
+        observed = (fi_act_watch.fi_decision_date_from_events(events)
+                    or info.get('Дата рассмотрения (карточка)'))
+        if stage == 'first_instance':
+            expected = fi_act_watch.anchor_date(old)
+            observed = fi_act_watch.anchor_date({
+                'events': events, 'status': info.get('Статус') or '',
+                'result': info.get('Результат') or '',
+            }) or observed
+        elif stage == 'appeal':
+            # У старых апелляций decision_date часто отсутствует. Дата
+            # последующего движения дела (event_date) не датирует акт.
+            expected = expected or old.get('act_decision_date')
+            if not expected and old.get('status') == 'Решено':
+                expected = old.get('hearing_date')
+    previous = parse_date(expected) if isinstance(expected, str) else None
+    current = parse_date(observed) if isinstance(observed, str) else None
+    return previous is not None and current is not None and previous != current
+
+
 def refresh(data, cases, today, fetch, apply, *, budget, force=False, persist=checkpoint, now=None):
     """apply(stage, episode_view, info, today, url, initial_snapshot=...) -> changes."""
     now = now or datetime.combine(today, datetime.now().time())
@@ -414,17 +439,7 @@ def refresh(data, cases, today, fetch, apply, *, budget, force=False, persist=ch
                     # Исторический круг остаётся отдельным производством.
                     view.pop('history', None)
                     view.setdefault('id', old.get('case_number'))
-                    observed = (info.get('decision_date') if stage == 'cassation' else
-                                fi_act_watch.fi_decision_date_from_events(info.get('_events') or [])
-                                or info.get('Дата рассмотрения (карточка)') or '')
-                    if stage == 'first_instance':
-                        observed = fi_act_watch.anchor_date({
-                            'events': info.get('_events') or [],
-                            'status': info.get('Статус') or '',
-                            'result': info.get('Результат') or '',
-                        }) or observed
-                    expected = fi_act_watch.anchor_date(old) if stage == 'first_instance' else old.get('decision_date')
-                    if episode is not parent and parse_date(expected) and parse_date(observed) and parse_date(expected) != parse_date(observed):
+                    if episode is not parent and _production_changed(stage, old, info):
                         outcome['reason'] = 'production_changed'
                         for _, task, item, _, _ in card['obligations']:
                             task.update(status='needs_review', reason='production_changed')

@@ -266,3 +266,63 @@ def test_explicit_region_env_matches_parser_selection_precedence(setup, monkeypa
     runtime = setup.repo / 'ops/mac-local-run/.runtime'
     assert (runtime / 'technical_report_ops.bashkortostan.json').exists()
     assert not (runtime / 'technical_report_ops.tyumen.json').exists()
+
+
+def interruption(setup, outcome='rolled_back', region='tyumen', key='a'):
+    path = setup.repo / 'ops/mac-local-run/.runtime' / ('parse_interruption.' + key * 32 + '.json')
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({'region': region, 'txn_id': key * 32, 'outcome': outcome,
+                                'started_at': '2026-10-07T01:00:00+00:00',
+                                'detected_at': '2026-10-07T06:32:00+05:00'}))
+    return path
+
+
+@pytest.mark.parametrize('outcome,phrase', [('rolled_back', 'отменены'),
+                                            ('wal_committed', 'не потребовался')])
+def test_recovery_notice_before_new_published_run(setup, outcome, phrase):
+    other = interruption(setup, region='hmao', key='b')
+    item = interruption(setup, outcome)
+    assert run(setup, 'interruption') == 0
+    assert not item.exists() and other.exists()
+    assert len(setup.sent) == 1 and phrase in setup.sent[0]
+    assert '06:00' in setup.sent[0] and '06:32' in setup.sent[0]
+    assert 'Тюменская область' in setup.sent[0]
+    interruption(setup, outcome)
+    run(setup, 'interruption')
+    assert not item.exists() and len(setup.sent) == 1
+    health(setup)
+    run(setup, 'parse-result')
+    assert len(setup.sent) == 1
+
+
+def test_unconfirmed_interruption_survives_publish_and_midnight(setup, monkeypatch):
+    item = interruption(setup)
+    with monkeypatch.context() as transient:
+        transient.setattr(ops.report, 'telegram_send', lambda *a, **kw: {'ok': False})
+        run(setup, 'interruption')
+        health(setup)
+        run(setup, 'parse-result')
+        assert item.exists() and not setup.sent
+    setup.clock[0] = '2026-10-08T08:50:00+05:00'
+    run(setup, 'watchdog')
+    run(setup, 'watchdog')
+    assert len(setup.sent) == 1 and not item.exists()
+    assert '07.10.2026' in setup.sent[0]
+
+
+def test_interruption_waits_for_closed_journal_and_retries_transport_error(setup, monkeypatch):
+    item = interruption(setup)
+    journal = item.parent / 'parse_txn.json'
+    journal.write_text('{}')
+    run(setup, 'interruption')
+    assert item.exists() and not setup.sent
+    journal.unlink()
+
+    def offline(*args, **kwargs):
+        raise OSError('offline')
+
+    with monkeypatch.context() as transient:
+        transient.setattr(ops.report, 'telegram_send', offline)
+        assert run(setup, 'interruption') == 0 and item.exists()
+    run(setup, 'interruption')
+    assert len(setup.sent) == 1 and not item.exists()
