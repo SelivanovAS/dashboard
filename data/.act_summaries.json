@@ -4356,5 +4356,292 @@
       "status": "ready"
     },
     "generated_at": "2026-12-25T03:47:29+00:00"
+  },
+  "a7034198149c87ed": {
+    "summary": "Суд признал право на компенсацию морального вреда из-за нарушения прав потребителя и поздней выплаты страхового возмещения, определив сумму 60 000 рублей с учётом индивидуальных страданий истца. Штраф в размере 300 000 рублей снижен судом как несоразмерный последствиям нарушения, несмотря на факт неисполнения обязательства в добровольном порядке.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 37691,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 37691,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "7a3eb3158a53e89d2bae9ba65c070e6e8a52eea1e7fad79f6717edf9aaf454b8",
+      "raw_chars": 17838,
+      "prepared_chars": 17838,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27284211&case_uid=450a0d1d-49ef-4b36-ab0e-97ea016440c8&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-28T01:13:37+00:00",
+      "case_number": "33-8035/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:29+00:00"
+  },
+  "6638a9fab7701390": {
+    "summary": "Суд признал, что объём страховой защиты не может зависеть от сообщения страхователем сведений о состоянии здоровья по предыдущим договорам. Поскольку страховщик не воспользовался правом на оценку состояния здоровья при заключении нового договора и не доказал факт обмана, встречный иск о недействительности отклонён. Страховое возмещение взыскано в полном объёме с зачислением остатка долга банку.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 55846,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 55846,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "666257a3165a97b9ae327daf9c5e2ec2c1bb204c1507b666f093a1a68b58481d",
+      "raw_chars": 27989,
+      "prepared_chars": 27989,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27226442&case_uid=4ddeb914-6a8f-482e-b61d-9efe35cd5e93&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-28T01:14:53+00:00",
+      "case_number": "33-7784/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:33+00:00"
+  },
+  "4e2233e693ffad71": {
+    "summary": "Условия мирового соглашения, утверждённого судом, не подлежат изменению путём подачи нового иска. Суд исходил из обязательности вступивших в силу судебных актов и невозможности частичного изменения или исключения согласованных условий мирового соглашения.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 18373,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 18373,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "efd3def5c72fd2d4c8be8c351d19e41366bf34d314f2e44cf0210e6f6664b0ae",
+      "raw_chars": 7241,
+      "prepared_chars": 7241,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27237941&case_uid=bc4787aa-45b3-43f1-8472-dc551aef093e&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-28T01:14:37+00:00",
+      "case_number": "33-7818/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:37+00:00"
+  },
+  "dfdeed78516e1d44": {
+    "summary": "Спорные деньги не являются выморочным имуществом, поскольку зачислены на счет спустя шесть лет после смерти и не входили в состав наследства. Обязанность по возврату ошибочно перечисленных средств возложена на банк, так как у МТУ Росимущества отсутствуют полномочия для распоряжения ими.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 31479,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 31479,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "eb9d11a562fed1adddbdc597ab5668719fced1c879092feecc21dc84ba3cc5d1",
+      "raw_chars": 14552,
+      "prepared_chars": 14552,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27063183&case_uid=907e3e05-a0fa-4b7e-8cee-ece35d76e997&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-28T01:18:43+00:00",
+      "case_number": "33-6833/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:42+00:00"
+  },
+  "1f9cf53befb67c52": {
+    "summary": "Суд признал, что ответчики не представили доказательств погашения задолженности и возражений по расчету банка. Доводы о ненадлежащем извещении отклонены, поскольку извещения направлялись по адресу регистрации, а неполучение их адресатом не препятствовало рассмотрению дела. Оснований для снижения неустойки суд не установил.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 46304,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 46304,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "29cbd1ba7455b4362dbdcba896b68ba97c9fe811735084241a3a08b5b1aff5da",
+      "raw_chars": 22824,
+      "prepared_chars": 22824,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27289294&case_uid=475fcb9c-b545-4c61-b748-eff2d5165559&delo_id=5&new=5",
+      "court_domain": "oblsud--hmao.sudrf.ru",
+      "received_at": "2026-12-28T01:13:21+00:00",
+      "case_number": "33-8081/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:46+00:00"
+  },
+  "f03ed8fb2d90d2f5": {
+    "summary": "Суд отклонил довод о ненадлежащем извещении, подтвердив факт уведомления (ФИО)1 телефонограммой и СМС. Суд также признал доказанным наличие задолженности по кредитным договорам и субсидиарную ответственность поручителей на основании договоров и отсутствия доказательств погашения долга.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 52525,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 52525,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "b85f66bf3a4c04a546869e29eeb34ff8d4243e54bdb5e8f204444accb66d5ede",
+      "raw_chars": 26707,
+      "prepared_chars": 26707,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26861033&case_uid=4ca4b679-1ae3-4eb2-a478-ac5108b63f13&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-28T03:34:42+00:00",
+      "case_number": "33-5843/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:51+00:00"
+  },
+  "23976ba6f3509251": {
+    "summary": "Взыскание возложено на страховщика, поскольку смерть заемщика признана страховым случаем и договор страхования покрывает основной долг с процентами. Во взыскании процентов за счет государства отказано из-за недобросовестного затягивания банком обращения за страховой выплатой.",
+    "model": "gigachat:GigaChat-3-Pro:32.4.30.3",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 45945,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "model": "GigaChat-3-Pro:32.4.30.3",
+        "status": "ready",
+        "context_limit": 128000,
+        "input_token_upper_bound": 45945,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": true,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "f129fa2c3ed237b2b92348899cb72804ecf3775a7e7011c6a4db841125ff1abf",
+      "raw_chars": 22562,
+      "prepared_chars": 22562,
+      "source_url": "https://oblsud--hmao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=27036957&case_uid=679a876a-6221-46f7-addc-c19e48a3c16d&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-28T03:36:01+00:00",
+      "case_number": "33-6719/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-28T03:47:55+00:00"
   }
 }
