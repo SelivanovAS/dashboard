@@ -338,7 +338,7 @@ reconcile_delivery_transaction() {
 
 reconcile_parse_transaction() {
   local result rc
-  result=$("$PYTHON" "$PARSE_TXN_TOOL" recover \
+  result=$("$PYTHON" "$PARSE_TXN_TOOL" startup \
       "$PARSE_TXN_JOURNAL" "$PARSE_TXN_ACK_FILE" 2>>"$LOG")
   rc=$?
   if [ "$rc" -eq 1 ]; then
@@ -348,6 +348,7 @@ reconcile_parse_transaction() {
     die "parse snapshot не удалось восстановить; pull/парсинг запрещены"
   fi
   log "Startup parse-txn recovery: ${result:-завершён}"
+  technical_report interruption
 }
 
 # ЕДИНСТВЕННАЯ воронка доставки: обычный финиш, готовый утренний выпуск,

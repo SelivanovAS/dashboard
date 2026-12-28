@@ -14,7 +14,7 @@ def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     if argv and argv[0] == 'ops':
         parser = argparse.ArgumentParser(description='Служебные уведомления исполнителя')
-        parser.add_argument('--event', required=True, choices=['parse-result', 'retry-result', 'watchdog', 'failure'])
+        parser.add_argument('--event', required=True, choices=['parse-result', 'retry-result', 'watchdog', 'failure', 'interruption'])
         parser.add_argument('--repo', required=True)
         parser.add_argument('--telegram-config', required=True)
         parser.add_argument('--message', default='')
