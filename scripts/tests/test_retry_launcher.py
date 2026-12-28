@@ -275,3 +275,19 @@ def test_ready_morning_issue_is_delivered_before_any_court_access(worker_env):
     commands = [c['args'][0] for c in calls if c['tool'] == 'delivery_txn.py']
     assert commands == ['read', 'prepare', 'committed', 'clear']
     assert sum(c['tool'] == 'git' and c['args'][0] == 'push' for c in calls) == 1
+
+
+def test_stale_transaction_alerts_before_next_retry(worker_env):
+    repo, _, env = worker_env
+    runtime = repo / 'ops/mac-local-run/.runtime'
+    runtime.mkdir(exist_ok=True)
+    tool = runtime.parent / 'parse_txn.py'
+    subprocess.run([sys.executable, str(tool), 'prepare', str(runtime / 'parse_txn.json'),
+                    str(runtime / 'parse_txn.ack.json'), str(repo), 'data/last_digest_context.json'],
+                   input='data/cases.json\n', text=True, capture_output=True, check=True)
+    result, calls = run_worker(worker_env, '--retry-only')
+    assert result.returncode == 0
+    notices = [call for call in calls if call['tool'] == 'technical_report.py']
+    assert [call['args'][2] for call in notices] == ['interruption', 'retry-result']
+    assert calls.index(notices[0]) < next(i for i, c in enumerate(calls) if c['tool'] == 'run_parse.py')
+    assert len(list(runtime.glob('parse_interruption.*.json'))) == 1

@@ -392,7 +392,40 @@ def _restore_discovery(repo: str, preserved) -> None:
     _atomic_json(target, data)
 
 
-def rollback(journal: str, ack_file: str, manifest: dict) -> int:
+def _note_rollback(journal, manifest):
+    path = os.path.join(os.path.dirname(journal), "parse_telemetry.json")
+    try:
+        data = _load_json(path)
+        if not data:
+            return
+        scripts = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../scripts"))
+        sys.path.insert(0, scripts)
+        try:
+            from court_monitor import telemetry
+        finally:
+            sys.path.pop(0)
+        if telemetry.record_rollback(data, manifest.get("region"), manifest["txn_id"]):
+            _atomic_json(path, data)
+    except Exception as exc:
+        # Ошибка вторичной статистики не должна блокировать восстановление данных.
+        print(f"Не удалось пересчитать статистику отката ({type(exc).__name__})", file=sys.stderr)
+
+
+def _queue_interruption(journal, manifest, outcome):
+    # Записать до удаления журнала. Повтор восстановления использует тот же ключ.
+    txn_id = manifest["txn_id"]
+    if len(txn_id) != 32 or any(c not in "0123456789abcdef" for c in txn_id):
+        return
+    path = os.path.join(os.path.dirname(journal), f"parse_interruption.{txn_id}.json")
+    try:
+        _atomic_json(path, {"region": manifest.get("region"), "txn_id": txn_id,
+                            "started_at": manifest.get("created_at"), "detected_at": _now(),
+                            "outcome": outcome})
+    except OSError as exc:
+        print(f"Ошибка записи уведомления о прерывании ({type(exc).__name__})", file=sys.stderr)
+
+
+def rollback(journal: str, ack_file: str, manifest: dict, *, startup=False) -> int:
     repo = os.path.abspath(str(manifest["repo"]))
     snapshot_dir = _validate_snapshot_dir(
         journal, str(manifest.get("snapshot_dir") or "")
@@ -429,11 +462,14 @@ def rollback(journal: str, ack_file: str, manifest: dict) -> int:
         _copy_durable(backup, target, int(meta.get("mode", 0o600)))
 
     _restore_discovery(repo, preserved)
+    _note_rollback(journal, manifest)
+    if startup:
+        _queue_interruption(journal, manifest, "rolled_back")
     _clear(journal, ack_file, manifest)
     return changed
 
 
-def recover(journal: str, ack_file: str) -> tuple[str, int]:
+def recover(journal: str, ack_file: str, *, startup=False) -> tuple[str, int]:
     manifest = _load_json(journal)
     if manifest is None:
         return "absent", 1
@@ -441,9 +477,11 @@ def recover(journal: str, ack_file: str) -> tuple[str, int]:
     if not txn_id:
         raise RuntimeError("parse snapshot без txn_id")
     if _ack_matches(ack_file, txn_id):
+        if startup:
+            _queue_interruption(journal, manifest, "wal_committed")
         _clear(journal, ack_file, manifest)
         return "wal_committed", 0
-    changed = rollback(journal, ack_file, manifest)
+    changed = rollback(journal, ack_file, manifest, startup=startup)
     return f"rolled_back:{changed}", 0
 
 
@@ -472,8 +510,8 @@ def main(argv: list[str]) -> int:
             )
             print(txn_id)
             return 0
-        if command == "recover" and len(argv) == 3:
-            result, rc = recover(argv[1], argv[2])
+        if command in ("recover", "startup") and len(argv) == 3:
+            result, rc = recover(argv[1], argv[2], startup=command == "startup")
             print(result)
             return rc
         if command == "finish" and len(argv) == 4:
@@ -485,7 +523,7 @@ def main(argv: list[str]) -> int:
         return 2
     print(
         "usage: parse_txn.py prepare JOURNAL ACK REPO EXCLUDED < paths | "
-        "recover JOURNAL ACK | finish JOURNAL ACK TXN_ID",
+        "recover JOURNAL ACK | startup JOURNAL ACK | finish JOURNAL ACK TXN_ID",
         file=sys.stderr,
     )
     return 2

@@ -276,3 +276,51 @@ def test_corrupt_preserved_queue_aborts_before_overwriting_live_state(tmp_path, 
             parse_txn.recover(str(journal), str(ack))
         assert json.loads((repo / "data/cases.json").read_text()) == live
         assert json.loads(journal.read_text()) == manifest
+
+
+@pytest.mark.parametrize('outcome,read', [('rollback', 1), ('startup', 1), ('ack', 2),
+                                          ('finish', 1), ('clean', 1)])
+def test_recovery_counts_only_committed_readings(tmp_path, monkeypatch, outcome, read):
+    from court_monitor import telemetry
+    repo, journal, ack, _, txn = _setup(tmp_path)
+    region = json.loads(journal.read_text())['region']
+    path = journal.parent / 'parse_telemetry.json'
+    monkeypatch.setenv('PARSE_TXN_ID', txn)
+    telemetry.begin_run(str(path), region)
+    telemetry.register_planned_case_ids('appeal', ['A', 'B'])
+    telemetry.mark_case_read('appeal', 'A', persist=True)
+    # Даже закрытый Python-процесс не гарантирует, что данные сохранены.
+    telemetry.complete_run(status='completed' if outcome in ('finish', 'clean') else 'interrupted')
+    if outcome != 'clean':
+        _write(repo / 'data/cases.json', 'after')
+    if outcome == 'ack':
+        _write(ack, json.dumps({'txn_id': txn}))
+    if outcome in ('finish', 'clean'):
+        parse_txn.finish(str(journal), str(ack), txn)
+    else:
+        parse_txn.recover(str(journal), str(ack), startup=outcome in ('startup', 'ack'))
+    assert json.loads(path.read_text())['daily']['coverage']['appeal']['read'] == read - 1
+    pending = list(journal.parent.glob('parse_interruption.*.json'))
+    assert len(pending) == int(outcome in ('startup', 'ack'))
+    if pending:
+        item = json.loads(pending[0].read_text())
+        assert item['txn_id'] == txn and item['region'] == region
+        assert item['outcome'] == ('wal_committed' if outcome == 'ack' else 'rolled_back')
+    monkeypatch.setenv('PARSE_TXN_ID', 'other')
+    telemetry.begin_run(str(path), region)
+    telemetry.register_planned_case_ids('appeal', ['B'])
+    telemetry.mark_case_read('appeal', 'B', persist=True)
+    telemetry.complete_run()
+    content = json.loads(path.read_text())
+    assert content['history'][0]['read_case_ids']['appeal'] == ['A']
+    assert content['daily']['attempt_count'] == 2
+    assert content['daily']['coverage']['appeal'] == {'read': read, 'planned': 2}
+
+
+@pytest.mark.parametrize('region,txn_id', [('hmao', 'newer'), ('tyumen', 'same')])
+def test_rollback_never_relabels_unrelated_telemetry(region, txn_id):
+    from court_monitor import telemetry
+    state = {'current': {'region': region, 'parse_txn_id': txn_id}}
+    before = deepcopy(state)
+    assert not telemetry.record_rollback(state, 'hmao', 'same')
+    assert state == before

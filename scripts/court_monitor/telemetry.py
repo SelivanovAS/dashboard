@@ -208,12 +208,12 @@ def _run_day(run: dict[str, Any]) -> str:
     return str(run.get("started_at") or "")[:10]
 
 
-def _daily_runs_locked() -> list[dict[str, Any]]:
-    daily = _state.get("daily") if isinstance(_state.get("daily"), dict) else {}
+def _daily_runs_locked(state) -> list[dict[str, Any]]:
+    daily = state.get("daily") if isinstance(state.get("daily"), dict) else {}
     day = str(daily.get("date") or "")
     region = str(daily.get("region") or "")
-    runs = [x for x in (_state.get("history") or []) if isinstance(x, dict)]
-    cur = _state.get("current")
+    runs = [x for x in (state.get("history") or []) if isinstance(x, dict)]
+    cur = state.get("current")
     if isinstance(cur, dict):
         runs.append(cur)
     return [
@@ -223,17 +223,19 @@ def _daily_runs_locked() -> list[dict[str, Any]]:
     ]
 
 
-def _refresh_daily_locked() -> None:
+def _refresh_daily_locked(state=None) -> None:
     """Пересобрать агрегат дня из всех попыток без двойного счёта.
 
     История содержит полные per-run snapshots, поэтому агрегат можно безопасно
     пересчитать после любого interrupted/restart. Это важнее инкрементального
     счётчика: процесс мог умереть между обновлением current и daily.
     """
-    daily = _state.get("daily")
+    if state is None:
+        state = _state
+    daily = state.get("daily")
     if not isinstance(daily, dict):
         return
-    runs = _daily_runs_locked()
+    runs = _daily_runs_locked(state)
     planned = {name: set() for name in ("first_instance", "appeal", "cassation")}
     read = {name: set() for name in ("first_instance", "appeal", "cassation")}
     network: dict[str, Any] = {
@@ -278,7 +280,10 @@ def _refresh_daily_locked() -> None:
             stage = _instance_name(raw_stage)
             if stage in planned and isinstance(ids, list):
                 planned[stage].update(str(x) for x in ids if str(x))
-        for raw_stage, ids in (run.get("read_case_ids") or {}).items():
+        # При откате сохраняем план и сетевые затраты, но не засчитываем
+        # несохранённые чтения. Прерывание после подтверждения WAL допустимо.
+        saved_reads = {} if run.get("rolled_back") else run.get("read_case_ids")
+        for raw_stage, ids in (saved_reads or {}).items():
             stage = _instance_name(raw_stage)
             if stage in read and isinstance(ids, list):
                 read[stage].update(str(x) for x in ids if str(x))
@@ -350,6 +355,7 @@ def _refresh_daily_locked() -> None:
             "ended_at": run.get("ended_at"),
             "status": run.get("status"),
             "coverage": copy.deepcopy(run.get("coverage") or {}),
+            "rolled_back": bool(run.get("rolled_back")),
         })
         if isinstance(run.get("network_fingerprint"), dict):
             fingerprints.append({
@@ -376,6 +382,19 @@ def _refresh_daily_locked() -> None:
         "network_fingerprints": fingerprints,
         "updated_at": _now(),
     })
+
+
+def record_rollback(state, region, txn_id):
+    """Пересчитать файл под блокировкой клона строго для своей транзакции."""
+    cur = state.get("current")
+    if (not txn_id or not isinstance(cur, dict) or cur.get("region") != region
+            or cur.get("parse_txn_id") != txn_id):
+        return False
+    cur["rolled_back"] = True
+    if cur.get("status") == "running":
+        cur.update(status="interrupted", interruption_detected_at=_now())
+    _refresh_daily_locked(state)
+    return True
 
 
 def _append_recent_failure(cur: dict[str, Any], item: dict[str, Any]) -> None:
@@ -451,6 +470,8 @@ def begin_run(
             "in_flight": None,
             "recent_failures": [],
         }
+        if os.environ.get("PARSE_TXN_ID"):
+            current["parse_txn_id"] = os.environ["PARSE_TXN_ID"]
         if isinstance(network_fingerprint, dict):
             current["network_fingerprint"] = copy.deepcopy(network_fingerprint)
         _state = {
