@@ -78,8 +78,8 @@ def check_space(api, requested, limit=BUDGET):
     return used
 
 
-def probe(api):
-    """Единственная запись — новый случайный контрольный файл. Без перезаписи и удаления."""
+def probe(api, *, test_deny=False):
+    """Файл создаётся под случайным именем, для проверки отказа используется только он."""
     key = "checks/" + uuid.uuid4().hex + ".bin"
     content = os.urandom(256)
     used = check_space(api, len(content))
@@ -89,12 +89,29 @@ def probe(api):
         raise ValueError("Контрольное имя уже занято")
     api.put_object(**args, Body=content, ContentType="application/octet-stream",
                    StorageClass="STANDARD", Metadata={"sha256": check})
-    result = api.get_object(**args)
-    with contextlib.closing(result["Body"]) as stream:
-        if (result["ContentLength"] != len(content) or result["Metadata"].get("sha256") != check
-                or stream.read(len(content) + 1) != content):
-            raise ValueError("Контрольный файл не совпадает")
-    return {"verified": True, "bytes": len(content), "prior_bytes": used, "key": key}
+
+    def verify():
+        result = api.get_object(**args)
+        with contextlib.closing(result["Body"]) as stream:
+            if (result["ContentLength"] != len(content)
+                    or result["Metadata"].get("sha256") != check
+                    or stream.read(len(content) + 1) != content):
+                raise ValueError("Контрольный файл не совпадает")
+
+    verify()
+    if test_deny:
+        # Подлинник до конца проверки остаётся в памяти. Чужой путь задать нельзя.
+        try:
+            api.delete_object(**args)
+        except api.exceptions.ClientError as exc:
+            if (exc.response.get("ResponseMetadata", {}).get("HTTPStatusCode") != 403
+                    or exc.response.get("Error", {}).get("Code") != "AccessDenied"):
+                raise RuntimeError("Нет подтверждения запрета удаления") from None
+        else:
+            raise PermissionError("Удаление тестового файла разрешено")
+        verify()
+    return {"verified": True, "bytes": len(content), "prior_bytes": used, "key": key,
+            "denial_verified": test_deny}
 
 
 if __name__ == "__main__":
@@ -106,12 +123,14 @@ if __name__ == "__main__":
     upload = modes.add_parser("test-upload")
     upload.add_argument("credential_file")
     upload.add_argument("--protection-confirmed", action="store_true", required=True)
+    upload.add_argument("--test-deny", action="store_true",
+                        help="Запросить удаление только созданного тестового файла и проверить отказ")
     args = parser.parse_args()
     try:
         if args.operation == "policy":
             print(json.dumps(deny_deletion(args.tenant, args.account), indent=2))
         else:
-            print(json.dumps(probe(client(args.credential_file))))
+            print(json.dumps(probe(client(args.credential_file), test_deny=args.test_deny)))
     except Exception as exc:
         # Исключения SDK могут содержать запросы, заголовки и сведения об аккаунте.
         raise SystemExit("Операция остановлена: " + type(exc).__name__) from None

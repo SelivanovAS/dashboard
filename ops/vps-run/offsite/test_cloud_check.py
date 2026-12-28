@@ -8,8 +8,15 @@ from unittest.mock import Mock
 from cloud_check import BUCKET, credentials, deny_deletion, probe
 
 
+class Denial(Exception):
+    def __init__(self, status=403, code="AccessDenied"):
+        self.response = {"ResponseMetadata": {"HTTPStatusCode": status}, "Error": {"Code": code}}
+
+
 def fake_s3():
-    api = Mock(spec=["get_paginator", "list_objects_v2", "put_object", "get_object"])
+    api = Mock(spec=["get_paginator", "list_objects_v2", "put_object", "get_object",
+                     "exceptions", "delete_object"])
+    api.exceptions.ClientError = Denial
     api.get_paginator.return_value.paginate.return_value = [{"IsTruncated": False}]
     api.list_objects_v2.return_value = {"KeyCount": 0}
     def read(**params):
@@ -43,6 +50,47 @@ class CloudTests(unittest.TestCase):
         self.assertTrue(put["Key"].startswith("checks/"))
         self.assertNotIn("ACL", put)
         api.put_object.assert_called_once()
+        api.delete_object.assert_not_called()
+        self.assertFalse(result["denial_verified"])
+
+    def test_deny_only_for_just_verified_random_object(self):
+        api = fake_s3()
+        api.delete_object.side_effect = Denial()
+        result = probe(api, test_deny=True)
+        self.assertTrue(result["denial_verified"])
+        self.assertEqual(api.get_object.call_count, 2)
+        key = api.put_object.call_args.kwargs["Key"]
+        self.assertRegex(key, r"^checks/[a-f0-9]{32}\.bin$")
+        api.delete_object.assert_called_once_with(Bucket=BUCKET, Key=key)
+
+    def test_no_delete_if_contents_unknown(self):
+        api = fake_s3()
+        api.get_object.side_effect = ValueError("mismatch")
+        with self.assertRaises(ValueError):
+            probe(api, test_deny=True)
+        api.delete_object.assert_not_called()
+
+    def test_unexpected_delete_or_auth_error_is_not_success(self):
+        for error in [None, Denial(403, "SignatureDoesNotMatch"),
+                      Denial(503), TimeoutError()]:
+            api = fake_s3()
+            api.delete_object.side_effect = error
+            with self.assertRaises((PermissionError, RuntimeError, TimeoutError)):
+                probe(api, test_deny=True)
+
+    def test_read_after_denial_required(self):
+        api = fake_s3()
+        api.delete_object.side_effect = Denial()
+        read = api.get_object.side_effect
+
+        def missing(**params):
+            if api.delete_object.called:
+                raise LookupError()
+            return read(**params)
+
+        api.get_object.side_effect = missing
+        with self.assertRaises(LookupError):
+            probe(api, test_deny=True)
 
     def test_failed_readback(self):
         api = fake_s3()
