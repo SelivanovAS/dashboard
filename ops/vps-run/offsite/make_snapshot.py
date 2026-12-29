@@ -112,6 +112,21 @@ def sanitize_db(db, region):
     return {"excluded":excluded, "edited":changed, "counts":counts}
 
 
+EXTRA_SECRETS = re.compile(
+    rb'(?<![A-Za-z0-9])sk-(?:or-v1-|proj-)?[A-Za-z0-9_-]{40,}|'
+    rb'(?:web\.push\.apple\.com|fcm\.googleapis\.com)/[a-zA-Z0-9_:/.-]{28,}|'
+    rb'(?i:"(?:p256dh|feed_token|private_key|secret_access_key|bot_token|access_token|'
+    rb'password|api_key|api_secret)"\s{0,8}:\s{0,8}"[A-Za-z0-9_./+=:-]{16,}")')
+
+
+def check_material(data):
+    require(not SENSITIVE.search(data), "credential-detected")
+    lower = data.lower()
+    if any(part in lower for part in (b"sk-", b"web.push.apple.com", b"fcm.googleapis.com",
+                                      b"p256dh", b"token", b"key", b"password", b"api_secret")):
+        require(not EXTRA_SECRETS.search(data), "private-material")
+
+
 class Reader:
     def __init__(self, fp):
         self.fp = fp
@@ -122,8 +137,8 @@ class Reader:
         v = self.fp.read(n)
         if v:
             data = self.tail + v
-            require(not SENSITIVE.search(data), "credential-detected")
-            self.tail = data[-170:]
+            check_material(data)
+            self.tail = data[-256:]
         self.hash.update(v)
         return v
 
@@ -159,6 +174,10 @@ class Snapshot:
         self.files[name] = [size, r.hash.hexdigest(), entry.mode, stamp]
 
     def file(self, path, name):
+        require(path.name.lower() not in {".env", "credentials", "id_rsa", "id_ed25519",
+                "s3.json", ".netrc", ".git-credentials"} and not path.name.lower().endswith(
+                (".key", ".agekey", ".p12", ".pfx")) and ".git" not in Path(name).parts,
+                "excluded-file")
         with os.fdopen(os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK), "rb") as src:
             st = os.fstat(src.fileno())
             require(stat.S_ISREG(st.st_mode), "file-type")

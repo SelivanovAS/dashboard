@@ -1,0 +1,14 @@
+[Unit]
+Description=Nightly SberSud backup with catch-up attempts before morning processing
+
+[Timer]
+OnCalendar=*-*-* 03:32:00 Asia/Yekaterinburg
+OnCalendar=*-*-* 04:02:00 Asia/Yekaterinburg
+OnCalendar=*-*-* 04:32:00 Asia/Yekaterinburg
+OnCalendar=*-*-* 05:02:00 Asia/Yekaterinburg
+AccuracySec=15s
+Persistent=false
+Unit=sbersud-offsite.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,25 @@
+[Unit]
+Description=SberSud Cloud.ru upload and complete readback
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/usr/local/lib/sbersud-offsite/v4
+ExecStart=/usr/bin/python3 -IB auto_backup.py transfer
+TimeoutStartSec=14min
+InaccessiblePaths=/srv/projects/sbersud /etc/sbersud-runtime.env
+ReadWritePaths=/var/backups/sbersud-offsite/automatic
+Nice=18
+IOSchedulingClass=idle
+CPUQuota=45%
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=32
+LimitCORE=0
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+RestrictSUIDSGID=yes
+UMask=0077

@@ -1,0 +1,11 @@
+[Unit]
+Description=Check freshness of SberSud backup three times a day
+
+[Timer]
+OnCalendar=*-*-* 05,13,21:35:00 Asia/Yekaterinburg
+AccuracySec=30s
+Persistent=yes
+Unit=sbersud-offsite-watch.service
+
+[Install]
+WantedBy=timers.target

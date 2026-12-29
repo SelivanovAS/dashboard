@@ -1,0 +1,28 @@
+[Unit]
+Description=SberSud offline encrypted backup
+After=local-fs.target
+OnSuccess=sbersud-offsite-transfer.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/usr/local/lib/sbersud-offsite/v4
+ExecStart=/usr/bin/python3 -IB auto_backup.py capture
+TimeoutStartSec=11min
+Environment=GOMAXPROCS=1 GOMEMLIMIT=72MiB
+PrivateNetwork=yes
+InaccessiblePaths=/etc/sbersud-offsite/s3.json /srv/projects/sbersud/private/ssh /srv/projects/sbersud/private/config /srv/projects/sbersud/private/webpush /srv/projects/sbersud/private/release /etc/sbersud-runtime.env /srv/projects/sbersud/api/hmao/config /srv/projects/sbersud/api/tyumen/config /srv/projects/sbersud/api/bashkortostan/config /srv/projects/sbersud/api/sverdlovsk_yanao/config
+ReadWritePaths=/var/backups/sbersud-offsite/automatic
+Nice=18
+IOSchedulingClass=idle
+CPUQuota=45%
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=32
+LimitCORE=0
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+RestrictSUIDSGID=yes
+UMask=0077
