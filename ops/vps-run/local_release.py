@@ -66,6 +66,8 @@ def render(region, scratch, report_path):
                LLM_PROVIDER='openrouter', HTTPS_PROXY=PROXY, OPENROUTER_PROXY_URL=PROXY,
                TELEGRAM_DIGEST_MODE='technical', DEFER_TECHNICAL_REPORT='1', DEFER_WEB_PUSH='1',
                TECHNICAL_REPORT_PATH=str(report_path))
+    if (SCRIPTS.parent / '.regional-storage.json').is_file():
+        env['CM_NEMOTRON_LIGHTNING_FALLBACK'] = '1'
     subprocess.run([sys.executable, '-c',
                     'from court_monitor.runs import main_replay_last; main_replay_last(render_only=True)'],
                    cwd=scratch, env=env, check=True, timeout=480)
@@ -275,10 +277,23 @@ def main():
         report.record_digest(ctx, summaries=[])
         return 0
     if args.action == 'drain':
+        native = os.path.lexists(repo / '.regional-storage.json')
+        if native:
+            from site_publish import storage_identity
+            storage_identity(repo, region)
         failed = False
         for jobfile in sorted(root.glob('*/job.json')):
             try:
                 with locked(jobfile.parent):
+                    if native:
+                        job = load(jobfile)
+                        if job.get('complete'):
+                            continue
+                        if (job.get('regional') != 1 or job.get('push_owner') != 'vps'
+                                or not job.get('offline_ready')
+                                or not job['delivery_id'].startswith(region + ':')
+                                or hashlib.sha256(job['delivery_id'].encode()).hexdigest() != jobfile.parent.name):
+                            raise ValueError('Manual delivery review required')
                     drain(jobfile.parent, passport['repository'], region)
             except (OSError, ValueError, KeyError, requests.RequestException, subprocess.SubprocessError) as exc:
                 failed = True

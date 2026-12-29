@@ -35,6 +35,11 @@ from court_monitor.digest import summary_audit
 # Вызовы сохраняют прежний контракт str | None. Причина неудачи передаётся
 # отдельно, только внутри текущей попытки, без тела HTTP-ответа и секретов.
 _summary_call_failure = ContextVar('summary_call_failure', default=None)
+_ULTRA = 'nvidia/nemotron-3-ultra-550b-a55b:free'
+_LIGHTNING = 'nvidia/nemotron-3.5-lightning:free'
+_RETRY_WITH_LIGHTNING = {'http_404', 'http_408', 'http_500', 'http_502', 'http_503',
+                         'http_504', 'timeout', 'network', 'technical_error',
+                         'invalid_response', 'empty_response', 'rate_limit'}
 _DAILY_QUOTA_RE = re.compile(
     r'free[- ]models[- ]per[- ]day|daily (?:quota|limit)|per.day.*(?:quota|limit)|(?:quota|limit).*per.day', re.I)
 
@@ -311,6 +316,8 @@ def _call_openrouter_chat(
             },
             json={
                 "model": model_id,
+                **({"provider": {"only": ["Nvidia"], "allow_fallbacks": False}}
+                   if model_id == _LIGHTNING else {}),
                 "temperature": temperature,
                 "max_tokens": max_tokens,
                 "messages": messages,
@@ -367,7 +374,7 @@ def _call_openrouter_chat(
             _remember_daily_quota()
             log.warning("OpenRouter: суточная квота исчерпана; до следующего дня используем резервного провайдера")
         else:
-            log.warning(f"OpenRouter API HTTP {status}: {body}")
+            log.warning(f"OpenRouter API HTTP {status} ({model_id})")
         return _summary_failure(e)
     except (requests.RequestException, KeyError, ValueError,
             json.JSONDecodeError) as e:
@@ -799,6 +806,22 @@ def _summary_chain():
     return (primary,)
 
 
+def _summary_routes(outcome):
+    """Резерв только после технической ошибки Ultra, с отдельной записью в аудите."""
+    for provider in _summary_chain():
+        model = _summary_model(provider) if _provider_key(provider) else None
+        start = len(outcome['attempts'])
+        yield provider, model
+        rows = outcome['attempts'][start:]
+        if (provider == 'openrouter' and model == _ULTRA
+                and config.OPENROUTER_SUMMARY_MODEL == _ULTRA
+                and config.LLM_SUMMARY_PROVIDER_FALLBACK
+                and os.environ.get('CM_NEMOTRON_LIGHTNING_FALLBACK') == '1'
+                and rows and all(a['status'] in _RETRY_WITH_LIGHTNING for a in rows)
+                and not _free_pool_blocked(_LIGHTNING)):
+            yield provider, _LIGHTNING
+
+
 def generation_enabled():
     """Сборщик VPS сохраняет источники, даже если у него есть ключ для капчи."""
     return os.environ.get('CM_SUMMARY_GENERATION', '1') != '0'
@@ -832,7 +855,7 @@ def _context_limit(provider, model):
     if provider == 'openrouter':
         if model == 'apodex/apodex-1.1-mini:free':
             return 262144
-        if model == 'nvidia/nemotron-3-ultra-550b-a55b:free':
+        if model in (_ULTRA, _LIGHTNING):
             return 1000000
         if model not in _context_limits:
             try:
@@ -905,6 +928,48 @@ def _response_status(raw, act, verdict):
     return summary, 'ready'
 
 
+def cached_act_summary(cache, text, prepared, meta, *, require_audit=False):
+    """Проверить сохранённый ответ без сети, включая запрос рейтинга моделей."""
+    if not cache or prepared.status != 'ready':
+        return None
+    if (config.LLM_PROVIDER == 'openrouter' and config.OPENROUTER_SUMMARY_MODEL == '__selected__'
+            and _openrouter_requested_rank() is not None and not _openrouter_resolved_model):
+        return None
+    row = cache.get(_act_cache_key(prepared.text)) or cache.get(_act_cache_key(text.strip()))
+    if not isinstance(row, dict) or not isinstance(row.get('summary'), str):
+        return None
+    # У старых записей может не быть описи. Они доступны обычному рендеру,
+    # но не закрывают автоматически сохранённые ошибки очереди.
+    if require_audit and row.get('preparation') != prepared.audit:
+        return None
+    if 'preparation' in row:
+        audit = row['preparation']
+        if not isinstance(audit, dict) or any(audit.get(k) != prepared.audit[k] for k in (
+                'source_hash', 'stage', 'court_domain', 'case_number', 'judicial_uid')):
+            return None
+    if row.get('stage') and row['stage'] != meta.get('stage'):
+        return None
+    if (not isinstance(row.get('model', ''), str)
+            or not isinstance(row.get('attempts', []), list)
+            or not all(isinstance(a, dict) for a in row.get('attempts', []))):
+        return None
+    stamp = row.get('generated_at')
+    if stamp is not None:
+        try:
+            if datetime.fromisoformat(stamp).tzinfo is None:
+                stamp = None
+        except (TypeError, ValueError):
+            stamp = None
+    if require_audit and not stamp:
+        return None
+    summary, _ = _response_status(row['summary'], prepared.text, meta.get('verdict_label', ''))
+    if not summary:
+        return None
+    return dict(summary=summary, status='ready', model=row.get('model') or 'unknown',
+                cached=True, attempts=row.get('attempts') or [], fallback=row.get('fallback'),
+                preparation=prepared.audit, generated_at=stamp)
+
+
 def summarize_act_motivation(act_text: str, *, case_meta: dict, use_cache: bool = True) -> str | None:
     """Пересказ с аудитом фактического автора, кэша и причин резервов."""
     case_meta.pop('_summary_result', None)
@@ -935,11 +1000,10 @@ def _summarize_act_motivation(act_text: str, *, case_meta: dict, use_cache: bool
     act = prepared.text
     key = _act_cache_key(act)
     cache = _load_act_summaries() if use_cache else {}
-    cached = cache.get(key) or cache.get(_act_cache_key(act_text.strip())) or {}
-    summary, status = _response_status(cached.get('summary'), act, case_meta.get('verdict_label', ''))
-    if summary:
-        outcome.update(status='ready', model=cached.get('model') or 'unknown', cached=True,
-                       attempts=cached.get('attempts') or [], fallback=cached.get('fallback'))
+    cached = cached_act_summary(cache, act_text, prepared, case_meta)
+    if cached:
+        summary = cached.pop('summary')
+        outcome.update(cached)
         config.METRICS['llm_summary_cache_hits'] += 1
         config.SUMMARY_MODELS_USED.add(outcome['model'])
         return summary
@@ -954,11 +1018,10 @@ def _summarize_act_motivation(act_text: str, *, case_meta: dict, use_cache: bool
 
     prompt = _build_act_summary_prompt(act, case_meta)
     called = False
-    for index, provider in enumerate(_summary_chain()):
+    for index, (provider, model) in enumerate(_summary_routes(outcome)):
         if not _provider_key(provider):
             outcome['attempts'].append({'provider': provider, 'status': 'missing_key'})
             continue
-        model = _summary_model(provider)
         fits, budget = _fits_context(prompt, provider, model)
         if not fits:
             status = 'context_exceeded' if budget['context_limit'] else 'context_unknown'
@@ -990,7 +1053,8 @@ def _summarize_act_motivation(act_text: str, *, case_meta: dict, use_cache: bool
             outcome['status'] = status
             if summary:
                 label = f'{provider}:{actual_model}'
-                outcome.update(status='ready', model=label, fallback=bool(index), cached=False)
+                outcome.update(status='ready', model=label, fallback=bool(index), cached=False,
+                               generated_at=datetime.now(timezone.utc).isoformat(timespec='seconds'))
                 config.SUMMARY_MODELS_USED.add(label)
                 if index:
                     config.METRICS['llm_summary_provider_fallback_saved'] += 1
@@ -998,7 +1062,7 @@ def _summarize_act_motivation(act_text: str, *, case_meta: dict, use_cache: bool
                     cache[key] = {'summary': summary, 'model': label,
                         'attempts': outcome['attempts'], 'fallback': outcome['fallback'],
                         'stage': case_meta.get('stage', ''), 'preparation': prepared.audit,
-                        'generated_at': datetime.now(timezone.utc).isoformat(timespec='seconds')}
+                        'generated_at': outcome['generated_at']}
                     try:
                         _save_act_summaries(cache)
                     except OSError as exc:

@@ -53,8 +53,8 @@
 #     нет, чужой суд, код на странице, задание нечитаемо) — повтор с тем же
 #     телом бесполезен, а без гейта запись крутилась каждым слотом до TTL.
 #
-# ПОМЕТКИ «лист не нужен» (kind:"writ_waiver") НЕ берём никогда: пультовая
-# операция к судам не ходит, дочитывать в ней нечего.
+# Пометки «лист не нужен» берёт только их новая картотека. Старые задания
+# остаются за прежним исполнителем даже после переключения.
 #
 # Отдельным файлом — чтобы правила проверялись тестом
 # (scripts/tests/test_mac_import_dumps.py), а не только глазами.
@@ -70,7 +70,10 @@ def dash: if ((. // "") | tostring) == "" then "-" else . end;
 | sort_by([(.ts // ""), (.uuid // "")])[]
 | . as $r
 | (($r.kind // "dump")) as $kind
-| select($kind == "dump" or $kind == "case")
+| select($kind == "dump" or $kind == "case" or
+    ($kind == "writ_waiver" and (env.CM_WRIT_REGION // "") != "" and
+     $r.storage_region == env.CM_WRIT_REGION and $r.executor == "vps" and
+     ($r.status == "queued" or $r.status == "started" or $r.status == "failed")))
 | select($r.uuid != null)
 | (($r.ts // "") | epoch) as $born
 | ((($r.updated_at // $r.ts) // "") | epoch) as $seen
@@ -83,7 +86,8 @@ def dash: if ((. // "") | tostring) == "" then "-" else . end;
     # Ждёт этот исполнитель — берём сразу (оба канала, без грейсов).
     ($r.status == "queued")
     or
-    if $kind == "case" then
+    if $kind == "writ_waiver" then true
+    elif $kind == "case" then
       (($r.status == "done") and (($r.fetch_error // 0) > 0))
       or ($r.status == "failed")
       or ((($r.status == "dispatched") or ($r.status == "started"))

@@ -20,12 +20,17 @@
     ".github/workflows/update_cases.yml": "deployment/workflows/update_cases.yml",
     "README.md": "deployment/regions/sverdlovsk_yanao/files/README.md",
     "REGION": "deployment/regions/sverdlovsk_yanao/files/REGION",
+    "app.js": "deployment/variants/ural-bashkortostan/app.js",
     "cloudflare-worker/wrangler.toml": "deployment/regions/sverdlovsk_yanao/files/cloudflare-worker/wrangler.toml",
     "manifest.json": "deployment/regions/sverdlovsk_yanao/files/manifest.json",
     "ops/vps-run/api2-ural-upload.nginx.conf": "deployment/regions/sverdlovsk_yanao/files/ops/vps-run/api2-ural-upload.nginx.conf",
     "ops/vps-run/court-monitor-upload-ural.service": "deployment/regions/sverdlovsk_yanao/files/ops/vps-run/court-monitor-upload-ural.service",
+    "ops/vps-run/install_site_nginx.py": "deployment/variants/ural-bashkortostan/ops/vps-run/install_site_nginx.py",
     "ops/vps-run/ural_upload_relay.py": "deployment/regions/sverdlovsk_yanao/files/ops/vps-run/ural_upload_relay.py",
-    "region_front.js": "deployment/regions/sverdlovsk_yanao/files/region_front.js"
+    "region_front.js": "deployment/regions/sverdlovsk_yanao/files/region_front.js",
+    "sberbank_dashboard.html": "deployment/variants/ural-bashkortostan/sberbank_dashboard.html",
+    "scripts/tests/test_watchlist_profiles.py": "deployment/variants/ural-bashkortostan/scripts/tests/test_watchlist_profiles.py",
+    "styles.css": "deployment/variants/ural-bashkortostan/styles.css"
   },
   "region": "sverdlovsk_yanao",
   "repository": "SelivanovAS/dashboard-ural",

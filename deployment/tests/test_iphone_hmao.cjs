@@ -140,7 +140,7 @@ test('ссылка, ранее выданная пилотом, сохраняе
 
 const firstLoad = app.slice(app.indexOf('async function readHmaoStartCases('), app.indexOf('async function fetchJsonCases('));
 test('резерв берёт только файл картотеки, когда VPS не отдаёт тело, и сохраняет данные для повторного запуска', async () => {
-  const original='data/cases.json', expected='https://selivanovas.github.io/dashboard/data/cases.json';
+  const original='data/cases.json', expected='https://delosud.ru/hmao/data/cases.json';
   const calls=[], stored=new Map(), source={region:{code:'hmao'},cases:[{id:'A'}],updated_at:'2026-11-15T08:45:00Z'};
   let network=true, mirrorTerritory='hmao';
   let earlyBackup;

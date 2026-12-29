@@ -133,6 +133,43 @@ def reconcile_pending():
     return replacements
 
 
+def _accept_cached(job, cached):
+    """Чтение сохранённого ответа не является попыткой вызова модели."""
+    stamp = cached.pop('generated_at')
+    job.update(cached)
+    job['updated_at'] = stamp or datetime.now(timezone.utc).isoformat(timespec='seconds')
+    job.pop('retry_after', None)
+    config.METRICS['llm_summary_cache_hits'] += 1
+    config.SUMMARY_MODELS_USED.add(job['model'])
+    summary_audit.record(summary_audit.identity(job['text'], job['meta']), job, cached=True)
+
+
+def _recover_cached_retries(jobs, cases):
+    """Восстановить пропущенную запись очереди до проверки ключей, срока и лимита."""
+    cache = llm._load_act_summaries()
+    if not cache:
+        return False
+    changed = False
+    for key, job in jobs.items():
+        if (not isinstance(job, dict) or job.get('status') in ('ready', 'superseded')
+                or summary_audit.classify_job(job) != 'retry_pending'):
+            continue
+        text, meta = job['text'], job['meta']
+        prepared = prepare_act(text, meta)
+        if job.get('source_hash') != prepared.audit['source_hash']:
+            continue
+        cached = llm.cached_act_summary(cache, text, prepared, meta, require_audit=True)
+        if not cached or key != _key(text, meta):
+            continue
+        matches = _matches(job, cases)
+        if (len(matches) != 1 or not matches[0].get('act_text')
+                or source_hash(matches[0]['act_text']) != job['source_hash']):
+            continue
+        _accept_cached(job, cached)
+        changed = True
+    return changed
+
+
 def summarize_tracked(text, *, case_meta):
     """Write-ahead: сохраняем исходник до API и до фиксации дедупа доставки."""
     jobs = _load()
@@ -183,21 +220,24 @@ def summarize_tracked(text, *, case_meta):
             or summary_audit.classify_job(job) == 'needs_review'):
         summary_audit.record(summary_audit.identity(text, case_meta), job)
         return None
+    # Между атомарными записями кэша и очереди процесс мог прерваться.
+    # Отсрочка касается только нового запроса, не чтения готового ответа.
+    cached = llm.cached_act_summary(llm._load_act_summaries(), text, prepared, case_meta,
+                                    require_audit=key in jobs)
+    if cached:
+        _accept_cached(job, cached)
+        jobs[key] = job
+        reconcile_completed(jobs)
+        _save(jobs)
+        return job['summary']
     if not llm.generation_enabled():
-        # Кэш разрешён; ни модель, ни счётчик попыток, ни суточная отсрочка
-        # сборщиком не создаются. Старую историю ошибок/отсрочек сохраняем.
-        meta = dict(case_meta)
-        summary = llm.summarize_act_motivation(text, case_meta=meta)
-        if summary:
-            job.update(meta['_summary_result'], summary=summary)
-            job.setdefault('updated_at', now.isoformat(timespec='seconds'))
-        else:
-            job.setdefault('status', 'pending')
-            job['executor'] = 'github'
+        # Кэш уже проверен. Сохраняем причину и исполнителя прежней попытки.
+        job.setdefault('status', 'pending')
+        job.setdefault('executor', 'github')
         jobs[key] = job
         _save(jobs)
-        summary_audit.record(summary_audit.identity(text, case_meta), job, cached=bool(summary))
-        return summary
+        summary_audit.record(summary_audit.identity(text, case_meta), job)
+        return None
     due = job.get('retry_after', '')
     if due and due > now.isoformat():
         summary_audit.record(summary_audit.identity(text, case_meta), job)
@@ -224,9 +264,10 @@ def summarize_tracked(text, *, case_meta):
                          cached=result.get('cached', False))
     job.update(result)
     job['executor'] = 'github' if os.environ.get('GITHUB_ACTIONS') == 'true' else 'local'
-    job['updated_at'] = now.isoformat(timespec='seconds')
+    job['updated_at'] = job.pop('generated_at', None) or now.isoformat(timespec='seconds')
     if summary:
         job['summary'] = summary
+        job.pop('retry_after', None)
     elif job.get('runs', 0) >= config.SUMMARY_RETRY_DAYS and job['status'] not in _WAIT_FOR_SOURCE:
         job['last_reason'], job['status'] = job['status'], 'needs_review'
     if result['status'] == 'missing_keys':
@@ -276,6 +317,9 @@ def retry_pending(cases):
     normalized = bool(reconcile_completed(jobs))
     for job in jobs.values():
         normalized = _normalize_source(job) or normalized
+    if _recover_cached_retries(jobs, cases):
+        reconcile_completed(jobs)
+        normalized = True
     if normalized:
         _save(jobs)
     if not llm.summaries_configured():

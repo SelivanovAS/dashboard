@@ -2000,6 +2000,9 @@ const DISPATCH_WORKFLOWS = {
 // админки (handleAdminDispatch) и внутреннего диспатча импорта
 // (handleAdminImportDump). Возвращает {ok} | {ok:false, error, detail}.
 async function dispatchWorkflowOnGitHub(env, workflow, inputs) {
+  if (env.VPS_DATA_REGION) {
+    return { ok: false, error: "Данные территории ведутся на сервере. Облачный запуск отключён." };
+  }
   try {
     const r = await fetch(
       `${ghRepoApi()}/actions/workflows/${workflow}/dispatches`,
@@ -2101,6 +2104,9 @@ const IMPORT_HTML_MAX = 2 * 1024 * 1024;  // 2 МБ: страница выдач
 // каждого отчёта. Старые записи без metadata читаются обычным способом.
 function importQueuePending(record) {
   const kind = record.kind || "dump";
+  if (kind === "writ_waiver" && record.storage_region && record.executor === "vps") {
+    return ["queued", "started", "failed"].includes(record.status);
+  }
   if (kind !== "dump" && kind !== "case") return false;
   if (record.status === "failed"
       && String(record.error || "").includes("повтор не поможет — вставьте выдачу заново")) return false;
@@ -2158,9 +2164,9 @@ async function markImportPending(env, kind, uuid, ts) {
 // провалы всё равно дочитывал VPS — теперь он делает работу сразу и один.
 // Аварийный откат — IMPORT_EXECUTOR = "github" + wrangler deploy: действует
 // на НОВЫЕ записи, уже стоящие в "queued" заберёт очередь резерва (VPS/Mac).
-// ⚠️ Пометки «лист не нужен» (writ_waiver) флага не знают и всегда идут
-// через GitHub: очередь резерва их не берёт никогда — к судам они не ходят.
+// Для пометок «лист не нужен» нужен отдельный признак новой картотеки.
 function importExecutor() {
+  if (cfgVar("VPS_DATA_REGION", "")) return "vps";
   return cfgVar("IMPORT_EXECUTOR", "github") === "vps" ? "vps" : "github";
 }
 // Слоты исполнителя по местному времени территории — зеркало
@@ -2667,10 +2673,25 @@ async function handleAdminWritWaiver(request, env) {
     operator, ts, status: "dispatched", updated_at: ts,
   };
   const job = { kind: "writ_waiver", action, items, operator, ts };
+  if (env.VPS_DATA_REGION) {
+    const repos = { hmao: "dashboard", sverdlovsk_yanao: "dashboard-ural",
+      bashkortostan: "dashboard-bashkortostan", tyumen: "dashboard-tyumen" };
+    const region = env.VPS_DATA_REGION;
+    if (!Object.hasOwn(repos, region) || env.GH_REPO !== "SelivanovAS/" + repos[region]) {
+      return new Response(JSON.stringify({ok: false, error: "Неверная территория хранилища"}),
+        { status: 409, headers: jsonHeaders });
+    }
+    Object.assign(job, {storage_region: region, uuid});
+    Object.assign(record, {storage_region: region, status: "queued", executor: "vps"});
+  }
   await env.PUSH_SUBSCRIPTIONS.put(jobKey, JSON.stringify(job), {
     expirationTtl: IMPORT_DUMP_TTL,
   });
   await env.PUSH_SUBSCRIPTIONS.put(logKey, JSON.stringify(record), importLogWriteOptions(record));
+  if (record.storage_region) {
+    await markImportPending(env, "writ_waiver", uuid, ts);
+    return new Response(JSON.stringify({ok: true, key: uuid, executor: "vps"}), {headers: jsonHeaders});
+  }
   const res = await dispatchWorkflowOnGitHub(env, "mark_writ.yml", {
     job_key: jobKey, operator,
   });
@@ -3210,6 +3231,7 @@ export default {
       await cleanupProfiles(env);
       return;
     }
+    if (env.VPS_DATA_REGION) return;
     if (env.CRON_UTC === "") return; // облачный парсер выключен
     // Текущая дата по МСК (UTC+3)
     const now = new Date(Date.now() + 3 * 3600 * 1000);

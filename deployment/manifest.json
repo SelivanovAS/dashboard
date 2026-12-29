@@ -81,6 +81,7 @@
     "ops/vps-run/openrouter/sshd-forward.conf",
     "ops/vps-run/openrouter/tinyproxy.conf",
     "ops/vps-run/parse_all.sh",
+    "ops/vps-run/regional_store.py",
     "ops/vps-run/shims/netstat",
     "ops/vps-run/site_publish.py",
     "ops/vps-run/systemd/court-delivery.service",

@@ -10,7 +10,7 @@
    (сверяется тестом scripts/tests/test_versions.py).
 */
 
-const CACHE_VERSION = 'v217';
+const CACHE_VERSION = 'v219';
 // Территория в имени кэша: фронты ХМАО (/dashboard/) и Урала (/dashboard-ural/)
 // живут на одном origin github.io, а Cache Storage общий на весь origin —
 // без суффикса activate-очистка одной территории сносила бы кэши другой при
@@ -78,7 +78,7 @@ async function fetchPublished(request) {
     const r = await withDeadline(fetch('https://api2-' + region[0] + '.delosud.ru/site/' + path, {
       mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error',
       cache: 'no-cache',
-    }), 1400);
+    }), path.startsWith('data/') ? DATA_TIMEOUT_MS : 1400);
     const type = path.endsWith('.json') ? 'json' : path.endsWith('.js') ? 'javascript'
       : path.endsWith('.css') ? 'css' : (path === '' || path.endsWith('.html')) ? 'html' : '';
     if (r !== DEADLINE && r.status === 200 && r.headers.get('X-SberSud-Region') === region[1]
@@ -90,7 +90,9 @@ async function fetchPublished(request) {
       // Ответ без исходного адреса: относительные ссылки и профиль остаются в scope старой иконки.
       return new Response(r.body, {status: 200, headers});
     }
-  } catch (_) { /* Резервная публикация Pages по исходному адресу. */ }
+  } catch (_) { /* Для файлов программы доступна прежняя публикация Pages. */ }
+  // Архив Pages не обновляется. При отказе оставляем последнюю проверенную копию устройства.
+  if (path.startsWith('data/')) throw Error('Сервер территории недоступен');
   return fetch(request);
 }
 

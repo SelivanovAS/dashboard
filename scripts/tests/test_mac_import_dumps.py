@@ -685,12 +685,13 @@ class TestImportExecutorWiring:
         assert "dispatchWorkflowOnGitHub" in src, "GitHub-путь удалён, а он аварийный"
         assert "next_slot_at: importSlotsAt(Date.now()).next_slot_at" in src
 
-    def test_writ_waiver_stays_on_github(self):
-        """Пометки «лист не нужен» очередь VPS не берёт никогда — их хендлер
-        флага знать не должен."""
+    def test_writ_waiver_requires_separate_storage_for_vps(self):
+        """Без нового хранилища пометки сохраняют прежний маршрут."""
         src = _fn_src(_read_repo(WORKER), "handleAdminWritWaiver")
         assert "importExecutor" not in src
         assert 'status: "dispatched"' in src
+        assert 'if (env.VPS_DATA_REGION)' in src
+        assert 'dispatchWorkflowOnGitHub(env, "mark_writ.yml"' in src
 
     def test_result_source_whitelists_vps(self):
         assert ('body.source === "github" || body.source === "mac" || body.source === "vps"'
@@ -728,15 +729,16 @@ class TestImportExecutorWiring:
         assert "function acPollResult" not in admin
 
     def test_pending_flag_is_set_only_under_vps(self):
-        """Флаг «есть новое» — по одному write в ветке vps ОБОИХ хендлеров;
-        writ_waiver его не ставит (очередь пометки не берёт)."""
+        """Для пометки ИЛ сигнал очереди допустим только при явном переходе."""
         worker = _read_repo(WORKER)
         assert 'const IMPORT_PENDING_KEY = "import:pending";' in worker
         for handler, kind in (("handleAdminImportDump", "dump"), ("handleAdminAddCase", "case")):
             src = _fn_src(worker, handler)
             assert "} else {\n    await markImportPending(env, \"%s\", uuid, ts);\n  }" % kind in src, handler
             assert "immediate: executor === \"vps\"" in src, handler
-        assert "markImportPending" not in _fn_src(worker, "handleAdminWritWaiver")
+        writ = _fn_src(worker, "handleAdminWritWaiver")
+        assert writ.count("markImportPending") == 1
+        assert 'if (record.storage_region) {\n    await markImportPending(env, "writ_waiver", uuid, ts);' in writ
 
     def test_pending_endpoint_is_one_get_behind_channel_auth(self):
         worker = _read_repo(WORKER)

@@ -1,4 +1,4 @@
-"""Публикация разрешённых файлов одного Git-снимка в каталог nginx."""
+"""Публикация разрешённых файлов одной территории в каталог nginx."""
 import argparse
 import fcntl
 import hashlib
@@ -24,6 +24,97 @@ FONT = re.compile(r'fonts/ibm-plex-sans-(?:cyrillic|latin)(?:-ext)?\.woff2')
 
 def allowed(name):
     return name in STATIC or bool(DATA.fullmatch(name) or FONT.fullmatch(name))
+
+
+STORAGE = '.regional-storage.json'
+
+
+def file_hash(path):
+    if path.is_symlink() or not path.is_file():
+        raise ValueError('Unexpected regional file')
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def storage_identity(repo, region, *, check_data=True):
+    """Только отдельная установка с согласованными паспортом и территорией."""
+    if region not in REGIONS or repo.is_symlink() or repo.name != REGIONS[region]:
+        raise ValueError('Unexpected installation path')
+    for name in (STORAGE, 'REGION', '.program-release.json'):
+        file_hash(repo / name)
+    if (repo / 'data').is_symlink() or (repo / 'fonts').is_symlink():
+        raise ValueError('Linked regional directory')
+    passport = json.loads((repo / '.program-release.json').read_bytes())
+    marker = json.loads((repo / STORAGE).read_bytes())
+    body = {k: v for k, v in passport.items() if k != 'release_id'}
+    raw = (json.dumps(body, ensure_ascii=False, sort_keys=True, indent=2) + '\n').encode()
+    if (marker != {'schema': 1, 'region': region, 'release_id': passport['release_id']}
+            or marker['release_id'] != hashlib.sha256(raw).hexdigest()
+            or passport['region'] != region or passport['kind'] != 'program'
+            or passport['repository'] != 'SelivanovAS/' + REGIONS[region]
+            or (repo / 'REGION').read_text().strip() != region
+            or os.environ.get('REGION', region) != region):
+        raise ValueError('Storage identity mismatch')
+    if check_data:
+        cases = repo / 'data/cases.json'
+        if cases.is_symlink() or json.loads(cases.read_bytes())['region']['code'] != region:
+            raise ValueError('Unexpected case region')
+    return passport
+
+
+def public_files(repo, region):
+    passport = storage_identity(repo, region)
+    files = {}
+    for name, record in passport['files'].items():
+        if allowed(name) and not name.startswith('data/'):
+            files[name] = file_hash(repo / name)
+            if files[name] != record['sha256']:
+                raise ValueError('Modified site program')
+    for path in (repo / 'data').iterdir():
+        name = 'data/' + path.name
+        if allowed(name):
+            files[name] = file_hash(path)
+    if not STATIC | {'data/cases.json', 'data/last_digest.json'} <= files.keys():
+        raise ValueError('Incomplete regional site')
+    return files
+
+
+def publish_files(repo, region, base):
+    """Вызывается писателем под общей блокировкой. Никогда не читает историю Git."""
+    files = public_files(repo, region)
+    raw = json.dumps([region, files], sort_keys=True).encode()
+    rev = hashlib.sha256(raw).hexdigest()
+    target = base / rev
+    manifest = dict(region=region, commit=rev, digest_sha256=files['data/last_digest.json'])
+    if not os.path.lexists(target):
+        with tempfile.TemporaryDirectory(dir=base) as tmp:
+            build = Path(tmp) / 'site'
+            build.mkdir()
+            build.chmod(0o755)
+            for name, expected in files.items():
+                dest = build / name
+                dest.parent.mkdir(exist_ok=True)
+                dest.parent.chmod(0o755)
+                shutil.copyfile(repo / name, dest)
+                dest.chmod(0o644)
+                if file_hash(dest) != expected:
+                    raise ValueError('Regional files changed during publication')
+            (build / 'publication.json').write_text(json.dumps(manifest) + '\n')
+            (build / 'publication.json').chmod(0o644)
+            publish_start_files(build, region)
+            if region == 'hmao':
+                (build / 'data/start').chmod(0o755)
+            build.rename(target)
+    expected_names = set(files) | {'publication.json'}
+    if region == 'hmao':
+        expected_names.update('data/start/' + n for n in ['cases.json', 'cases_archive.json']
+                              if 'data/' + n in files)
+    if (target.is_symlink() or any(p.is_symlink() for p in target.rglob('*'))
+            or {p.relative_to(target).as_posix() for p in target.rglob('*') if p.is_file()} != expected_names
+            or json.loads((target / 'publication.json').read_bytes()) != manifest
+            or any(file_hash(target / n) != value for n, value in files.items())
+            or public_files(repo, region) != files):
+        raise ValueError('Unverified publication')
+    return rev
 
 
 def site_url(region):
@@ -100,7 +191,7 @@ def export(repo, rev, directory, region):
     manifest_file.chmod(0o644)
 
 
-def publish(repo, region, root=ROOT):
+def publish(repo, region, root=ROOT, *, writer=False):
     repo = Path(repo)
     if region not in REGIONS or (repo / 'REGION').read_text().strip() != region:
         raise ValueError('Unexpected regional checkout')
@@ -108,10 +199,22 @@ def publish(repo, region, root=ROOT):
     base.mkdir(parents=True, exist_ok=True)
     with (base / '.publish.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        rev = git(repo, 'rev-parse', 'HEAD').decode().strip()
-        if not re.fullmatch('[0-9a-f]{40}', rev):
-            raise ValueError('Invalid regional commit')
         current = base / 'current'
+        native = os.path.lexists(repo / STORAGE)
+        if native:
+            if not writer:
+                # Общий таймер не должен выставлять полузаписанную картотеку.
+                rev = os.readlink(current)
+                if not re.fullmatch('[a-f0-9]{64}', rev) or not (base / rev).is_dir():
+                    raise ValueError('Missing initial publication')
+                return rev
+            rev = publish_files(repo, region, base)
+        else:
+            if writer:
+                raise ValueError('Missing regional storage marker')
+            rev = git(repo, 'rev-parse', 'HEAD').decode().strip()
+            if not re.fullmatch('[0-9a-f]{40}', rev):
+                raise ValueError('Invalid regional commit')
         if current.is_symlink() and os.readlink(current) == rev:
             publish_start_files(base / rev, region)
             return rev
@@ -128,8 +231,9 @@ def publish(repo, region, root=ROOT):
         link.unlink(missing_ok=True)
         link.symlink_to(rev)
         os.replace(link, current)
+        pattern = '[a-f0-9]{64}' if native else '[a-f0-9]{40}'
         for entry in base.iterdir():
-            if re.fullmatch('[a-f0-9]{40}', entry.name) and entry.name not in (rev, previous):
+            if re.fullmatch(pattern, entry.name) and entry.name not in (rev, previous):
                 shutil.rmtree(entry)
         return rev
 

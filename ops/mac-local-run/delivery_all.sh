@@ -58,7 +58,7 @@ deliver_repo() {
     fi
     return 0
   fi
-  if [ "${CM_VPS_RELEASE:-0}" = "1" ] && [ "${CM_IMPORT_SOURCE:-}" = "vps" ]; then
+  if { [ "${CM_VPS_RELEASE:-0}" = "1" ] || [ -f .regional-storage.json ]; } && [ "${CM_IMPORT_SOURCE:-}" = "vps" ]; then
     "$PYTHON" ops/vps-run/local_release.py drain || echo "delivery_all: $repo — проверьте журнал местного отчёта" >&2
   fi
   # Независимый от запуска parse-процесса контроль: после 10:00 сообщает,
@@ -75,6 +75,7 @@ deliver_repo() {
   # восстановить транзакцию прежде, чем доверять локальному delivered_at.
   if "$PYTHON" ops/mac-local-run/cloud_run_ok.py --report >/dev/null 2>&1 \
     && [ ! -e ops/mac-local-run/.runtime/delivery_txn.json ] \
+    && [ ! -e ops/mac-local-run/.runtime/regional-release ] \
     && [ ! -e ops/mac-local-run/.runtime/parse_txn.json ]; then
     return 0
   fi

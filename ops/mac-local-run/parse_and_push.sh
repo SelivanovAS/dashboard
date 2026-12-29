@@ -361,6 +361,16 @@ deliver_and_push() {  # $1 = что доставляем (для лога)
     die "не удалось получить delivery_id текущего контекста"
   fi
   local render_marker="" render_rc digest_sha push_owner
+  if [ "$REGIONAL_STORE" = 1 ]; then
+    [ "$RETRY_ONLY" != 1 ] || die "дневная дочитка не может инициировать доставку"
+    cm_load_territory_env "$PYTHON" "$CONF_DIR" log
+    "$PYTHON" ops/vps-run/regional_store.py deliver "$delivery_id" >>"$LOG" 2>&1 \
+      || die "не удалось закрепить местный выпуск"
+    log "Сайт обновлён, выпуск закреплён за очередью VPS"
+    "$PYTHON" ops/vps-run/local_release.py drain >>"$LOG" 2>&1 \
+      || log "Доставка требует проверки журнала VPS"
+    return 0
+  fi
   if [ "${CM_VPS_RELEASE:-0}" = "1" ] && [ "${CM_IMPORT_SOURCE:-}" = "vps" ]; then
     cm_load_territory_env "$PYTHON" "$CONF_DIR" log
     "$PYTHON" ops/vps-run/local_release.py prepare "$delivery_id" >>"$LOG" 2>&1
@@ -470,6 +480,9 @@ prepare_git_transport() {
 }
 
 sync_git_and_delivery_state() {
+  if [ "$REGIONAL_STORE" = 1 ]; then
+    return 0
+  fi
   prepare_git_transport
 
   # Незавершённую доставку доводим ДО pull и дневного гейта. Иначе локальный
@@ -526,6 +539,11 @@ log "=================================================================="
 log "Старт parse_and_push (pid $$)"
 
 cd "$REPO" || die "нет каталога $REPO"
+REGIONAL_STORE=0
+if [ -e .regional-storage.json ] || [ -L .regional-storage.json ]; then
+  "$PYTHON" ops/vps-run/regional_store.py check >>"$LOG" 2>&1 || die "ошибка паспорта хранилища"
+  REGIONAL_STORE=1
+fi
 
 # Дочитка не восстанавливает и не откатывает доставку. Неясный исход старого
 # marker сначала разрешит штатная служба; до этого даже pull/data-push
@@ -540,6 +558,14 @@ fi
 # сетевого preflight, pull и дневного гейта. --check строго read-only.
 if [ "$CHECK_ONLY" != "1" ]; then
   reconcile_parse_transaction
+  if [ "$REGIONAL_STORE" = 1 ]; then
+    if [ "$RETRY_ONLY" = 1 ] && [ -e "$LOG_DIR/.runtime/regional-release" ]; then
+      log "Дочитка отложена до завершения выпуска"
+      exit 0
+    fi
+    "$PYTHON" ops/vps-run/regional_store.py recover >>"$LOG" 2>&1 \
+      || die "не удалось завершить запись регионального выпуска"
+  fi
 fi
 
 # ── Отдельная доставка: БЕЗ судов и БЕЗ повторного парсинга ──────────────────
@@ -556,7 +582,7 @@ if [ "$DELIVER_PENDING_ONLY" = "1" ]; then
 
   sync_git_and_delivery_state
   if CLOUD_STATUS=$("$PYTHON" ops/mac-local-run/cloud_run_ok.py --report 2>/dev/null); then
-    log "Delivery-sweep: выпуск уже передан GitHub ($CLOUD_STATUS) — без действий"
+    log "Delivery-sweep: выпуск уже передан на доставку ($CLOUD_STATUS) — без действий"
     exit 0
   fi
   if ! "$PYTHON" ops/mac-local-run/cloud_run_ok.py --can-deliver >/dev/null 2>&1; then
@@ -568,14 +594,17 @@ if [ "$DELIVER_PENDING_ONLY" = "1" ]; then
   # контекст означал бы, что фаза 1 не завершилась; marker без её данных мог бы
   # запустить дайджест по состоянию, которого ещё нет на GitHub. Локальный
   # ЧИСТЫЙ, но ещё не запушенный commit допустим: marker-push доставит оба.
-  CONTEXT_STATE=$(git status --porcelain -- "$DELIVERY_CONTEXT_PATH") \
-    || die "delivery-sweep не смог проверить состояние контекста"
+  CONTEXT_STATE=""
+  if [ "$REGIONAL_STORE" != 1 ]; then
+    CONTEXT_STATE=$(git status --porcelain -- "$DELIVERY_CONTEXT_PATH") \
+      || die "delivery-sweep не смог проверить состояние контекста"
+  fi
   [ -z "$CONTEXT_STATE" ] \
     || die "delivery-sweep отказался от локально незафиксированного контекста"
 
   log "Delivery-sweep: найден готовый свежий выпуск — отправляем без парсинга"
   deliver_and_push "финальный sweep готового выпуска"
-  notify "Выпуск передан GitHub ($(basename "$REPO"))"
+  notify "Выпуск передан на доставку ($(basename "$REPO"))"
   log "Готово"
   exit 0
 fi
@@ -623,8 +652,11 @@ if [ "$CHECK_ONLY" != "1" ] && [ "$FORCE" != "1" ] && [ "$RETRY_ONLY" != "1" ]; 
     exit 0
   fi
   if cm_delivery_window_open && "$PYTHON" ops/mac-local-run/cloud_run_ok.py --can-deliver >/dev/null 2>&1; then
-    CONTEXT_STATE=$(git status --porcelain -- "$DELIVERY_CONTEXT_PATH") \
-      || die "не удалось проверить состояние готового контекста"
+    CONTEXT_STATE=""
+    if [ "$REGIONAL_STORE" != 1 ]; then
+      CONTEXT_STATE=$(git status --porcelain -- "$DELIVERY_CONTEXT_PATH") \
+        || die "не удалось проверить состояние готового контекста"
+    fi
     [ -z "$CONTEXT_STATE" ] || die "готовый контекст содержит незафиксированные изменения"
     deliver_and_push "накопленный выпуск; окно доставки открыто"
     finish_pusher
@@ -688,9 +720,9 @@ probe_failed() {  # $1 = диагностика канареек; наружу �
     if "$PYTHON" ops/mac-local-run/cloud_run_ok.py --has-pending >/dev/null 2>&1; then
       # Утро что-то накопило черновыми попытками — в окне доставки отправляем
       # это без парсинга: доставочный коммит несёт один штамп delivered_at.
-      log "Суды не ответили: передаём GitHub накопленный выпуск; результат публикации покажет итоговый технический отчёт"
+      log "Суды не ответили. Передаём накопленный выпуск, результат публикации покажет итоговый технический отчёт"
       deliver_and_push "накопленное утро, суды молчат"
-      notify "Выпуск передан GitHub"
+      notify "Выпуск передан на доставку"
       log "Готово"
       finish_pusher
       exit 0
@@ -854,7 +886,9 @@ while IFS= read -r data_path; do
   esac
 done <<< "$DATA_FILE_LIST"
 [ "${#DATA_FILES[@]}" -gt 0 ] || die "список существующих файлов данных пуст"
-bash ops/stage_data_files.sh >>"$LOG" 2>&1 || die "не удалось собрать файлы данных"
+if [ "$REGIONAL_STORE" != 1 ]; then
+  bash ops/stage_data_files.sh >>"$LOG" 2>&1 || die "не удалось собрать файлы данных"
+fi
 
 # ── «Один дайджест в день»: слать или копить? ────────────────────────────────
 # Доставка ⇔ ОКНО ОТКРЫТО (сейчас ≥08:45) либо --force: штамп delivered_at +
@@ -889,7 +923,10 @@ cm_delivery_window_open && DELIVER=1
 # свою работу. Обычный `git commit` включал её в data-push; marker/rollback уже
 # защищены `--only`, теперь тот же инвариант действует на обеих фазах.
 DATA_PUBLICATION_CONFIRMED=0
-if git diff --cached --quiet -- "${DATA_FILES[@]}"; then
+if [ "$REGIONAL_STORE" = 1 ]; then
+  "$PYTHON" ops/vps-run/regional_store.py publish >>"$LOG" 2>&1 || die "не удалось опубликовать картотеку"
+  DATA_PUBLICATION_CONFIRMED=1
+elif git diff --cached --quiet -- "${DATA_FILES[@]}"; then
   log "Данных к публикации нет (нерабочий день или без движения)"
   # После старого неудачного push здесь может остаться локальный commit.
   # Пустой diff не доказывает, что remote получил его; FETCH_HEAD обновлён
@@ -940,7 +977,11 @@ fi
 # replay_on_push — contains() по сообщению head_commit, и сообщение фазы 1 этой
 # подстроки содержать не должно, иначе разошлётся недособранное утро.
 if [ "$DELIVER" != "1" ]; then
-  log "Черновик запушен: ${RUN_WHY:-вердикт не прочитался}; дайджест копится до 08:45"
+  if [ "$REGIONAL_STORE" = 1 ]; then
+    log "Данные опубликованы на VPS. Дайджест копится до 08:45"
+  else
+    log "Черновик запушен: ${RUN_WHY:-вердикт не прочитался}; дайджест копится до 08:45"
+  fi
   notify "Копим — дайджест уйдёт после 08:45"
   # Обычные неполные попытки входят в итоговый отчёт и не создают
   # отдельного Telegram-сообщения каждые полчаса.

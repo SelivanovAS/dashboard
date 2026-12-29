@@ -1254,6 +1254,24 @@ async function fetchWithTimeout(url,ms){
   const ctrl=new AbortController();
   const timer=setTimeout(()=>ctrl.abort(),ms);
   try{
+    // Первая загрузка по старой закладке предшествует установке service worker.
+    // Адрес окна, подписка и ключи избранного остаются прежними.
+    if (window.location?.origin === 'https://selivanovas.github.io' && !navigator.serviceWorker?.controller) {
+      const routes = new Map([['dashboard',['hmao','hmao']],['dashboard-ural',['ural','sverdlovsk_yanao']],
+        ['dashboard-bashkortostan',['bashkortostan','bashkortostan']],['dashboard-tyumen',['tyumen','tyumen']]]);
+      const target = new URL(url, window.location.href);
+      const [,repo,folder,file,...rest] = target.pathname.split('/');
+      const route = routes.get(repo);
+      if (!route || target.origin !== window.location.origin || repo !== window.location.pathname.split('/')[1]
+          || rest.length || folder !== 'data' || !/^(?:cases(?:_bank)?(?:_archive(?:_[0-9]{4})?)?(?:_events)?|last_digest(?:_context)?)\.json$/.test(file)) {
+        throw Error('Неверный адрес данных территории');
+      }
+      const live = await fetch('https://api2-'+route[0]+'.delosud.ru/site/data/'+file,
+        {signal:ctrl.signal, cache:'no-cache', mode:'cors', credentials:'omit', referrerPolicy:'no-referrer', redirect:'error'});
+      if (!live.ok || live.headers.get('X-SberSud-Region') !== route[1]
+          || !live.headers.get('Content-Type')?.includes('json')) throw Error('Нет актуального снимка территории');
+      return live;
+    }
     const r=await fetch(url,{signal:ctrl.signal,cache:'no-cache'});
     if(!r.ok)throw new Error('HTTP '+r.status);
     return r;
@@ -1291,7 +1309,7 @@ async function readJsonFromCache(url){
 // Резерв получает только имя одного из двух общедоступных файлов.
 async function readHmaoStartCases(url) {
   const primary = new URL(url.replace('data/', 'data/start/'), location.href).href;
-  const mirror = 'https://selivanovas.github.io/dashboard/' + url;
+  const mirror = 'https://delosud.ru/hmao/' + url;
   const active = new AbortController();
   const isValid = data => data && Array.isArray(data.cases) &&
     (url !== MAIN_JSON_URL || data.region?.code === 'hmao');
@@ -4744,32 +4762,17 @@ const _RF = (typeof window !== 'undefined' && window.REGION_FRONT) || {};
 // Приватный ключ хранится только в GitHub Secrets (VAPID_PRIVATE_KEY).
 const VAPID_PUBLIC_KEY = _RF.VAPID_PUBLIC_KEY || 'BOQM36gf407_Ebe_r-eDOJ8pjrlhhFlNefhwzmZMRdpgj6DPogIkmcWWxzoeDSlK9fzdNanoMYBLEQfKHg9cHNU';
 
-// URL Cloudflare Worker — задаётся после деплоя.
-// Формат: https://court-monitor-trigger.<аккаунт>.workers.dev
-// Если region_front.js задаёт ПУСТОЙ PUSH_WORKER_URL — push у территории
-// сознательно отключён (Worker ещё не создан): нельзя фолбэчить на ХМАО-Worker,
-// иначе подписчики форка перемешаются с ХМАО-подписками в чужом KV.
-const PUSH_WORKER_URL = ('PUSH_WORKER_URL' in _RF)
-  ? (_RF.PUSH_WORKER_URL || '')
-  : 'https://court-monitor-trigger.7selivanov-a.workers.dev';
-
-// ── Устойчивость к блокировкам Worker'а ────────────────────────────────────
-// Некоторые операторы связи режут адреса Worker'а по имени (*.workers.dev,
-// SNI): соединение не рвётся, а ВИСНЕТ — голый fetch() ждал бы вечно.
-// Все запросы к Worker'у идут через workerFetch: таймаут на каждый адрес +
-// перебор адресов ТОГО ЖЕ Worker'а (основной из PUSH_WORKER_URL →
-// PUSH_WORKER_FALLBACKS из region_front.js). Любой HTTP-ответ (включая
-// 4xx/5xx) = адрес жив: статусы разбирают вызывающие, переключение — только
-// по сетевой ошибке/таймауту (валидный HTTPS-ответ оператор подделать не
-// может). Пустой PUSH_WORKER_URL по-прежнему значит «синк выключен» —
-// фолбэки при нём не используются.
+// Без явного адреса территории синхронизация выключена.
+// Старая закэшированная конфигурация могла содержать сторонний резервный адрес.
+// На него нельзя отправлять токены профилей.
+const PUSH_WORKER_URL = _RF.PUSH_WORKER_URL || '';
 const nativeApiOrigin = PUSH_WORKER_URL.replace(/^https:\/\/api-/, 'https://api2-');
 const nativeSite = /^https:\/\/api2-(hmao|ural|bashkortostan|tyumen)\.delosud\.ru$/.test(nativeApiOrigin)
   && location.origin === nativeApiOrigin && location.pathname.startsWith('/site/');
 const WORKER_HOSTS = PUSH_WORKER_URL
   ? nativeSite ? [nativeApiOrigin + '/site-api'] : [PUSH_WORKER_URL].concat(
       (Array.isArray(_RF.PUSH_WORKER_FALLBACKS) ? _RF.PUSH_WORKER_FALLBACKS : [])
-        .filter((h) => h && h !== PUSH_WORKER_URL)
+        .filter((h) => h && h === nativeApiOrigin && h !== PUSH_WORKER_URL)
     )
   : [];
 let _workerHostIdx = 0;        // sticky: последний ОТВЕТИВШИЙ адрес сессии

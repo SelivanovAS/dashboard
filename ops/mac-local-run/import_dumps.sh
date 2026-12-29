@@ -170,6 +170,18 @@ log "=================================================================="
 log "Старт import_dumps (pid $$)$([ "$DRY_RUN" = "1" ] && echo " · DRY-RUN")"
 
 cd "$REPO" || die "нет каталога $REPO"
+REGIONAL_STORE=0
+unset CM_WRIT_REGION
+if [ -e .regional-storage.json ] || [ -L .regional-storage.json ]; then
+  "$PYTHON" ops/vps-run/regional_store.py check >>"$LOG" 2>&1 || die "ошибка паспорта хранилища"
+  REGIONAL_STORE=1
+  CM_WRIT_REGION=$(cat REGION) || die "не удалось определить территорию"
+  export CM_WRIT_REGION
+  if [ -e "$LOG_DIR/.runtime/regional-release" ] || [ -e "$LOG_DIR/.runtime/parse_txn.json" ] || [ -e "$LOG_DIR/.runtime/delivery_txn.json" ]; then
+    log "Импорт отложен до восстановления незавершённой записи"
+    exit 0
+  fi
+fi
 command -v jq >/dev/null 2>&1 || die "нужен jq (brew install jq) — им разбираются журнал и отчёт"
 
 # ── Территория: есть ли тут вообще капчёвые суды ─────────────────────────────
@@ -416,6 +428,7 @@ courts_gate() {
   export CARD_BREAKER_THRESHOLD="${CARD_BREAKER_THRESHOLD:-5}"
   export CARD_BREAKER_PROBE_EVERY="${CARD_BREAKER_PROBE_EVERY:-3}"
 
+  if [ "$REGIONAL_STORE" = 1 ]; then return 0; fi
   GIT_URL=$(cm_git_ssh_url) || die "не смог вывести ssh-адрес из origin ($GIT_URL)"
   export GIT_SSH_COMMAND="$(cm_git_ssh_command)"
 
@@ -469,7 +482,7 @@ flush_result_outbox() {
 # найдётся и отчёт молча пропадёт (Worker ответит 404, а мы игнорируем код).
 key_field() {  # $1 = ключ (import:dump:… | import:case:…)
   case "$1" in
-    import:case:*) echo "job_key" ;;
+    import:case:*|import:writ:*) echo "job_key" ;;
     *)             echo "dump_key" ;;
   esac
 }
@@ -513,6 +526,11 @@ post_case_summary() {  # $1 = ключ задания, $2 = статус, $3 = s
 # Общее тело обоих каналов: список файлов и ретраи push'а обязаны быть ОДНИ,
 # иначе разъедутся молча (этим проект уже болел — см. ops/stage_data_files.sh).
 commit_data() {  # $1 = сообщение коммита
+  if [ "$REGIONAL_STORE" = 1 ]; then
+    "$PYTHON" ops/vps-run/regional_store.py publish >>"$LOG" 2>&1 || return 1
+    flush_result_outbox published
+    return 0
+  fi
   # Список файлов ОДИН с облаком: пути спрашиваются у court_monitor.config.
   bash ops/stage_data_files.sh >>"$LOG" 2>&1 || return 1
   if git diff --cached --quiet; then
@@ -596,9 +614,9 @@ run_import() {  # $1 = файл, $2 = домен, $3 = оператор, $4 = к
     # Зеркало облака: «done» только когда И импорт отработал, И данные уехали.
     status=failed
     jq --arg lbl "$SRC_LABEL" \
-       '.publication_pending = true | .error = ($lbl + ": дамп обработан, но коммит не запушился — повторите импорт, уже добавленное отсеет дедуп")' \
+       '.publication_pending = true | .error = ($lbl + ": дамп обработан, публикация данных ещё не подтверждена")' \
       "$summary" > "$summary.tmp" && mv "$summary.tmp" "$summary"
-    log "  ERROR: коммит/push не удался"
+    log "  ERROR: публикация данных не подтверждена"
   fi
   [ -n "$key" ] && post_summary "$key" "$status" "$summary"
   [ "$status" = "done" ]
@@ -644,9 +662,9 @@ run_add_cases() {  # $1 = файл задания, $2 = ключ|""
     # Зеркало облака: «done» только когда И скрипт отработал, И данные уехали.
     status=failed
     jq --arg lbl "$SRC_LABEL" \
-       '.publication_pending = true | .error = ($lbl + ": пачка обработана, но коммит не запушился — повторите пачку, уже добавленное отсеет дедуп")' \
+       '.publication_pending = true | .error = ($lbl + ": пачка обработана, публикация данных ещё не подтверждена")' \
       "$summary" > "$summary.tmp" && mv "$summary.tmp" "$summary"
-    log "  ERROR: коммит/push не удался"
+    log "  ERROR: публикация данных не подтверждена"
   fi
   [ -n "$key" ] && post_case_summary "$key" "$status" "$summary"
   [ "$status" = "done" ]
@@ -677,7 +695,12 @@ resolve_worker_auth \
   || die "Worker не принял ни один секрет (401) — проверьте owner_secret в $WORKER_CONF"
 log "Канал импорта: авторизуемся ключом $AUTH_KIND"
 
-flush_result_outbox
+if [ "$REGIONAL_STORE" = 1 ] && [ "$DRY_RUN" != 1 ] && [ -d "$RESULT_OUTBOX" ] \
+    && grep -q '"publication_pending"[[:space:]]*:[[:space:]]*true' "$RESULT_OUTBOX"/*.json 2>/dev/null; then
+  commit_data "Восстановление публикации импорта" || die "не удалось завершить публикацию импорта"
+else
+  flush_result_outbox
+fi
 if ! fetch_import_journal; then
   die "журнал импортов не читается ($WORKER_URL/admin/import-log)"
 fi
@@ -698,13 +721,54 @@ if [ "$QUEUE" = "0" ]; then
 fi
 log "К обработке записей: $QUEUE"
 # Работа точно есть — теперь можно идти к судам (маршруты, реальная проба, git).
-courts_gate queued "$QUEUE"
+if grep -qv $'^writ_waiver\t' "$TMP_DIR/queue.tsv"; then
+  courts_gate queued "$QUEUE"
+fi
+
+run_regional_writ() {
+  local uuid="$1" key="import:writ:$1" job="$TMP_DIR/writ.json"
+  local receipt="$LOG_DIR/.runtime/writ-results/$1.json" summary="$TMP_DIR/writ-result.json"
+  [ "$REGIONAL_STORE" = 1 ] && [[ "$uuid" =~ ^[0-9a-f-]{36}$ ]] || return 1
+  [ "$DRY_RUN" != 1 ] || return 0
+  # Повтор после потери ответа передаёт старый результат. Действие оператора
+  # нельзя применять заново после более поздней отмены.
+  if [ -f "$receipt" ]; then
+    post_body "$receipt"
+    return
+  fi
+  new_attempt || return 1
+  post_status "$key" started || return 1
+  worker_cfg "/add-case-job?key=$key"
+  curl -fsS --compressed -m 60 -A "$UA" -K "$CURL_CFG" -o "$job" || return 1
+  jq -e --arg id "$uuid" --arg r "$CM_WRIT_REGION" \
+    '.kind=="writ_waiver" and .uuid==$id and .storage_region==$r and
+     (.action=="set" or .action=="clear") and (.items | type=="array" and length>0 and length<=60)' \
+    "$job" >/dev/null || return 1
+  IMPORT_SUMMARY_PATH="$summary" "$PYTHON" scripts/mark_writ_waived.py --job "$job" >>"$LOG" 2>&1 || return 1
+  commit_data "Обновление отметок по исполнительным листам" || return 1
+  mkdir -p "$LOG_DIR/.runtime/writ-results" && chmod 700 "$LOG_DIR/.runtime/writ-results" || return 1
+  jq -ce --arg k "$key" --arg r "$CM_WRIT_REGION" \
+    'select(.region==$r and .dry_run==false) |
+    {job_key:$k, status:"done", source:"vps", items, waived, updated, cleared, refused, not_found, lines,
+     attempt_id:env.IMPORT_ATTEMPT_ID, attempt_started_at:env.IMPORT_ATTEMPT_STARTED_AT}' \
+    "$summary" > "$receipt.tmp" && mv "$receipt.tmp" "$receipt" && post_body "$receipt"
+}
 
 rc=0
 done_n=0
 # Читаем очередь с ОТДЕЛЬНОГО дескриптора: git/ssh внутри цикла иначе могли бы
 # съесть остаток файла со stdin, и часть дампов молча не обработалась бы.
 while IFS=$'\t' read -r f1 f2 f3 f4 f5 f6 f7 <&3; do
+  if [ "$f1" = writ_waiver ]; then
+    if run_regional_writ "$f2"; then
+      done_n=$((done_n + 1))
+    else
+      log "Пометка ИЛ не подтверждена. Следующие пометки ждут восстановления очереди"
+      rc=1
+      break
+    fi
+    continue
+  fi
   # ⚠️ Разбор ТЕРПИМ к старому формату очереди намеренно. LaunchAgent гоняет
   # ЭТОТ скрипт (из клона-эталона) по ВСЕМ территориям, а import_queue.jq
   # берётся из клона территории — между деплоем эталона и merge в форк они

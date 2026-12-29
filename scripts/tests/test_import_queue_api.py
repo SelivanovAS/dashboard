@@ -109,6 +109,59 @@ def run_worker(script: str) -> dict:
     return json.loads(result.stdout)
 
 
+def test_writ_job_belongs_only_to_the_new_storage(monkeypatch):
+    payload = run_worker(r"""
+const kv = kvStore(), env = environment(kv);
+env.VPS_DATA_REGION = 'tyumen';
+env.GH_REPO = 'SelivanovAS/dashboard-tyumen';
+globalThis.fetch = () => { throw Error('unexpected outside call'); };
+const send = () => workerExport.fetch(new Request('https://worker.invalid/admin/writ-waiver?secret=operator', {
+  method: 'POST', body: JSON.stringify({items: [{case_id: '2-71/2026',
+      court_domain: 'test.sudrf.ru', reason: 'other'}]})
+}), env);
+const resp = await send();
+assert.equal(resp.status, 200);
+const result = await resp.json();
+assert.equal(result.executor, 'vps');
+const data = JSON.parse(kv.data.get('import:writ:' + result.key));
+assert.equal(data.storage_region, 'tyumen');
+assert.equal(data.uuid, result.key);
+const log = await (await getLog(env, '&include_queue=1')).json();
+assert.equal(log.queue.length, 1);
+assert.equal(log.queue[0].status, 'queued');
+assert.equal(log.queue[0].uuid, result.key);
+assert.equal(JSON.parse(kv.data.get('import:pending')).uuid, result.key);
+assert.equal((await dispatchWorkflowOnGitHub(env, 'mark_writ.yml', {})).ok, false);
+env.GH_REPO = 'SelivanovAS/dashboard';
+assert.equal((await send()).status, 409);
+output({now, queue:log.queue});
+""")
+    monkeypatch.setenv("CM_WRIT_REGION", "hmao")
+    assert select_queue(payload) == []
+    monkeypatch.setenv("CM_WRIT_REGION", "tyumen")
+    assert select_queue(payload) == [payload["queue"][0]["uuid"]]
+
+
+def test_current_installation_leaves_writ_job_on_original_route():
+    run_worker(r"""
+const kv = kvStore(), env = environment(kv);
+let calls = 0;
+globalThis.fetch = async url => {
+  assert.ok(url.endsWith('/actions/workflows/mark_writ.yml/dispatches'));
+  calls += 1;
+  return new Response(null, {status: 204});
+};
+const response = await workerExport.fetch(new Request('https://worker.invalid/admin/writ-waiver?secret=owner', {
+  method:'POST', body:JSON.stringify({action:'clear',items:[{case_id:'2-32/2026', court_domain:'test.sudrf.ru'}]})
+}), env);
+assert.equal(response.status, 200);
+assert.equal(calls, 1);
+assert.ok(!kv.data.has('import:pending'));
+assert.equal((await (await getLog(env, '&include_queue=1')).json()).queue.length, 0);
+output({ok:true});
+""")
+
+
 def select_queue(payload: dict) -> list[str]:
     jq = shutil.which("jq")
     if jq is None:

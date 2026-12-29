@@ -80,6 +80,46 @@ def setup(monkeypatch, tmp_path):
     return monkeypatch
 
 
+def test_ultra_unavailable_uses_only_free_lightning_and_records_author(setup):
+    setup.setenv('CM_NEMOTRON_LIGHTNING_FALLBACK', '1')
+    setup.setattr(config, 'OPENROUTER_SUMMARY_MODEL', llm._ULTRA)
+    setup.setattr(config, 'GIGACHAT_AUTH_KEY', '')
+    sent = []
+    def call(prompt, model):
+        sent.append((prompt, model))
+        if model == llm._ULTRA:
+            return llm._summary_failure('http_404')
+        return llm._ModelText(GOOD, model)
+    setup.setattr(llm, '_call_openrouter_simple', call)
+    meta = dict(META)
+    assert llm.summarize_act_motivation(ACT, case_meta=meta) == GOOD
+    assert [m for _, m in sent] == [llm._ULTRA, 'nvidia/nemotron-3.5-lightning:free']
+    assert sent[0][0] == sent[1][0] and ACT in sent[0][0]
+    result = meta['_summary_result']
+    assert result['fallback'] and result['model'] == 'openrouter:' + llm._LIGHTNING
+    assert [a['status'] for a in result['attempts']] == ['http_404', 'ready']
+    assert llm.summarize_act_motivation(ACT, case_meta=meta) == GOOD
+    assert meta['_summary_result']['cached'] and len(sent) == 2
+
+
+def test_denial_in_fallback_response_does_not_imply_granted():
+    assert act_publication.summary_agrees('Банк обратился с иском, в удовлетворении отказано.', ACT, '')
+    for false_claim in ('Иск удовлетворён.', 'Иск удовлетворен частично.', 'Требования удовлетворены.'):
+        assert not act_publication.summary_agrees(false_claim, ACT, '')
+
+
+@pytest.mark.parametrize('flag,reason', [('0','http_404'), ('1','http_401'), ('1','daily_quota'),
+                                        ('1','refused'), ('1','outcome_conflict'), ('1','ready')])
+def test_lightning_restricted_to_service_failures(setup, flag, reason):
+    setup.setenv('CM_NEMOTRON_LIGHTNING_FALLBACK', flag)
+    setup.setattr(config, 'OPENROUTER_SUMMARY_MODEL', llm._ULTRA)
+    outcome = {'attempts': []}
+    routes = llm._summary_routes(outcome)
+    assert next(routes) == ('openrouter', llm._ULTRA)
+    outcome['attempts'].append({'status':reason})
+    assert list(routes) == [('gigachat', config.GIGACHAT_MODEL)]
+
+
 def test_vps_enqueues_without_model_attempt_or_retry_delay_then_github_generates(setup, tmp_path):
     setup.setattr(config, 'ACT_SUMMARY_PENDING_PATH', str(tmp_path / 'pending.json'))
     setup.setenv('CM_SUMMARY_GENERATION', '0')
@@ -255,6 +295,117 @@ def test_queue_survives_new_run_updates_card_without_new_event(setup):
     assert case['appeal']['act_analysis']['source_hash'] == source_hash(ACT)
 
 
+def _failed_job_with_cached_answer(monkeypatch):
+    monkeypatch.setattr(llm, '_call_openrouter_simple', lambda *a, **kw: GOOD)
+    assert llm.summarize_act_motivation(ACT, case_meta=dict(META)) == GOOD
+    monkeypatch.setattr(llm, 'summarize_act_motivation', lambda *a, **kw: pytest.fail('Лишний запрос'))
+    key = queue._key(ACT, META)
+    job = dict(text=ACT, meta=dict(META), source_hash=source_hash(ACT), runs=1,
+               status='http_400', retry_after='2099-01-01T00:00:00+00:00',
+               updated_at='2026-12-21T03:47:14+00:00')
+    queue._save({key: job})
+    return key, {'appeal': {**META, 'act_text': ACT}, 'events': [{'type': 'old'}]}
+
+
+@pytest.mark.parametrize('mode', ['no_keys', 'disabled', 'before_due'])
+def test_retry_uses_confirmed_answer_before_keys_deadline_and_batch(setup, mode):
+    from court_monitor.digest import summary_audit
+    key, case = _failed_job_with_cached_answer(setup)
+    if mode == 'no_keys':
+        setup.setattr(config, 'OPENROUTER_API_KEY', '')
+        setup.setattr(config, 'GIGACHAT_AUTH_KEY', '')
+    if mode == 'disabled':
+        setup.setenv('CM_SUMMARY_GENERATION', '0')
+    setup.setattr(config, 'SUMMARY_RETRY_BATCH', 0)
+    cached = next(iter(llm._load_act_summaries().values()))
+    calls = config.METRICS['llm_summary_calls']
+    summary_audit.reset()
+    queue.retry_pending([case])
+    saved = queue._load()
+    job = saved[key]
+    assert job['status'] == 'ready' and job['cached'] and job['summary'] == GOOD
+    assert job['updated_at'] == cached['generated_at'] and job['runs'] == 1
+    assert 'retry_after' not in job and job['attempts'] == cached['attempts']
+    assert job['model'] == cached['model'] and summary_audit.snapshot()[0]['cached']
+    assert queue.attach_ready([case]) == 1
+    assert case['appeal']['act_analysis']['generated_at'] == cached['generated_at']
+    assert case['events'] == [{'type': 'old'}]
+    queue.retry_pending([case])
+    assert queue._load() == saved and queue.attach_ready([case]) == 0
+    assert config.METRICS['llm_summary_calls'] == calls
+    assert config.METRICS['llm_summary_cache_hits'] == 1
+
+
+@pytest.mark.parametrize('change', [
+    'different_act', 'ambiguous', 'hash', 'wrong_court', 'wrong_uid', 'no_audit',
+    'invalid_time', 'bad_response', 'review', 'broken_cache', 'dynamic_model',
+])
+def test_offline_retry_requires_matching_valid_answer_and_card(setup, change):
+    key, case = _failed_job_with_cached_answer(setup)
+    setup.setenv('CM_SUMMARY_GENERATION', '0')
+    jobs = queue._load()
+    cases = [case]
+    cache = llm._load_act_summaries()
+    row = next(iter(cache.values()))
+    if change == 'different_act':
+        case['appeal']['act_text'] += ' Исправление.'
+    elif change == 'ambiguous':
+        cases.append(deepcopy(case))
+    elif change == 'hash':
+        jobs[key]['source_hash'] = 'mismatch'
+    elif change == 'wrong_court':
+        row['preparation']['court_domain'] = 'other.sudrf.ru'
+    elif change == 'wrong_uid':
+        row['preparation']['judicial_uid'] = 'different'
+    elif change == 'no_audit':
+        del row['preparation']
+    elif change == 'invalid_time':
+        row['generated_at'] = 'invalid'
+    elif change == 'bad_response':
+        row['summary'] = 'НЕДОСТАТОЧНО_ТЕКСТА'
+    elif change == 'review':
+        jobs[key]['status'] = 'needs_review'
+    elif change == 'broken_cache':
+        row['attempts'] = 42
+    elif change == 'dynamic_model':
+        setup.setattr(config, 'OPENROUTER_SUMMARY_MODEL', '__selected__')
+        setup.setattr(config, 'OPENROUTER_MODEL', 'топ-1')
+        setup.setattr(llm, '_openrouter_resolved_model', None)
+        setup.setattr(llm, '_resolve_openrouter_model', lambda: pytest.fail('Запрос рейтинга'))
+    queue._save(jobs)
+    llm._save_act_summaries(cache)
+    queue.retry_pending(cases)
+    assert queue._load() == jobs and queue.attach_ready(cases) == 0
+    assert llm._load_act_summaries() == cache
+
+
+@pytest.mark.parametrize('resume', ['render', 'queue'])
+def test_interruption_after_cache_write_recovers_without_second_call(setup, resume):
+    calls = []
+    setup.setattr(llm, '_call_openrouter_simple', lambda *a, **kw: calls.append(1) or GOOD)
+    original = queue._save
+    def interrupted(jobs):
+        if next(iter(jobs.values()))['status'] == 'ready':
+            raise OSError('Прерывание после сохранения ответа')
+        original(jobs)
+    setup.setattr(queue, '_save', interrupted)
+    with pytest.raises(OSError):
+        queue.summarize_tracked(ACT, case_meta=dict(META))
+    setup.setattr(queue, '_save', original)
+    pending = next(iter(queue._load().values()))
+    assert pending['status'] == 'pending' and pending['runs'] == 1
+    assert pending['retry_after'] > datetime.now(timezone.utc).isoformat()
+    cached = next(iter(llm._load_act_summaries().values()))
+    case = {'appeal': {**META, 'act_text': ACT}}
+    if resume == 'render':
+        assert queue.summarize_tracked(ACT, case_meta=dict(META)) == GOOD
+    else:
+        queue.retry_pending([case])
+    assert queue.attach_ready([case]) == 1
+    assert case['appeal']['act_analysis']['generated_at'] == cached['generated_at']
+    assert next(iter(queue._load().values()))['runs'] == 1 and calls == [1]
+
+
 def test_no_attach_to_namesake_or_new_document(setup):
     setup.setattr(llm, '_call_openrouter_simple', lambda *a, **k: GOOD)
     queue.summarize_tracked(ACT, case_meta=deepcopy(META))
@@ -262,6 +413,32 @@ def test_no_attach_to_namesake_or_new_document(setup):
     changed = {'appeal': {**META, 'act_text': ACT + 'Дополнение'}}
     assert queue.attach_ready([namesake, changed]) == 0
     assert all('act_analysis' not in c['appeal'] for c in (namesake, changed))
+
+
+def test_real_retry_and_offline_replay_build_identical_card(setup):
+    # Если время до вызова отличается от времени получения ответа, сверка
+    # должна сохранять дату ответа, даже при запуске через несколько дней.
+    class BeforeCall(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2026, 12, 23, 3, 45, 57, tzinfo=tz)
+
+    setup.setattr(queue, 'datetime', BeforeCall)
+    key = queue._key(ACT, META)
+    pending = {key: dict(text=ACT, meta=META, source_hash=source_hash(ACT),
+                         status='http_400', runs=1, retry_after='2026-12-23T03:40:00+00:00')}
+    queue._save(pending)
+    calls = []
+    setup.setattr(llm, '_call_openrouter_simple', lambda *a, **kw: calls.append(1) or GOOD)
+    original = {'appeal': {**META, 'act_text': ACT}}
+    online = deepcopy(original)
+    queue.retry_pending([online])
+    assert queue.attach_ready([online]) == 1 and queue._load()[key]['runs'] == 2
+    queue._save(pending)
+    setup.setenv('CM_SUMMARY_GENERATION', '0')
+    queue.retry_pending([original])
+    assert queue.attach_ready([original]) == 1 and queue._load()[key]['runs'] == 1
+    assert original == online and calls == [1]
 
 
 def test_refetched_full_source_releases_waiting_job(setup):

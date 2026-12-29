@@ -27,6 +27,10 @@ jobs:
         run: pip install -r scripts/requirements.txt pytest
       - name: Изоляция картотек на общем домене
         run: node --test deployment/tests/test_public_site.cjs deployment/tests/test_iphone_hmao.cjs
+      - name: Изолированные проверки API и сборка файлов для четырёх территорий
+        run: |
+          node --test deployment/api/server-api/tests/*.test.mjs
+          python deployment/build_api.py --source-sha "$GITHUB_SHA" --out "$RUNNER_TEMP/regional-api"
       - name: Контракт выпусков и региональных профилей
         env:
           PYTHONPATH: scripts

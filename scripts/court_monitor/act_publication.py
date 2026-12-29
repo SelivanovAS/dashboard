@@ -103,7 +103,8 @@ def summary_agrees(summary: str, text: str, verdict: str) -> bool:
     tail = parts[-1].lower()
     denied = bool(re.search(r'в удовлетворении .{0,200}отказа(?:ть|но)', tail))
     granted = bool(re.search(r'(?:иск(?:овые требования)?|требования)[^.]{0,80}удовлетворить', tail))
-    if denied and not granted and re.search(r'(?:иск|требования)[^.]{0,80}удовлетворен|договор признан недействительным', lower):
+    # «В удовлетворении отказано» не содержит утверждения «иск удовлетворён».
+    if denied and not granted and re.search(r'(?:иск|требования)[^.]{0,80}\bудовлетвор[её]н(?:ы|а|о)?\b|договор признан недействительным', lower):
         return False
     if granted and not denied and re.search(r'в удовлетворении .{0,150}отказано', lower):
         return False

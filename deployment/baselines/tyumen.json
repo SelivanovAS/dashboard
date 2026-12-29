@@ -365,6 +365,7 @@
       "mode": "100755",
       "sha256": "ea16170c97c3cb1334df16b2b6fc85dfe74500b492cb94c5a4ce65d27b5f1034"
     },
+    "ops/vps-run/regional_store.py": null,
     "ops/vps-run/shims/netstat": {
       "mode": "100755",
       "sha256": "d5e5dca03bb8f69d193b541c9ef6ab1c3c1857c9bad5ccff03184f77d84ae496"
