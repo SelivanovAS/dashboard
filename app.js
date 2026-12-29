@@ -1254,6 +1254,24 @@ async function fetchWithTimeout(url,ms){
   const ctrl=new AbortController();
   const timer=setTimeout(()=>ctrl.abort(),ms);
   try{
+    // Первая загрузка по старой закладке предшествует установке service worker.
+    // Адрес окна, подписка и ключи избранного остаются прежними.
+    if (window.location?.origin === 'https://selivanovas.github.io' && !navigator.serviceWorker?.controller) {
+      const routes = new Map([['dashboard',['hmao','hmao']],['dashboard-ural',['ural','sverdlovsk_yanao']],
+        ['dashboard-bashkortostan',['bashkortostan','bashkortostan']],['dashboard-tyumen',['tyumen','tyumen']]]);
+      const target = new URL(url, window.location.href);
+      const [,repo,folder,file,...rest] = target.pathname.split('/');
+      const route = routes.get(repo);
+      if (!route || target.origin !== window.location.origin || repo !== window.location.pathname.split('/')[1]
+          || rest.length || folder !== 'data' || !/^(?:cases(?:_bank)?(?:_archive(?:_[0-9]{4})?)?(?:_events)?|last_digest(?:_context)?)\.json$/.test(file)) {
+        throw Error('Неверный адрес данных территории');
+      }
+      const live = await fetch('https://api2-'+route[0]+'.delosud.ru/site/data/'+file,
+        {signal:ctrl.signal, cache:'no-cache', mode:'cors', credentials:'omit', referrerPolicy:'no-referrer', redirect:'error'});
+      if (!live.ok || live.headers.get('X-SberSud-Region') !== route[1]
+          || !live.headers.get('Content-Type')?.includes('json')) throw Error('Нет актуального снимка территории');
+      return live;
+    }
     const r=await fetch(url,{signal:ctrl.signal,cache:'no-cache'});
     if(!r.ok)throw new Error('HTTP '+r.status);
     return r;
@@ -1291,7 +1309,7 @@ async function readJsonFromCache(url){
 // Резерв получает только имя одного из двух общедоступных файлов.
 async function readHmaoStartCases(url) {
   const primary = new URL(url.replace('data/', 'data/start/'), location.href).href;
-  const mirror = 'https://selivanovas.github.io/dashboard/' + url;
+  const mirror = 'https://delosud.ru/hmao/' + url;
   const active = new AbortController();
   const isValid = data => data && Array.isArray(data.cases) &&
     (url !== MAIN_JSON_URL || data.region?.code === 'hmao');

@@ -79,7 +79,7 @@
     },
     "app.js": {
       "mode": "100644",
-      "sha256": "cf9e0b1ef161f6e9c94839f5172e966d89d6f063d2351cf01b7431d869830138"
+      "sha256": "391cd611cb1542c89a75ed1a88121d6823b25cfd06a688cf4e4ed59e29a8a6cd"
     },
     "cloudflare-worker/admin_page.js": {
       "mode": "100644",
@@ -495,7 +495,7 @@
     },
     "sberbank_dashboard.html": {
       "mode": "100644",
-      "sha256": "daaab835bd88e97f540b3bb49ac15413b91d93acc604e613796792987f6798be"
+      "sha256": "de24455172bed77cd0116ef15e3a2593312fc2cc3fdd50d7b7330482d313fcef"
     },
     "scripts/__init__.py": {
       "mode": "100644",
@@ -1539,7 +1539,7 @@
     },
     "service-worker.js": {
       "mode": "100644",
-      "sha256": "9e8dcb3245a41f1845b0f11113ebde0f53c4dedff42588f12d2b876e05fd12a8"
+      "sha256": "4569ba4a63622fc4a67038b009a36c685f38b3012bcac680cffc182eabc16dc9"
     },
     "styles.css": {
       "mode": "100644",
@@ -1601,11 +1601,11 @@
     "exports/"
   ],
   "region": "hmao",
-  "release_id": "327bbbd2f107e9742cb58ffafd5485f14d478672fda80c5c63827bd191e40cec",
+  "release_id": "cc8ca7c682826d4465031e2719ee83b0575a41ba076e69de07f8f2067b57c872",
   "repository": "SelivanovAS/dashboard",
   "schema_version": 1,
   "site_url": "https://selivanovas.github.io/dashboard/sberbank_dashboard.html",
-  "source_commit": "68c178cbdcd6377ae53d863cb0dac302e80a1fe6",
+  "source_commit": "2c653fef4a923899955125e58f436aa374ea9aaa",
   "source_repo": "SelivanovAS/dashboard",
   "vps_path": "/opt/court-monitor/dashboard"
 }
