@@ -14,7 +14,7 @@ REGIONS = {
 }
 
 
-def api_snapshot(source: Path, seconds=10, max_bytes=64 * 1024**2):
+def api_snapshot(source: Path, seconds=10, max_bytes=64 * 1024**2, *, transform=None):
     """Возвращает самодостаточную базу без зависимости от внешних WAL/SHM."""
     if source.is_symlink() or not source.is_file() or source.stat().st_size == 0:
         raise ValueError("Ошибка исходной базы")
@@ -34,6 +34,9 @@ def api_snapshot(source: Path, seconds=10, max_bytes=64 * 1024**2):
         limit(0, 0, src.execute("PRAGMA page_count").fetchone()[0])
         src.backup(snap, pages=128, progress=limit, sleep=0.025)
         validate_db(snap)
+        if transform is not None:
+            transform(snap)
+            validate_db(snap)
         return snap.serialize()
 
 
