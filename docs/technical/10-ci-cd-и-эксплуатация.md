@@ -1,5 +1,25 @@
 # 10. CI/CD и эксплуатация
 
+## Действующая схема с 29 декабря 2026 года
+
+Для разработки используется `codex/program` и проверка собранных региональных
+деревьев. Для старых закладок сохранены четыре `main`. Рабочий цикл выполняет
+VPS без публикации данных в Git и без вызова replay в GitHub Actions.
+
+| Ситуация | Первая проверка |
+|---|---|
+| Данные устарели | Сверить регион, дату картотеки, последнюю обработку и `publication.json` |
+| Данных нет только по старой закладке | Проверить первый вход, загрузку через `api2` и повторное открытие с сервис-воркером |
+| Не появился импорт | Сверить полную очередь API, идентификатор задания и результат `court-import-poll` |
+| Нет уведомления | Сверить выпуск, контрольную сумму дайджеста, журнал и квитанции до любых повторов |
+| Нет свежей копии | Сопоставить журнал службы, дату объекта в Cloud.ru и чтение архива |
+| Готовится обновление | Сверить источник с установленными версиями программы и API, сохранить состояние для возврата |
+
+[Порядок проверки и восстановления](../Общая_программа.md) · [Службы VPS](../../ops/vps-run/README.md)
+
+<details>
+<summary>Архив CI, команд и порядка эксплуатации до 29.12.2026. Не применять для записи на VPS</summary>
+
 > **Общая программа, переход 07.10.2026.** Разработка — в `codex/program`
 > проекта ХМАО, рабочие `main` обновляются проверенными региональными пакетами.
 > Паспорт `.program-release.json` отделяет версию программы от коммитов данных.
@@ -179,13 +199,13 @@ HTTP-запросы не начинаются, прочитанные данны
 
 ## GitHub Actions
 
-Ниже — основные workflow из [`.github/workflows/`](../../.github/workflows).
+Ниже — основные workflow из [`.github/workflows/`](https://github.com/SelivanovAS/dashboard/tree/64f8c304ffd50f594ad0e3eb0c939471d0100d02/deployment/workflows).
 Запуск парсинга, replay и `test_digest.yml` имеет внешние последствия;
 `test_digest.yml` отправляет личный технический отчёт даже при
 `commit_results=false`; `to_group=true` дополнительно разрешает текст в группу.
 
 ### `replay_on_push.yml` — дайджест по факту публикации VPS/Mac
-[Файл](../../.github/workflows/replay_on_push.yml). Триггер — `push` в `main`,
+[Файл](https://github.com/SelivanovAS/dashboard/blob/64f8c304ffd50f594ad0e3eb0c939471d0100d02/deployment/workflows/replay_on_push.yml). Триггер — `push` в `main`,
 задевший `data/last_digest_context.json`, с маркером `Mac-парсинг` в сообщении
 последнего коммита и автором не `github-actions[bot]`. Шаги:
 checkout → очистка временного отчёта → Python 3.12 →
@@ -219,7 +239,7 @@ Telegram и web push на этом шаге отложены) → коммит `
 Подробности — в [06](06-дайджесты-и-llm.md).
 
 ### `update_cases.yml` — ручной и аварийный полный прогон
-[Файл](../../.github/workflows/update_cases.yml). Триггер — `workflow_dispatch`
+[Файл](https://github.com/SelivanovAS/dashboard/blob/64f8c304ffd50f594ad0e3eb0c939471d0100d02/deployment/workflows/update_cases.yml). Триггер — `workflow_dispatch`
 из GitHub UI либо Worker. В эталонном `wrangler.toml` сейчас `CRON_UTC = ""`:
 регулярный парсинг задают VPS-таймеры. Выпуск Worker 15.09.2026 содержит
 единственный служебный cron `17 21 * * *` для очистки профилей; его ветка
@@ -263,7 +283,7 @@ smart-skip → env `IGNORE_NON_WORKING_DAY`).
 сигнал не дублирует его отправку, в том числе неуспешную.
 
 ### `tests.yml` — тесты на каждый push
-[Файл](../../.github/workflows/tests.yml). Триггер — любой push (кроме правок
+[Файл](https://github.com/SelivanovAS/dashboard/blob/64f8c304ffd50f594ad0e3eb0c939471d0100d02/deployment/workflows/tests.yml). Триггер — любой push (кроме правок
 только `.md`/`docs/`) + ручной запуск. Ставит зависимости + pytest и гоняет
 весь набор (`python -m pytest`). Прогоняется и на автокоммитах данных — это
 осознанно: baseline-тесты дайджеста рендерят свежий
@@ -271,7 +291,7 @@ smart-skip → env `IGNORE_NON_WORKING_DAY`).
 всплывёт на следующее утро.
 
 ### `test_digest.yml` — ручной тест
-[Файл](../../.github/workflows/test_digest.yml). Не парсит — переигрывает
+[Файл](https://github.com/SelivanovAS/dashboard/blob/64f8c304ffd50f594ad0e3eb0c939471d0100d02/deployment/workflows/test_digest.yml). Не парсит — переигрывает
 последний дайджест (`--replay-last`). Входы: `to_group`, `push_all` (push всем,
 иначе только владельцу), `llm_provider` (выпадающий список
 claude/gigachat/openrouter), `gigachat_model` (GigaChat-3-Pro (дефолт) /
@@ -460,3 +480,5 @@ CI (`tests.yml`) гоняет тот же набор на push, кроме из�
 - Не редактировать `data/last_digest_context.json` руками в `main` — push,
   задевший этот файл с доставочным маркером, запускает боевую рассылку
   (`replay_on_push.yml`).
+
+</details>
