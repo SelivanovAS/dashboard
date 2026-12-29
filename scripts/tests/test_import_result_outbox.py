@@ -51,26 +51,45 @@ flush_result_outbox published
     assert 'error' not in sent[-1]
 
 
-def test_empty_index_still_publishes_commits_from_failed_attempt(tmp_path):
+def run_commit_data(tmp_path, *, regional, publish_status=0):
     source = (ROOT / 'ops/mac-local-run/import_dumps.sh').read_text()
     function = source[source.index('commit_data() {'):source.index('commit_and_push() {')]
+    # Only the function is evaluated, so supply the mode normally set at startup.
     script = r'''
 set -eu
-LOG="$1/log"; SRC_LABEL=VPS; SRC=vps; GIT_URL=unused
+work=$1
+REGIONAL_STORE=$2
+publish_status=$3
+LOG="$work/log"; SRC_LABEL=VPS; SRC=vps; GIT_URL=unused
+PYTHON=publish_stub
 bash() { return 0; }
 log() { :; }
-git() { echo "$*" >> "$1_UNUSED/calls"; return 0; }
-'''.replace('$1_UNUSED', str(tmp_path)) + function + r'''
-flush_result_outbox() { echo "$*" > "$1_UNUSED/flushed"; }
-commit_data test
-'''.replace('$1_UNUSED', str(tmp_path))
-    r = subprocess.run(['bash', '-s', '--', str(tmp_path)], input=script, text=True,
-                       capture_output=True, timeout=10)
-    assert r.returncode == 0, r.stderr
-    calls = (tmp_path / 'calls').read_text()
-    assert 'push unused HEAD:main' in calls
-    assert 'commit -m' not in calls
-    assert (tmp_path / 'flushed').read_text().strip() == 'published'
+git() { echo "git $*" >> "$work/calls"; return 0; }
+publish_stub() { echo "python $*" >> "$work/calls"; return "$publish_status"; }
+flush_result_outbox() { echo "flush $*" >> "$work/calls"; }
+''' + function + '\ncommit_data test\n'
+    result = subprocess.run(
+        ['bash', '-s', '--', str(tmp_path), str(int(regional)), str(publish_status)],
+        input=script, text=True, capture_output=True, timeout=10,
+    )
+    assert result.returncode == publish_status, result.stderr
+    return (tmp_path / 'calls').read_text().splitlines()
+
+
+def test_empty_index_still_publishes_commits_from_failed_attempt(tmp_path):
+    calls = run_commit_data(tmp_path, regional=False)
+    assert 'git push unused HEAD:main' in calls
+    assert not any('commit -m' in line for line in calls)
+    assert calls[-1] == 'flush published'
+
+
+@pytest.mark.parametrize('publish_status', [0, 1])
+def test_regional_import_confirms_only_successful_local_publication(tmp_path, publish_status):
+    calls = run_commit_data(tmp_path, regional=True, publish_status=publish_status)
+    expected = ['python ops/vps-run/regional_store.py publish']
+    if publish_status == 0:
+        expected.append('flush published')
+    assert calls == expected
 
 
 @pytest.mark.parametrize('filename,key', [('import_result_body.jq','dk'), ('add_case_result_body.jq','jk')])
