@@ -11,6 +11,10 @@ OnCalendar=Mon..Fri 09:00/5
 # Закрытый день отсекается локально, без Git и повторной рассылки.
 OnCalendar=Mon..Fri 10..23:00/15
 AccuracySec=1s
+# Рабочая суббота вместо понедельника 22 февраля.
+OnCalendar=2027-02-20 08:45/5
+OnCalendar=2027-02-20 09:00/5
+OnCalendar=2027-02-20 10..23:00/15
 Persistent=false
 
 [Install]

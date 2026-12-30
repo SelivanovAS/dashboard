@@ -3614,6 +3614,32 @@ class TestCalendarGate:
         календарь лишь на 2026 год."""
         assert self._gate(self.ПРАЗДНИК) is True
 
+    def test_federal_calendar_2027(self):
+        from court_monitor.textutil import next_working_day, add_working_days
+        assert self._gate(date(2026, 1, 9))
+        assert next_working_day(date(2026, 12, 31)) == date(2027, 1, 11)
+        assert add_working_days(date(2027, 2, 19), 1) == date(2027, 2, 20)
+        assert add_working_days(date(2027, 2, 20), 1) == date(2027, 2, 24)
+        days = [date(2027, 1, 1) + timedelta(days=i) for i in range(365)]
+        holidays = {(1, i) for i in range(1, 9)} | {
+            (2, 22), (2, 23), (3, 8), (5, 3), (5, 10), (6, 14),
+            (11, 4), (11, 5), (12, 31)}
+        assert {(d.month, d.day) for d in days if d.weekday() < 5 and self._gate(d)} == holidays
+        assert [d for d in days if d.weekday() >= 5 and not self._gate(d)] == [date(2027, 2, 20)]
+        assert sum(not self._gate(d) for d in days) == 247
+
+    def test_server_calendar_before_launch(self):
+        from pathlib import Path
+        units = Path(SCRIPTS_DIR).parent / "ops/vps-run/systemd"
+        for role in ("parse", "retry", "delivery"):
+            service = (units / f"court-{role}.service").read_text()
+            assert any(line.startswith("ExecCondition=") and "cloud_run_ok.py --is-working-day" in line
+                       for line in service.splitlines())
+            timer = (units / f"court-{role}.timer").read_text().splitlines()
+            regular = [s for s in timer if s.startswith("OnCalendar=Mon..Fri ")]
+            extra = [s for s in timer if s.startswith("OnCalendar=") and s not in regular]
+            assert regular and extra == [s.replace("Mon..Fri", "2027-02-20") for s in regular]
+
     def test_ignore_calendar_overrides_weekend(self):
         assert self._gate(self.ВОСКРЕСЕНЬЕ, ignore_calendar=True) is False
 

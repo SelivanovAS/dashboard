@@ -13,6 +13,14 @@ OnCalendar=Mon..Fri 07:30
 OnCalendar=Mon..Fri 08:00
 OnCalendar=Mon..Fri 08:30
 OnCalendar=Mon..Fri 08:45
+# Рабочая суббота вместо понедельника 22 февраля.
+OnCalendar=2027-02-20 06:00
+OnCalendar=2027-02-20 06:30
+OnCalendar=2027-02-20 07:00
+OnCalendar=2027-02-20 07:30
+OnCalendar=2027-02-20 08:00
+OnCalendar=2027-02-20 08:30
+OnCalendar=2027-02-20 08:45
 Persistent=true
 
 [Install]

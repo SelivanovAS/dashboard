@@ -11,4 +11,6 @@ SyslogIdentifier=court-delivery
 # Незавершённые транзакции восстанавливает штатный delivery journal.
 TimeoutStartSec=16min
 TimeoutStopSec=30s
+# Проверяем день до запуска общего драйвера и региональных процессов.
+ExecCondition=/bin/sh -c 'cd /opt/court-monitor/dashboard && exec /usr/bin/python3 -B ops/mac-local-run/cloud_run_ok.py --is-working-day'
 ExecStart=/bin/bash /opt/court-monitor/dashboard/ops/vps-run/delivery_all.sh

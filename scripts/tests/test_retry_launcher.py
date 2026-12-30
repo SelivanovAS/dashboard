@@ -251,10 +251,12 @@ def test_driver_retry_never_runs_delivery_sweep_or_imports(tmp_path, parallel):
 
 def test_retry_slots_are_separate_explicitly_local_and_do_not_catch_up():
     timer = (VPS / "systemd/court-retry.timer").read_text()
-    assert [line for line in timer.splitlines() if line.startswith("OnCalendar=")] == [
+    weekdays = [
         "OnCalendar=Mon..Fri 12:00 Asia/Yekaterinburg",
         "OnCalendar=Mon..Fri 16:00 Asia/Yekaterinburg",
     ]
+    assert [line for line in timer.splitlines() if line.startswith("OnCalendar=")] == (
+        weekdays + [slot.replace("Mon..Fri", "2027-02-20") for slot in weekdays])
     assert "Persistent=false" in timer
     service = (VPS / "systemd/court-retry.service").read_text()
     assert "ops/vps-run/parse_all.sh --retry-only" in service

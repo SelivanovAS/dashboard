@@ -200,8 +200,10 @@ def test_vps_hands_imports_to_its_own_service_on_success_and_failure():
 
 def test_delivery_timer_is_separate_from_parser_and_cannot_catch_up_on_weekends():
     timer = (VPS / "systemd" / "court-delivery.timer").read_text()
-    assert [line for line in timer.splitlines() if line.startswith("OnCalendar=")] == [
+    weekdays = [
         "OnCalendar=Mon..Fri 08:45/5", "OnCalendar=Mon..Fri 09:00/5", "OnCalendar=Mon..Fri 10..23:00/15"]
+    assert [line for line in timer.splitlines() if line.startswith("OnCalendar=")] == (
+        weekdays + [slot.replace("Mon..Fri", "2027-02-20") for slot in weekdays])
     assert "Persistent=false" in timer
     service = (VPS / "systemd" / "court-delivery.service").read_text()
     assert "ops/vps-run/delivery_all.sh" in service
