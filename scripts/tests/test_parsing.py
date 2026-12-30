@@ -3621,7 +3621,7 @@ class TestCalendarGate:
         assert add_working_days(date(2027, 2, 19), 1) == date(2027, 2, 20)
         assert add_working_days(date(2027, 2, 20), 1) == date(2027, 2, 24)
         days = [date(2027, 1, 1) + timedelta(days=i) for i in range(365)]
-        holidays = {(1, i) for i in range(1, 9)} | {
+        holidays = {(1, i) for i in (1, 4, 5, 6, 7, 8)} | {
             (2, 22), (2, 23), (3, 8), (5, 3), (5, 10), (6, 14),
             (11, 4), (11, 5), (12, 31)}
         assert {(d.month, d.day) for d in days if d.weekday() < 5 and self._gate(d)} == holidays
