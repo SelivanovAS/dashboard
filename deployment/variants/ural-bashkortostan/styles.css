@@ -1488,7 +1488,9 @@ tbody tr.row-expanded:hover { background:var(--accent-bg-strong); }
 .st-btn-danger:hover { border-color:var(--red-500); }
 /* Инструкция по переходу со старого адреса своей территории. */
 .move-notice { padding: 16px; margin-bottom: 16px; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--bg-1); color: var(--fg-1); line-height: 1.5; }
-.move-notice h2 { margin: 0; font-size: 1.15rem; }
+.move-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.move-heading h2 { margin: 0; font-size: 1.1rem; line-height: 1.3; overflow-wrap: anywhere; }
+#site-move-hide { flex: none; padding: 8px 12px; }
 .move-notice ol { padding-left: 1.4em; margin: 10px 0; }
 .move-notice li + li { margin-top: 5px; }
 .move-notice a { color: inherit; text-decoration: underline; }

@@ -6626,7 +6626,7 @@ function setupMoveNotice() {
   const button = document.getElementById('site-move-code');
   const result = document.getElementById('site-move-result');
   moveSite = destination;
-  document.getElementById('site-move-title').textContent = 'СберСуд переезжает на delosud.ru · ' + destination.label;
+  document.getElementById('site-move-title').textContent = 'Новый адрес СберСуда · ' + destination.label;
   const link = document.getElementById('site-move-link');
   link.href = destination.url;
   link.textContent = destination.url.slice(8);
