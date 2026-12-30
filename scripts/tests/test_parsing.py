@@ -1035,9 +1035,10 @@ def _set_archive_snapshot(monkeypatch, today):
 
 
 class TestIsCaseArchived:
-    @pytest.mark.parametrize("day, archived", [(3, False), (4, False), (5, True)])
+    @pytest.mark.parametrize("day, archived", [(4, False), (5, False), (6, True)])
     def test_fi_resolved_overdue_no_appeal_is_archived(self, monkeypatch, day, archived):
-        # 26.12 + 10 рабочих дней → 18.01; месяц → 18.02; запас → 04.03.
+        # При выходном 31.12 десятый рабочий день после 26.12 — 19.01.
+        # Месяц истекает 19.02, запас в 14 дней заканчивается 05.03 включительно.
         _set_archive_snapshot(monkeypatch, date(2027, 3, day))
         case = {"current_stage": "first_instance",
                 "first_instance": {
@@ -1100,7 +1101,7 @@ class TestIsCaseArchived:
                 }}
         assert uc.is_case_archived(case) is False
 
-    @pytest.mark.parametrize("day, archived", [(3, False), (4, False), (5, True)])
+    @pytest.mark.parametrize("day, archived", [(4, False), (5, False), (6, True)])
     def test_fi_hearing_date_wins_over_event_date(self, monkeypatch, day, archived):
         """event_date — только запасной якорь: у решённого дела свежее
         служебное событие («передано в экспедицию») не должно продлевать
