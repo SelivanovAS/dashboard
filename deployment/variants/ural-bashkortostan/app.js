@@ -4559,6 +4559,7 @@ window.addEventListener('DOMContentLoaded',()=>{init();document.addEventListener
   // Профиль синхронизации подписок: подтянуть общий набор (fire-and-forget)
   // и подсветить кнопку шапки. Гонка с canonicalizeWatchlistSet безопасна —
   // принятие идемпотентно (canonCaseNumber), допуш решает LWW.
+  setupMoveNotice();
   try{loadProfileWatchlist();}catch(_){/* профильных функций нет — легаси */}
   try{updateSyncButton();}catch(_){}
   // Deep-link из QR (?pair=<код>) — после loadProfileWatchlist: гард «уже
@@ -5255,7 +5256,7 @@ async function syncWatchlistToWorkerLegacy() {
     // POST /watchlist бесконечно.
     let data = null;
     try { data = await r.json(); } catch (_) {}
-    if (!data || !Array.isArray(data.canonical)) return;
+    if (getProfileId() || !data || !Array.isArray(data.canonical)) return;
     const local = [...watchlist].sort().join('|');
     const server = [...data.canonical].map(canonCaseNumber).sort().join('|');
     if (local === server) return;
@@ -5319,6 +5320,7 @@ function _applySessionOps(serverArr) {
 function applyProfileServerState(list, updatedAt) {
   const ts = Number(updatedAt) || 0;
   if (ts > getProfileBaseTs()) {
+    try { rememberMoveStars(getProfileId(), watchlist, list); } catch (_) {}
     _adoptServerWatchlist(_applySessionOps(list));
     setProfileBaseTs(ts);
     if (profileSessionOps.size) {
@@ -5598,6 +5600,9 @@ function settingsPushSectionHtml() {
     status = 'Включены'; cls = 'is-on';
     panel = '<div class="st-note">Приходят на это устройство. Отключить — запретить уведомления '
       + 'для сайта в настройках браузера (или удалить приложение).</div>' + how;
+  } else if (st === 'retry') {
+    status = 'Нет подтверждения';
+    panel = '<button class="st-btn" onclick="settingsPushEnable()">Проверить ещё раз</button>' + how;
   } else if (st === 'ready') {
     status = 'Выключены';
     panel = '<button class="st-btn st-btn-primary" id="st-push-btn" onclick="settingsPushEnable()">Включить уведомления</button>' + how;
@@ -5687,15 +5692,31 @@ function renderSettingsSheet() {
     + settingsSyncSectionHtml()
     + settingsCalendarSectionHtml()
     + settingsRefreshRowHtml()
+    + (moveSite ? settingsRowHtml('move', 'info', 'Как перейти на delosud.ru', moveSite.url.slice(8), '', '', {action:'reopenMoveNotice()'}) : '')
     + settingsAboutSectionHtml()
     + '</div>';
 }
 
 function fmtPairCode(code) {
   // Код цифровой, 6 знаков — показываем группами: «123-456». Дефис только
-  // для чтения, вводить его не нужно (поле чистит нецифры само).
+  // для чтения, на цифровой клавиатуре его добавляет само поле.
   const c = String(code || '');
   return c.length > 3 ? c.slice(0, 3) + '-' + c.slice(3) : c;
+}
+
+function formatPairCodeInput(event) {
+  const input = event.target;
+  const raw = input.value;
+  const digits = raw.replace(/\D/g, '').slice(0, 6);
+  const formatted = fmtPairCode(digits);
+  if (formatted === raw) return;
+  const before = raw.slice(0, input.selectionStart ?? raw.length).replace(/\D/g, '').length;
+  // Только что удалённый разделитель восстановится. Оставляем курсор со
+  // стороны удаления, чтобы Backspace и Delete могли добраться до цифры.
+  const beyondDash = before > 3 || (before === 3 && event.inputType === 'deleteContentForward');
+  const caret = Math.min(formatted.length, before + (beyondDash ? 1 : 0));
+  input.value = formatted;
+  input.setSelectionRange(caret, caret);
 }
 
 // Блок «Календарь заседаний» внутри модалки синка: единый для связанных и
@@ -5790,15 +5811,13 @@ function renderSyncSheet() {
       + '<div class="sync-note">Это первое устройство? Получите код для второго:</div>'
       + '<button class="sheet-btn-done sync-btn" onclick="requestPairCode()">Получить код</button>'
       + '<div class="sync-divider">или</div>'
-      + '<div class="sync-note">Уже есть код с первого устройства?</div>'
+      + '<div class="sync-note">Введите 6 цифр с первого устройства. Дефис появится сам.</div>'
       + '<div class="sync-code-row">'
-      // Маска: только цифры, максимум 6. maxlength с запасом (8) — иначе
-      // вставка «123-456» из буфера обрезалась бы ДО очистки от дефиса.
-      + '<input id="sync-code-input" class="sync-input" inputmode="numeric" pattern="[0-9]*" '
-      + 'autocomplete="one-time-code" spellcheck="false" placeholder="123456" maxlength="8" '
-      + 'oninput="this.value=this.value.replace(/\\D/g,\'\').slice(0,6)" '
+      + '<input id="sync-code-input" class="sync-input" type="text" inputmode="numeric" '
+      + 'autocomplete="one-time-code" spellcheck="false" placeholder="123-456" '
+      + 'oninput="formatPairCodeInput(event)" '
       + 'aria-label="Код связывания">'
-      + '<button class="sheet-btn-done sync-btn" onclick="submitPairCode()">Связать</button>'
+      + '<button class="sheet-btn-done sync-btn" id="sync-code-submit" onclick="submitPairCode()">Связать</button>'
       + '</div>'
       + (canScanQr()
         ? '<button class="sync-btn sync-btn-scan" onclick="startSyncScan()">📷 Сканировать QR</button>'
@@ -6051,21 +6070,33 @@ async function requestPairCode() {
 }
 window.requestPairCode = requestPairCode;
 
+let pairLinkPending = false;
 async function submitPairCode() {
+  if (pairLinkPending) return;
+  if (getProfileId()) {
+    renderSyncSheet();
+    showToast('Устройство уже связано. Проверьте номер профиля в настройках.', { type: 'info' });
+    return;
+  }
   const inp = document.getElementById('sync-code-input');
-  const code = ((inp && inp.value) || '').trim();
-  if (!code) {
-    showToast('Введите код с первого устройства', { type: 'error' });
+  const code = ((inp && inp.value) || '').replace(/[\s-]/g, '');
+  if (!code || /^\d{1,5}$/.test(code)) {
+    showToast('Введите все 6 цифр с первого устройства', { type: 'error' });
     return;
   }
   if (!PUSH_WORKER_URL) return;
+  const button = document.getElementById('sync-code-submit');
+  pairLinkPending = true;
+  if (button) button.disabled = true;
   try {
+    const sentOps = new Map(profileSessionOps);
     const reqBody = { code: code, watchlist: [...watchlist] };
     const ep = await currentPushEndpoint();
     if (ep) reqBody.endpoint = ep;
     // failover:false: код сжигается при успехе — повтор на второй адрес при
     // потерянном ответе дал бы «code_not_found» на уже связанном профиле.
     await ensureWorkerHost();
+    if (getProfileId()) { renderSyncSheet(); return; }
     const r = await workerFetch('/profile/link', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -6073,26 +6104,47 @@ async function submitPairCode() {
     }, { failover: false });
     let data = null;
     try { data = await r.json(); } catch (_) {}
-    if (r.status === 404 && data
-        && (data.error === 'code_not_found' || data.error === 'profile_not_found')) {
-      showToast('Код не найден или истёк — получите новый на первом устройстве', { type: 'error' });
+    if (r.status === 404 && data?.error === 'profile_not_found') {
+      showToast('Профиль с первого устройства не найден. Откройте на нём синхронизацию устройств.', { type: 'error' });
+      return;
+    }
+    if (r.status === 404 && data?.error === 'code_not_found') {
+      showToast('Код не найден. Получите новый на первом устройстве и введите его здесь в течение 10 минут.', { type: 'error' });
       return;
     }
     if (!r.ok || !data || !data.ok) {
       showToast('Не удалось связать: сервер территории недоступен или устарел', { type: 'error' });
       return;
     }
-    setProfileLink(data.profile_id, data.updated_at);
-    // Локальный набор целиком ушёл в union телом запроса — буфер тоглов чист.
-    profileSessionOps.clear();
-    _saveProfileOps();
-    if (Array.isArray(data.watchlist)) {
-      _adoptServerWatchlist(data.watchlist); // union наборов уже сделан сервером
+    if (!data.profile_id || !Number.isFinite(data.updated_at) || !Array.isArray(data.watchlist)
+        || (getProfileId() && getProfileId() !== data.profile_id)) {
+      showToast('Не удалось подтвердить профиль. Сохраните старую картотеку.', { type: 'error' });
+      return;
     }
+    setProfileLink(data.profile_id, data.updated_at);
+    if (getProfileId() !== data.profile_id) {
+      showToast('Браузер не сохранил профиль. Оставьте старую картотеку и повторите в обычной вкладке.', { type: 'error' });
+      return;
+    }
+    // Учитываем изменения ★, сделанные во время запроса. При неполном
+    // объединении оставляем недостающие локальные дела для синхронизации.
+    const merged = new Set(data.watchlist.map(canonCaseNumber));
+    for (const [number, op] of sentOps) {
+      if (profileSessionOps.get(number) === op) profileSessionOps.delete(number);
+    }
+    for (const number of watchlist) {
+      if (!merged.has(canonCaseNumber(number))) profileSessionOps.set(number, 'add');
+    }
+    _saveProfileOps();
+    _adoptServerWatchlist(_applySessionOps(data.watchlist));
+    if (profileSessionOps.size) { markProfileDirty(); scheduleWatchlistSync(); }
     renderSyncSheet();
     showToast('Устройства связаны: общих дел — ' + watchlist.size, { type: 'success' });
   } catch (_) {
     showToast('Не удалось связать: нет сети', { type: 'error' });
+  } finally {
+    pairLinkPending = false;
+    if (button) button.disabled = false;
   }
 }
 window.submitPairCode = submitPairCode;
@@ -6293,6 +6345,9 @@ function reconcileWatchlistWithServer(serverList) {
   for (const x of watchlist) {
     if (!serverCanon.has(x)) { needsPush = true; break; }
   }
+  // В старой подписке могут быть свои ★, которых нет на этом устройстве.
+  // До явного объединения по коду не заменяем такой список локальным.
+  if (needsPush && oldMoveSite() && [...serverCanon].some(n => !watchlist.has(n))) return;
   if (needsPush) {
     // Дёрнем существующий sync — он уже обрабатывает push-подписку и
     // дебаунс. Без таймаута, чтобы вылилось в /watchlist сразу.
@@ -6426,6 +6481,15 @@ async function markAsOwner(reg) {
   }
 }
 
+async function confirmPushSubscription(response) {
+  const data = response.ok && await response.json();
+  const pid = getProfileId();
+  if (!data || !data.ok || !Array.isArray(data.watchlist) || (pid && data.profile_id !== pid)) {
+    throw Error('Сервер не подтвердил подписку');
+  }
+  handleSubscribeResponse(data);
+}
+
 async function subscribeToPush(reg) {
   if (!PUSH_WORKER_URL) return false; // push у территории отключён (нет Worker'а)
   // Подписка ВСЕГДА после клика пользователя — иначе iOS глушит запрос разрешения.
@@ -6441,10 +6505,7 @@ async function subscribeToPush(reg) {
       headers: { 'Content-Type': 'application/json' },
       body: buildSubscribeBody(sub),
     });
-    try {
-      const data = await r.json();
-      handleSubscribeResponse(data);
-    } catch (_) {}
+    await confirmPushSubscription(r);
     console.log('Push-подписка активирована');
     // Если зашли с ?owner=<secret> и только что подписались — сразу метим владельца.
     await markAsOwner(reg);
@@ -6454,6 +6515,7 @@ async function subscribeToPush(reg) {
     maybeShowWatchlistHint();
     return true;
   } catch (e) {
+    showToast('Не удалось подтвердить уведомления. Сохраните старую подписку и повторите попытку.', { type: 'error' });
     console.warn('Push-подписка не удалась:', e);
     return false;
   }
@@ -6478,10 +6540,226 @@ function setPushUiState(state, onReadyClick) {
 // Клик «Включить уведомления» в настройках — обработчик, переданный
 // setupPushNotifications (подписка ТОЛЬКО по явному клику, см. там).
 function settingsPushEnable() {
-  if (_pushUi.state !== 'ready' || typeof _pushUi.onReadyClick !== 'function') return;
+  if (!['ready','retry'].includes(_pushUi.state) || typeof _pushUi.onReadyClick !== 'function') return;
   _pushUi.onReadyClick();
 }
 window.settingsPushEnable = settingsPushEnable;
+
+// Переезд доступен также в обычной вкладке и без подписки на уведомления.
+function oldMoveSite() {
+  if (typeof location === 'undefined') return null;
+  const slug = STORAGE_NS || 'hmao';
+  const labels = new Map([
+    ['hmao', 'ХМАО'], ['tyumen', 'Тюменская область'],
+    ['ural', 'Свердловская область и ЯНАО'], ['bashkortostan', 'Башкортостан'],
+  ]);
+  // Совпасть должны и настройки картотеки, и адрес старой установки.
+  if (!labels.has(slug) || PUSH_WORKER_URL !== 'https://api-' + slug + '.delosud.ru') return null;
+  const repo = slug === 'hmao' ? 'dashboard' : 'dashboard-' + slug;
+  const pages = location.origin === 'https://selivanovas.github.io' && location.pathname.startsWith('/' + repo + '/');
+  const gateway = location.origin === 'https://api2-' + slug + '.delosud.ru' && location.pathname.startsWith('/site/');
+  if (!pages && !gateway) return null;
+  return {slug, label:labels.get(slug), url:'https://delosud.ru/' + slug + '/'};
+}
+
+async function hmaoPilotDigest(salt, value) {
+  const bytes = new TextEncoder().encode(salt + ':' + value);
+  const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+  return Array.from(hash, n => n.toString(16).padStart(2, '0')).join('');
+}
+
+function sortedMoveStars(values) {
+  return JSON.stringify([...new Set(values.map(canonCaseNumber))].sort());
+}
+
+// Доступность подсказки привязана к прежней установке. После скрытия
+// инструкция по-прежнему открывается из её настроек.
+let moveSite = null;
+const MOVE_HIDDEN = lsKey(STORAGE_NS ? 'move_guide_hidden' : 'hmao_move_guide_v2_hidden');
+
+function reopenMoveNotice() {
+  if (!moveSite) return;
+  closeSettingsSheet();
+  const notice = document.getElementById('site-move');
+  notice.hidden = false;
+  document.getElementById('site-move-title').focus();
+}
+
+// Старый пилот мог сохранить неподтверждённые ★ под отпечатком одного
+// устройства. Забираем только относящиеся к этому профилю и подписке.
+async function oldPilotStarKey(id) {
+  if (!Object.keys(localStorage).some(k => k.startsWith('hmao-pilot-pending-stars:'))) return '';
+  const endpoint = await currentPushEndpoint();
+  if (!endpoint) return '';
+  const res = await fetch('https://delosud.ru/iphone-hmao/config.json', {
+    cache:'no-store', credentials:'omit', referrerPolicy:'no-referrer', redirect:'error',
+  });
+  if (!res.ok) throw Error('Не удалось проверить сохранённые ★ iPhone. Попробуйте ещё раз.');
+  const pilot = await res.json();
+  if (await hmaoPilotDigest(pilot.salt, id) !== pilot.profile ||
+      await hmaoPilotDigest(pilot.salt, endpoint) !== pilot.noticeDevice) return '';
+  return 'hmao-pilot-pending-stars:' + pilot.noticeDevice;
+}
+
+function moveBackupKey(id) { return lsKey((STORAGE_NS ? 'move_stars:' : 'hmao_move_stars:') + id); }
+
+// До первой фоновой сверки сохраняем локальные расхождения для явного
+// подтверждения пользователем. Снимок принадлежит только текущему профилю.
+let moveCheckedProfile = '';
+function rememberMoveStars(id, local, server) {
+  if (!id || !oldMoveSite() || !Array.isArray(server) || moveCheckedProfile === id) return;
+  const canonical = new Set(server.map(canonCaseNumber));
+  const missing = [...local].filter(n => !canonical.has(canonCaseNumber(n)));
+  if (missing.length) {
+    const key = moveBackupKey(id);
+    const saved = JSON.parse(localStorage.getItem(key) || '[]');
+    localStorage.setItem(key, JSON.stringify([...new Set([...saved, ...missing])]));
+  }
+  moveCheckedProfile = id;
+}
+
+function setupMoveNotice() {
+  const destination = oldMoveSite();
+  if (!destination) return;
+  const notice = document.getElementById('site-move');
+  if (!notice) return;
+  const button = document.getElementById('site-move-code');
+  const result = document.getElementById('site-move-result');
+  moveSite = destination;
+  document.getElementById('site-move-title').textContent = 'СберСуд переезжает на delosud.ru · ' + destination.label;
+  const link = document.getElementById('site-move-link');
+  link.href = destination.url;
+  link.textContent = destination.url.slice(8);
+  notice.hidden = false;
+  try { notice.hidden = localStorage.getItem(MOVE_HIDDEN) === '1'; } catch (_) {}
+  let codeTimer;
+  document.getElementById('site-move-hide').onclick = () => {
+    clearTimeout(codeTimer);
+    try { localStorage.setItem(MOVE_HIDDEN, '1'); } catch (_) {}
+    notice.hidden = true;
+    result.textContent = '';
+    notice.querySelectorAll('details').forEach(el => { el.open = false; });
+    document.getElementById('btn-settings').focus();
+  };
+  if (document.getElementById('settings-sheet')?.classList.contains('open')) renderSettingsSheet();
+
+  // Запрашиваем одноразовый код только по нажатию. Прежние локальные ★,
+  // отсутствующие в профиле, можно добавить отдельным явным действием.
+  let restore = null;
+  button.onclick = async () => {
+    button.disabled = true;
+    clearTimeout(codeTimer);
+    result.textContent = '';
+    try {
+      let id = getProfileId();
+      let endpoint = '', previousStars = [];
+      // Если локальная связка утеряна, действующая подписка может ещё
+      // помнить прежний профиль и его календарь. Сначала восстанавливаем их.
+      if (!id && navigator.serviceWorker && 'PushManager' in window) {
+        const reg = await navigator.serviceWorker.getRegistration();
+        const sub = reg && await reg.pushManager.getSubscription();
+        if (sub && !getProfileId()) {
+          const res = await workerFetch('/subscribe', {
+            method:'POST', headers:{'Content-Type':'application/json'}, body:buildSubscribeBody(sub),
+          });
+          if (!res.ok) throw Error('Не удалось проверить прежние подписки. Попробуйте ещё раз.');
+          const data = await res.json();
+          if (!Array.isArray(data.watchlist)) throw Error('Не удалось прочитать список ★. Попробуйте ещё раз.');
+          if (data.profile_id) handleSubscribeResponse(data);
+          else previousStars = data.watchlist;
+          endpoint = sub.endpoint;
+        }
+        id = getProfileId();
+      }
+      if (id && (isProfileDirty() || profileSessionOps.size)) {
+        markProfileDirty();
+        scheduleWatchlistSync();
+        throw Error('Дождитесь синхронизации ★ дел и попробуйте снова.');
+      }
+      if (restore && restore.id !== id) restore = null;
+      if (restore) {
+        const union = [...new Set([...restore.remote, ...restore.missing, ...watchlist])];
+        const res = await workerFetch('/profile/watchlist', {
+          method: 'POST', headers: {'Content-Type':'application/json'},
+          body: JSON.stringify({profile_id:id, base_ts:restore.updatedAt, watchlist:union}),
+        }, {failover:false});
+        restore = null;
+        button.textContent = 'Получить код для ★ дел';
+        if (!res.ok) throw Error('Список изменился. Получите свежий код.');
+        const merged = await res.json();
+        if (!merged.ok || !Number.isFinite(merged.updated_at) || !Array.isArray(merged.canonical)
+            || sortedMoveStars(merged.canonical) !== sortedMoveStars(union) || getProfileId() !== id || isProfileDirty() || profileSessionOps.size) {
+          throw Error('Проверьте ★ дела в старом приложении.');
+        }
+        applyProfileServerState(merged.canonical, merged.updated_at);
+      }
+      await ensureWorkerHost();
+      const localStars = [...watchlist];
+      const sentOps = new Map(profileSessionOps);
+      const seed = new Set([...previousStars, ...localStars]);
+      for (const [number, operation] of sentOps) {
+        if (operation === 'del') seed.delete(number);
+      }
+      const body = id ? {profile_id:id} : {watchlist:[...seed]};
+      if (!id && endpoint) body.endpoint = endpoint;
+      if (getProfileId() !== id) throw Error('Профиль изменился. Получите код ещё раз.');
+      const r = await workerFetch('/profile/link-code', {
+        method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body),
+      }, {failover:false});
+      if (!r.ok) throw Error('Не удалось получить код. Попробуйте ещё раз.');
+      const pair = await r.json();
+      if (!pair.ok || !pair.profile_id || (id && pair.profile_id !== id) || !/^\d{6}$/.test(pair.code) || !Number.isFinite(pair.updated_at)
+          || !Array.isArray(pair.watchlist) || getProfileId() !== id || (id && (isProfileDirty() || profileSessionOps.size))) {
+        throw Error('Проверьте профиль и ★ дела в старом приложении.');
+      }
+      if (!id) {
+        setProfileLink(pair.profile_id, pair.updated_at);
+        id = pair.profile_id;
+        if (getProfileId() !== id) throw Error('Браузер не сохранил профиль. Откройте обычную вкладку и повторите.');
+      }
+      if (!body.profile_id) {
+        // У неподключённого устройства отметки уже вошли в первый снимок.
+        // Сохраняем правки, сделанные во время запроса.
+        for (const [number, op] of sentOps) {
+          if (profileSessionOps.get(number) === op) profileSessionOps.delete(number);
+        }
+        _saveProfileOps();
+        if (profileSessionOps.size || sortedMoveStars([...watchlist]) !== sortedMoveStars(localStars)) {
+          markProfileDirty();
+          scheduleWatchlistSync();
+          throw Error('Список ★ изменился. Дождитесь синхронизации и получите код ещё раз.');
+        }
+      }
+      const backupKey = moveBackupKey(id);
+      const legacyKey = destination.slug === 'hmao' ? await oldPilotStarKey(id) : '';
+      const legacy = legacyKey ? JSON.parse(localStorage.getItem(legacyKey) || '[]') : [];
+      const remote = new Set(pair.watchlist.map(canonCaseNumber));
+      if (getProfileId() !== id || isProfileDirty() || profileSessionOps.size) {
+        throw Error('Профиль или список ★ изменился. Получите код ещё раз.');
+      }
+      const saved = JSON.parse(localStorage.getItem(backupKey) || '[]');
+      const missing = [...new Set([...saved, ...legacy, ...watchlist])].filter(value => !remote.has(canonCaseNumber(value)));
+      if (missing.length) {
+        restore = {id, remote:pair.watchlist, updatedAt:pair.updated_at, missing};
+        localStorage.setItem(backupKey, JSON.stringify(missing));
+        button.textContent = 'Сохранить эти ★ и получить код';
+        result.textContent = 'Только здесь отмечено дел: ' + missing.length + '. Добавить их в общий список?';
+        return;
+      }
+      // При первой связке в набор могли добавиться дела из прежней push-подписки.
+      if (!body.profile_id) _adoptServerWatchlist(pair.watchlist);
+      localStorage.removeItem(backupKey);
+      if (legacyKey) localStorage.removeItem(legacyKey);
+      if (notice.hidden) return;
+      result.textContent = 'Ваш код ' + fmtPairCode(pair.code) + ' · Дел со ★ в профиле — ' + remote.size + '. Никому не сообщайте код.';
+      codeTimer = setTimeout(() => { result.textContent = 'Срок действия кода истёк. Получите новый код.'; }, 600000);
+    } catch (error) {
+      result.textContent = error instanceof TypeError ? 'Проверьте соединение и попробуйте ещё раз.' : error.message;
+    } finally {
+      button.disabled = false;
+    }
+  };
+}
 
 async function setupPushNotifications(reg) {
   if (!PUSH_WORKER_URL) return; // push у территории отключён (нет Worker'а)
@@ -6506,17 +6784,18 @@ async function setupPushNotifications(reg) {
   // Если подписка уже есть — освежаем её на Worker (TTL мог истечь)
   const existing = await reg.pushManager.getSubscription();
   if (existing) {
-    workerFetch('/subscribe', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: buildSubscribeBody(existing),
-    })
-      .then((r) => r.ok ? r.json() : null)
-      .then((data) => { if (data) handleSubscribeResponse(data); })
-      .catch(() => {});
-    // Если в URL есть ?owner=<secret> — пометим существующую подписку как owner.
-    markAsOwner(reg);
-    setPushUiState('on');
+    try {
+      const r = await workerFetch('/subscribe', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: buildSubscribeBody(existing),
+      });
+      await confirmPushSubscription(r);
+      markAsOwner(reg);
+      setPushUiState('on');
+    } catch (_) {
+      // Не отписываем устройство при ошибке сети. Повтор не создаёт новую подписку.
+      setPushUiState('retry', () => setupPushNotifications(reg));
+    }
     return;
   }
 
@@ -6629,9 +6908,15 @@ if ('serviceWorker' in navigator) {
 
   // Когда новый SW взял контроль (skipWaiting + clients.claim) — перезагружаем,
   // чтобы свежий fetch-handler сразу применился к открытой странице.
+  let previousController = navigator.serviceWorker.controller;
   let _swReloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (_swReloaded) return;
+    const current = navigator.serviceWorker.controller;
+    const updating = previousController && current && previousController !== current;
+    previousController = current;
+    // Первая активация уже обслуживает новые запросы. Перезапуск в этот
+    // момент прерывал первую загрузку картотеки на только что добавленном iPhone.
+    if (!updating || _swReloaded) return;
     _swReloaded = true;
     window.location.reload();
   });

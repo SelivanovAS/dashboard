@@ -4631,7 +4631,7 @@ window.addEventListener('DOMContentLoaded',()=>{init();document.addEventListener
   // Профиль синхронизации подписок: подтянуть общий набор (fire-and-forget)
   // и подсветить кнопку шапки. Гонка с canonicalizeWatchlistSet безопасна —
   // принятие идемпотентно (canonCaseNumber), допуш решает LWW.
-  setupHmaoMoveNotice();
+  setupMoveNotice();
   try{loadProfileWatchlist();}catch(_){/* профильных функций нет — легаси */}
   try{updateSyncButton();}catch(_){}
   // Deep-link из QR (?pair=<код>) — после loadProfileWatchlist: гард «уже
@@ -5328,7 +5328,7 @@ async function syncWatchlistToWorkerLegacy() {
     // POST /watchlist бесконечно.
     let data = null;
     try { data = await r.json(); } catch (_) {}
-    if (!data || !Array.isArray(data.canonical)) return;
+    if (getProfileId() || !data || !Array.isArray(data.canonical)) return;
     const local = [...watchlist].sort().join('|');
     const server = [...data.canonical].map(canonCaseNumber).sort().join('|');
     if (local === server) return;
@@ -5392,7 +5392,7 @@ function _applySessionOps(serverArr) {
 function applyProfileServerState(list, updatedAt) {
   const ts = Number(updatedAt) || 0;
   if (ts > getProfileBaseTs()) {
-    try { rememberHmaoMoveStars(getProfileId(), watchlist, list); } catch (_) {}
+    try { rememberMoveStars(getProfileId(), watchlist, list); } catch (_) {}
     _adoptServerWatchlist(_applySessionOps(list));
     setProfileBaseTs(ts);
     if (profileSessionOps.size) {
@@ -5672,6 +5672,9 @@ function settingsPushSectionHtml() {
     status = 'Включены'; cls = 'is-on';
     panel = '<div class="st-note">Приходят на это устройство. Отключить — запретить уведомления '
       + 'для сайта в настройках браузера (или удалить приложение).</div>' + how;
+  } else if (st === 'retry') {
+    status = 'Нет подтверждения';
+    panel = '<button class="st-btn" onclick="settingsPushEnable()">Проверить ещё раз</button>' + how;
   } else if (st === 'ready') {
     status = 'Выключены';
     panel = '<button class="st-btn st-btn-primary" id="st-push-btn" onclick="settingsPushEnable()">Включить уведомления</button>' + how;
@@ -5761,7 +5764,7 @@ function renderSettingsSheet() {
     + settingsSyncSectionHtml()
     + settingsCalendarSectionHtml()
     + settingsRefreshRowHtml()
-    + (hmaoMoveAvailable ? settingsRowHtml('move', 'info', 'Как перейти на delosud.ru', 'delosud.ru/hmao/', '', '', {action:'reopenHmaoMoveNotice()'}) : '')
+    + (moveSite ? settingsRowHtml('move', 'info', 'Как перейти на delosud.ru', moveSite.url.slice(8), '', '', {action:'reopenMoveNotice()'}) : '')
     + settingsAboutSectionHtml()
     + '</div>';
 }
@@ -6142,6 +6145,11 @@ window.requestPairCode = requestPairCode;
 let pairLinkPending = false;
 async function submitPairCode() {
   if (pairLinkPending) return;
+  if (getProfileId()) {
+    renderSyncSheet();
+    showToast('Устройство уже связано. Проверьте номер профиля в настройках.', { type: 'info' });
+    return;
+  }
   const inp = document.getElementById('sync-code-input');
   const code = ((inp && inp.value) || '').replace(/[\s-]/g, '');
   if (!code || /^\d{1,5}$/.test(code)) {
@@ -6153,12 +6161,14 @@ async function submitPairCode() {
   pairLinkPending = true;
   if (button) button.disabled = true;
   try {
+    const sentOps = new Map(profileSessionOps);
     const reqBody = { code: code, watchlist: [...watchlist] };
     const ep = await currentPushEndpoint();
     if (ep) reqBody.endpoint = ep;
     // failover:false: код сжигается при успехе — повтор на второй адрес при
     // потерянном ответе дал бы «code_not_found» на уже связанном профиле.
     await ensureWorkerHost();
+    if (getProfileId()) { renderSyncSheet(); return; }
     const r = await workerFetch('/profile/link', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -6178,13 +6188,28 @@ async function submitPairCode() {
       showToast('Не удалось связать: сервер территории недоступен или устарел', { type: 'error' });
       return;
     }
-    setProfileLink(data.profile_id, data.updated_at);
-    // Локальный набор целиком ушёл в union телом запроса — буфер тоглов чист.
-    profileSessionOps.clear();
-    _saveProfileOps();
-    if (Array.isArray(data.watchlist)) {
-      _adoptServerWatchlist(data.watchlist); // union наборов уже сделан сервером
+    if (!data.profile_id || !Number.isFinite(data.updated_at) || !Array.isArray(data.watchlist)
+        || (getProfileId() && getProfileId() !== data.profile_id)) {
+      showToast('Не удалось подтвердить профиль. Сохраните старую картотеку.', { type: 'error' });
+      return;
     }
+    setProfileLink(data.profile_id, data.updated_at);
+    if (getProfileId() !== data.profile_id) {
+      showToast('Браузер не сохранил профиль. Оставьте старую картотеку и повторите в обычной вкладке.', { type: 'error' });
+      return;
+    }
+    // Учитываем изменения ★, сделанные во время запроса. При неполном
+    // объединении оставляем недостающие локальные дела для синхронизации.
+    const merged = new Set(data.watchlist.map(canonCaseNumber));
+    for (const [number, op] of sentOps) {
+      if (profileSessionOps.get(number) === op) profileSessionOps.delete(number);
+    }
+    for (const number of watchlist) {
+      if (!merged.has(canonCaseNumber(number))) profileSessionOps.set(number, 'add');
+    }
+    _saveProfileOps();
+    _adoptServerWatchlist(_applySessionOps(data.watchlist));
+    if (profileSessionOps.size) { markProfileDirty(); scheduleWatchlistSync(); }
     renderSyncSheet();
     showToast('Устройства связаны: общих дел — ' + watchlist.size, { type: 'success' });
   } catch (_) {
@@ -6392,6 +6417,9 @@ function reconcileWatchlistWithServer(serverList) {
   for (const x of watchlist) {
     if (!serverCanon.has(x)) { needsPush = true; break; }
   }
+  // В старой подписке могут быть свои ★, которых нет на этом устройстве.
+  // До явного объединения по коду не заменяем такой список локальным.
+  if (needsPush && oldMoveSite() && [...serverCanon].some(n => !watchlist.has(n))) return;
   if (needsPush) {
     // Дёрнем существующий sync — он уже обрабатывает push-подписку и
     // дебаунс. Без таймаута, чтобы вылилось в /watchlist сразу.
@@ -6525,6 +6553,15 @@ async function markAsOwner(reg) {
   }
 }
 
+async function confirmPushSubscription(response) {
+  const data = response.ok && await response.json();
+  const pid = getProfileId();
+  if (!data || !data.ok || !Array.isArray(data.watchlist) || (pid && data.profile_id !== pid)) {
+    throw Error('Сервер не подтвердил подписку');
+  }
+  handleSubscribeResponse(data);
+}
+
 async function subscribeToPush(reg) {
   if (!PUSH_WORKER_URL) return false; // push у территории отключён (нет Worker'а)
   // Подписка ВСЕГДА после клика пользователя — иначе iOS глушит запрос разрешения.
@@ -6540,10 +6577,7 @@ async function subscribeToPush(reg) {
       headers: { 'Content-Type': 'application/json' },
       body: buildSubscribeBody(sub),
     });
-    try {
-      const data = await r.json();
-      handleSubscribeResponse(data);
-    } catch (_) {}
+    await confirmPushSubscription(r);
     console.log('Push-подписка активирована');
     // Если зашли с ?owner=<secret> и только что подписались — сразу метим владельца.
     await markAsOwner(reg);
@@ -6553,6 +6587,7 @@ async function subscribeToPush(reg) {
     maybeShowWatchlistHint();
     return true;
   } catch (e) {
+    showToast('Не удалось подтвердить уведомления. Сохраните старую подписку и повторите попытку.', { type: 'error' });
     console.warn('Push-подписка не удалась:', e);
     return false;
   }
@@ -6577,16 +6612,26 @@ function setPushUiState(state, onReadyClick) {
 // Клик «Включить уведомления» в настройках — обработчик, переданный
 // setupPushNotifications (подписка ТОЛЬКО по явному клику, см. там).
 function settingsPushEnable() {
-  if (_pushUi.state !== 'ready' || typeof _pushUi.onReadyClick !== 'function') return;
+  if (!['ready','retry'].includes(_pushUi.state) || typeof _pushUi.onReadyClick !== 'function') return;
   _pushUi.onReadyClick();
 }
 window.settingsPushEnable = settingsPushEnable;
 
 // Переезд доступен также в обычной вкладке и без подписки на уведомления.
-function oldHmaoSite() {
-  if (typeof location === 'undefined') return false;
-  return (location.origin === 'https://selivanovas.github.io' && location.pathname.startsWith('/dashboard/'))
-    || (location.origin === 'https://api2-hmao.delosud.ru' && location.pathname.startsWith('/site/'));
+function oldMoveSite() {
+  if (typeof location === 'undefined') return null;
+  const slug = STORAGE_NS || 'hmao';
+  const labels = new Map([
+    ['hmao', 'ХМАО'], ['tyumen', 'Тюменская область'],
+    ['ural', 'Свердловская область и ЯНАО'], ['bashkortostan', 'Башкортостан'],
+  ]);
+  // Совпасть должны и настройки картотеки, и адрес старой установки.
+  if (!labels.has(slug) || PUSH_WORKER_URL !== 'https://api-' + slug + '.delosud.ru') return null;
+  const repo = slug === 'hmao' ? 'dashboard' : 'dashboard-' + slug;
+  const pages = location.origin === 'https://selivanovas.github.io' && location.pathname.startsWith('/' + repo + '/');
+  const gateway = location.origin === 'https://api2-' + slug + '.delosud.ru' && location.pathname.startsWith('/site/');
+  if (!pages && !gateway) return null;
+  return {slug, label:labels.get(slug), url:'https://delosud.ru/' + slug + '/'};
 }
 
 async function hmaoPilotDigest(salt, value) {
@@ -6601,15 +6646,15 @@ function sortedMoveStars(values) {
 
 // Доступность подсказки привязана к прежней установке. После скрытия
 // инструкция по-прежнему открывается из её настроек.
-let hmaoMoveAvailable = false;
-const HMAO_MOVE_HIDDEN = lsKey('hmao_move_guide_v2_hidden');
+let moveSite = null;
+const MOVE_HIDDEN = lsKey(STORAGE_NS ? 'move_guide_hidden' : 'hmao_move_guide_v2_hidden');
 
-function reopenHmaoMoveNotice() {
-  if (!hmaoMoveAvailable) return;
+function reopenMoveNotice() {
+  if (!moveSite) return;
   closeSettingsSheet();
-  const notice = document.getElementById('hmao-move');
+  const notice = document.getElementById('site-move');
   notice.hidden = false;
-  document.getElementById('hmao-move-title').focus();
+  document.getElementById('site-move-title').focus();
 }
 
 // Старый пилот мог сохранить неподтверждённые ★ под отпечатком одного
@@ -6628,13 +6673,13 @@ async function oldPilotStarKey(id) {
   return 'hmao-pilot-pending-stars:' + pilot.noticeDevice;
 }
 
-function moveBackupKey(id) { return lsKey('hmao_move_stars:' + id); }
+function moveBackupKey(id) { return lsKey((STORAGE_NS ? 'move_stars:' : 'hmao_move_stars:') + id); }
 
 // До первой фоновой сверки сохраняем локальные расхождения для явного
 // подтверждения пользователем. Снимок принадлежит только текущему профилю.
-let hmaoMoveCheckedProfile = '';
-function rememberHmaoMoveStars(id, local, server) {
-  if (!id || !oldHmaoSite() || !Array.isArray(server) || hmaoMoveCheckedProfile === id) return;
+let moveCheckedProfile = '';
+function rememberMoveStars(id, local, server) {
+  if (!id || !oldMoveSite() || !Array.isArray(server) || moveCheckedProfile === id) return;
   const canonical = new Set(server.map(canonCaseNumber));
   const missing = [...local].filter(n => !canonical.has(canonCaseNumber(n)));
   if (missing.length) {
@@ -6642,20 +6687,27 @@ function rememberHmaoMoveStars(id, local, server) {
     const saved = JSON.parse(localStorage.getItem(key) || '[]');
     localStorage.setItem(key, JSON.stringify([...new Set([...saved, ...missing])]));
   }
-  hmaoMoveCheckedProfile = id;
+  moveCheckedProfile = id;
 }
 
-function setupHmaoMoveNotice() {
-  if (!oldHmaoSite()) return;
-  const notice = document.getElementById('hmao-move');
+function setupMoveNotice() {
+  const destination = oldMoveSite();
+  if (!destination) return;
+  const notice = document.getElementById('site-move');
   if (!notice) return;
-  const button = document.getElementById('hmao-move-code');
-  const result = document.getElementById('hmao-move-result');
-  hmaoMoveAvailable = true;
+  const button = document.getElementById('site-move-code');
+  const result = document.getElementById('site-move-result');
+  moveSite = destination;
+  document.getElementById('site-move-title').textContent = 'СберСуд переезжает на delosud.ru · ' + destination.label;
+  const link = document.getElementById('site-move-link');
+  link.href = destination.url;
+  link.textContent = destination.url.slice(8);
   notice.hidden = false;
-  try { notice.hidden = localStorage.getItem(HMAO_MOVE_HIDDEN) === '1'; } catch (_) {}
-  document.getElementById('hmao-move-hide').onclick = () => {
-    try { localStorage.setItem(HMAO_MOVE_HIDDEN, '1'); } catch (_) {}
+  try { notice.hidden = localStorage.getItem(MOVE_HIDDEN) === '1'; } catch (_) {}
+  let codeTimer;
+  document.getElementById('site-move-hide').onclick = () => {
+    clearTimeout(codeTimer);
+    try { localStorage.setItem(MOVE_HIDDEN, '1'); } catch (_) {}
     notice.hidden = true;
     result.textContent = '';
     notice.querySelectorAll('details').forEach(el => { el.open = false; });
@@ -6668,6 +6720,7 @@ function setupHmaoMoveNotice() {
   let restore = null;
   button.onclick = async () => {
     button.disabled = true;
+    clearTimeout(codeTimer);
     result.textContent = '';
     try {
       let id = getProfileId();
@@ -6750,7 +6803,7 @@ function setupHmaoMoveNotice() {
         }
       }
       const backupKey = moveBackupKey(id);
-      const legacyKey = await oldPilotStarKey(id);
+      const legacyKey = destination.slug === 'hmao' ? await oldPilotStarKey(id) : '';
       const legacy = legacyKey ? JSON.parse(localStorage.getItem(legacyKey) || '[]') : [];
       const remote = new Set(pair.watchlist.map(canonCaseNumber));
       if (getProfileId() !== id || isProfileDirty() || profileSessionOps.size) {
@@ -6769,7 +6822,9 @@ function setupHmaoMoveNotice() {
       if (!body.profile_id) _adoptServerWatchlist(pair.watchlist);
       localStorage.removeItem(backupKey);
       if (legacyKey) localStorage.removeItem(legacyKey);
-      result.textContent = 'Ваш код ' + fmtPairCode(pair.code) + '. Он действует 10 минут.';
+      if (notice.hidden) return;
+      result.textContent = 'Ваш код ' + fmtPairCode(pair.code) + ' · Дел со ★ в профиле — ' + remote.size + '. Никому не сообщайте код.';
+      codeTimer = setTimeout(() => { result.textContent = 'Срок действия кода истёк. Получите новый код.'; }, 600000);
     } catch (error) {
       result.textContent = error instanceof TypeError ? 'Проверьте соединение и попробуйте ещё раз.' : error.message;
     } finally {
@@ -6801,20 +6856,18 @@ async function setupPushNotifications(reg) {
   // Если подписка уже есть — освежаем её на Worker (TTL мог истечь)
   const existing = await reg.pushManager.getSubscription();
   if (existing) {
-    workerFetch('/subscribe', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: buildSubscribeBody(existing),
-    })
-      .then((r) => r.ok ? r.json() : null)
-      .then(data => {
-        if (!data) return;
-        handleSubscribeResponse(data);
-      })
-      .catch(() => {});
-    // Если в URL есть ?owner=<secret> — пометим существующую подписку как owner.
-    markAsOwner(reg);
-    setPushUiState('on');
+    try {
+      const r = await workerFetch('/subscribe', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: buildSubscribeBody(existing),
+      });
+      await confirmPushSubscription(r);
+      markAsOwner(reg);
+      setPushUiState('on');
+    } catch (_) {
+      // Не отписываем устройство при ошибке сети. Повтор не создаёт новую подписку.
+      setPushUiState('retry', () => setupPushNotifications(reg));
+    }
     return;
   }
 
